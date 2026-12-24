@@ -72,11 +72,18 @@ function message(txt){
   const t=$('#toast'); t.textContent=txt;t.classList.add('show');clearTimeout(toastTimer);
   toastTimer=setTimeout(()=>t.classList.remove('show'),2400);
 }
+// Sentence 0 is the meaning's own line. The rest come from its extra lines.
+function sentence(sense,li=0){
+  const extra=sense.extra?.[li-1];
+  return extra?{...sense,form:undefined,reading:undefined,...extra}:sense;
+}
 function makeQuestion(word){
   const {term,senses}=word, s=stats(term);
   const si=(s.si+(s.success?1:0))%senses.length;
-  const options=senses[si].choices || shuffle(list().filter(w=>w.term!==term)).map(w=>w.term).slice(0,4);
-  return {term,si,choices:shuffle([term,...options]),pick:null,hint:false};
+  // Each meaning can have several sentences. Move to the next one every time.
+  const li=Math.floor(s.seen/senses.length)%((senses[si].extra?.length||0)+1);
+  const options=sentence(senses[si],li).choices || shuffle(list().filter(w=>w.term!==term)).map(w=>w.term).slice(0,4);
+  return {term,si,li,choices:shuffle([term,...options]),pick:null,hint:false};
 }
 // Practice has no fixed length. Each category keeps drawing random words.
 const bands={

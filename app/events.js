@@ -6,7 +6,7 @@ function row(term,desc,status='',cls=''){
 }
 function filtered(){
   const needle=query.trim().toLowerCase();
-  return wordsIn(filter).filter(w=>!needle||[w.term,...(w.aliases||[]),...w.senses.flatMap(s=>[s.pos,s.meaning,s.ref?.author,s.ref?.title,s.line,s.example])].join(' ').toLowerCase().includes(needle)).sort((a,b)=>a.term.localeCompare(b.term,'en'));
+  return wordsIn(filter).filter(w=>!needle||[w.term,...(w.aliases||[]),...w.senses.flatMap(s=>[s.pos,s.meaning,s.ref?.author,s.ref?.title,s.line,s.example,...(s.extra||[]).flatMap(x=>[x.ref?.author,x.ref?.title,x.line])])].join(' ').toLowerCase().includes(needle)).sort((a,b)=>a.term.localeCompare(b.term,'en'));
 }
 function bank(){
   const options=(name,entries)=>`<optgroup label="${name}">${entries.map(([key,label])=>`<option value="${key}" ${key===filter?'selected':''}>${label}</option>`).join('')}</optgroup>`;
@@ -59,6 +59,7 @@ function detail(term){
     <blockquote>${filled(w.term,s,true)}</blockquote>${attribution(s.ref,true)}
     ${s.ref&&(s.reading||readingNotes[term])?`<p class="reading">${esc(s.reading||readingNotes[term])}</p>`:''}
     ${s.example?`<p class="note">${esc(s.example)}</p>`:''}
+    ${s.extra?`<h3 class="moreLines">More sentences</h3>${s.extra.map((x,i)=>{const e=sentence(s,i+1);return `<blockquote class="extra">${filled(w.term,e,true)}</blockquote>${attribution(e.ref,true)}${e.reading?`<p class="reading">${esc(e.reading)}</p>`:''}`}).join('')}`:''}
     ${term==='imputation'&&!s.ref&&s.meaning.includes('missing data')?'<a class="small" href="https://pubmed.ncbi.nlm.nih.gov/11778675/" target="_blank" rel="noopener noreferrer">Read about multiple imputation ↗</a>':''}
     ${s.more?`<a class="small moreSource" target="_blank" rel="noopener noreferrer" href="${esc(s.more.url)}">${esc(s.more.label)}</a>`:''}</section>`).join(''));
 }
@@ -98,7 +99,7 @@ function about(){
   pop('About Folio',`<div class="prose"><p>Choose one of five words to complete a passage or match a definition. Pick a category, and random questions continue until you stop. Select a bookmark to keep a word for later.</p>
     <p>Easy covers levels A1 to B1, Medium is B2, and Hard is C1 and C2. The levels run from A1 for beginners to C2 for proficient speakers, and each word’s level is an estimate. Words you add have no level, so find them under My words and All words.</p>
     <p>Phrasal verbs are grouped by their main verb, such as get, take and look. The answer choices show the basic form, so “take over” can appear as “took over” in the sentence.</p>
-    <p>New and missed words come up more often. After a correct answer, words with more than one meaning rotate to the next one. Missed and skipped meanings stay in review.</p>
+    <p>New and missed words come up more often. After a correct answer, words with more than one meaning rotate to the next one. Many words also have several sentences, and practice moves to another one each time. Missed and skipped meanings stay in review.</p>
     <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
     <p>Published passages link to their sources after you answer and in the word bank. Ellipses show omissions. Line breaks and quotation marks may vary by edition. Other practice sentences are labeled as examples.</p>
@@ -149,7 +150,7 @@ function validated(d){
     const questions=r.questions.map((q,i)=>{
       check(valid(q.term,q.si)&&Array.isArray(q.choices)&&q.choices.length===5&&q.choices.includes(q.term)&&q.choices.every(t=>string(t,60))&&new Set(q.choices).size===5);
       check((q.pick===null&&i>=r.i)||((q.pick===''||q.choices.includes(q.pick))&&i<=r.i));
-      return {term:q.term,si:q.si,pick:q.pick,choices:q.choices,hint:!!q.hint};
+      return {term:q.term,si:q.si,li:number(q.li)?q.li:0,pick:q.pick,choices:q.choices,hint:!!q.hint};
     });
     // Sessions saved by earlier versions had a fixed length. Continue one that
     // was not finished as an endless category, and drop the rest.

@@ -14,7 +14,7 @@ function filled(term,sense,done){
   return esc(left)+(done?`<mark>${esc(printed)}</mark>`:'<span class="blank" role="img" aria-label="blank"></span>')+esc(right);
 }
 function page(q){
-  const w=byTerm(q.term),s=w.senses[q.si],done=q.pick!==null;
+  const w=byTerm(q.term),s=sentence(w.senses[q.si],q.li),done=q.pick!==null;
   const context=done||state.mode==='context',line=context?s.line:s.meaning;
   const style=line.includes('\n')?'verse':line.length>104?'long':'';
   return `<article class="page">
@@ -27,7 +27,7 @@ function page(q){
   </article>`;
 }
 function choices(q){
-  const s=byTerm(q.term).senses[q.si],ctx=state.mode==='context';
+  const s=sentence(byTerm(q.term).senses[q.si],q.li),ctx=state.mode==='context';
   return `<section class="question" aria-labelledby="choose">
     <h2 id="choose">${ctx?'Choose the missing word':'Which word fits this definition?'}</h2>
     <div class="answers">${q.choices.map((term,i)=>`<button class="option" data-choice="${i}" aria-keyshortcuts="${letters[i]}"><span class="key">${letters[i]}</span>${esc(term)}<span class="arrow">${icon('arrow')}</span></button>`).join('')}</div>

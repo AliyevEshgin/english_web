@@ -349,7 +349,19 @@
           "title": "Portraits from Memory",
           "place": "1956",
           "url": "https://en.wikiquote.org/wiki/Bertrand_Russell#:~:text=Mystery%20is%20always%20annoying%2C%20and%20is%20usually"
-        }
+        },
+        "extra": [
+          {
+            "line": "If you are distressed by anything external, the pain is not | to the thing itself, but to your estimate of it …",
+            "hint": "The pain has a different cause.",
+            "ref": {
+              "author": "Marcus Aurelius",
+              "title": "Meditations",
+              "place": "VII, 11",
+              "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=If%20you%20are%20distressed%20by%20anything%20external"
+            }
+          }
+        ]
       }
     ]
   },
@@ -640,6 +652,18 @@
           "peasant",
           "hedonist",
           "usher"
+        ],
+        "extra": [
+          {
+            "line": "\"Let your occupations be few,\" says the |, \"if you would lead a tranquil life.\"",
+            "hint": "This wise person gives advice about a calm life.",
+            "ref": {
+              "author": "Marcus Aurelius",
+              "title": "Meditations",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=Let%20your%20occupations%20be%20few%2C%22%20says%20the"
+            }
+          }
         ]
       }
     ]
@@ -712,7 +736,19 @@
           "title": "Meditations for Living in Balance",
           "place": "As quoted by Anne Wilson Schaef, 2000",
           "url": "https://en.wikiquote.org/wiki/Tenzin_Gyatso,_14th_Dalai_Lama#:~:text=If%20you%20want%20others%20to%20be%20happy"
-        }
+        },
+        "extra": [
+          {
+            "line": "Love and | are necessities, not luxuries. Without them humanity cannot survive.",
+            "hint": "It goes with love, and people need it.",
+            "ref": {
+              "author": "The Dalai Lama",
+              "title": "As quoted in A Small Drop of Ink",
+              "place": "2003",
+              "url": "https://en.wikiquote.org/wiki/Tenzin_Gyatso,_14th_Dalai_Lama#:~:text=Love%20and%20compassion%20are%20necessities%2C%20not%20luxuries"
+            }
+          }
+        ]
       }
     ]
   },
@@ -842,6 +878,18 @@
           "infatuation",
           "deficiency",
           "demarcation"
+        ],
+        "extra": [
+          {
+            "line": "The truest wisdom is a resolute |.",
+            "hint": "You decide, and you do not give up.",
+            "ref": {
+              "author": "Napoleon",
+              "title": "Quoted in Self-Help by Samuel Smiles",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/935"
+            }
+          }
         ]
       }
     ]
@@ -1007,7 +1055,20 @@
           "title": "The Art of War",
           "place": "Chapter 5 · Translated by Lionel Giles",
           "url": "https://www.gutenberg.org/cache/epub/132/pg132-images.html#:~:text=There%20are%20not%20more%20than%20five%20musical%20notes"
-        }
+        },
+        "extra": [
+          {
+            "line": "… the father is perceived as an obstacle to the mother; this | the Oedipus complex.",
+            "hint": "One thing causes another.",
+            "ref": {
+              "author": "Sigmund Freud",
+              "title": "The Ego and the Id",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Sigmund_Freud#:~:text=the%20father%20is%20perceived%20as%20an%20obstacle"
+            },
+            "form": "gives rise to"
+          }
+        ]
       }
     ]
   },
@@ -1056,7 +1117,19 @@
           "title": "The Rambler",
           "place": "No. 110",
           "url": "https://en.wikiquote.org/wiki/Hope#:~:text=When%20there%20is%20no%20hope%2C%20there%20can"
-        }
+        },
+        "extra": [
+          {
+            "line": "No man can succeed in a line of | which he does not like.",
+            "hint": "It means serious work toward an aim.",
+            "ref": {
+              "author": "Napoleon Hill",
+              "title": "Think and Grow Rich",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Napoleon_Hill#:~:text=No%20man%20can%20succeed%20in%20a%20line"
+            }
+          }
+        ]
       }
     ]
   },
@@ -1355,6 +1428,18 @@
           "conform",
           "loiter",
           "await"
+        ],
+        "extra": [
+          {
+            "line": "To come up with the idea that you can | with the future is the major idea of humankind.",
+            "hint": "You give up something now to get something better later.",
+            "ref": {
+              "author": "Jordan Peterson",
+              "title": "Biblical Series IV",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Jordan_Peterson#:~:text=To%20come%20up%20with%20the%20idea%20that"
+            }
+          }
         ]
       },
       {
@@ -1784,7 +1869,29 @@
           "url": "https://www.gutenberg.org/cache/epub/102/pg102-images.html#:~:text=Courage%20is%20resistance%20to%20fear%2C%20mastery%20of"
         },
         "form": "Courage",
-        "reading": "Brave people still feel fear. They control it."
+        "reading": "Brave people still feel fear. They control it.",
+        "extra": [
+          {
+            "line": "| is not the absence of fear but the awareness that something else is more important.",
+            "hint": "You are afraid, but you act.",
+            "ref": {
+              "author": "Stephen Covey",
+              "title": "Foreword to Prisoners of Our Thoughts",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Stephen_Covey#:~:text=Courage%20is%20not%20the%20absence%20of%20fear"
+            }
+          },
+          {
+            "line": "Mental clarity is the child of |, not the other way around.",
+            "hint": "Being brave comes first, and clear thinking follows.",
+            "ref": {
+              "author": "Nassim Nicholas Taleb",
+              "title": "The Bed of Procrustes",
+              "place": "p. 57",
+              "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=Mental%20clarity%20is%20the%20child%20of%20courage"
+            }
+          }
+        ]
       }
     ]
   },
@@ -1858,7 +1965,19 @@
           "url": "https://www.gutenberg.org/cache/epub/9105/pg9105-images.html#:~:text=Hypocrisy%20is%20the%20homage%20vice%20pays%20to"
         },
         "form": "Hypocrisy",
-        "reading": "When bad people pretend to be good, they admit that goodness is worth respecting."
+        "reading": "When bad people pretend to be good, they admit that goodness is worth respecting.",
+        "extra": [
+          {
+            "line": "At the entrance of a second person, | begins.",
+            "hint": "Alone we are honest. With other people we start to pretend.",
+            "ref": {
+              "author": "Ralph Waldo Emerson",
+              "title": "Friendship",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/16643"
+            }
+          }
+        ]
       }
     ]
   },
@@ -1997,7 +2116,19 @@
           "place": "Prologue",
           "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=From%20ancient%20grudge%20break%20to%20new%20mutiny"
         },
-        "reading": "The opening of the play: an old hatred between two families turns into new fighting in the streets."
+        "reading": "The opening of the play: an old hatred between two families turns into new fighting in the streets.",
+        "extra": [
+          {
+            "line": "I do not forget any good deed done to me & I do not carry a | for a bad one.",
+            "hint": "He remembers good things and forgives bad ones.",
+            "ref": {
+              "author": "Viktor Frankl",
+              "title": "Man’s Search for Meaning",
+              "place": "As quoted on Goodreads",
+              "url": "https://www.goodreads.com/work/quotes/3389674-ein-psycholog-erlebt-das-konzentrationslager"
+            }
+          }
+        ]
       }
     ]
   },
@@ -2201,6 +2332,18 @@
           "contingent",
           "incompatible",
           "nominal"
+        ],
+        "extra": [
+          {
+            "line": "Large organizations cannot be |. A large organization is effective through its mass rather than through its agility.",
+            "hint": "Big companies find it hard to change and do many different things.",
+            "ref": {
+              "author": "Peter Drucker",
+              "title": "The Age of Discontinuity",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Peter_Drucker#:~:text=Large%20organizations%20cannot%20be%20versatile.%20A%20large"
+            }
+          }
         ]
       }
     ]
@@ -2321,7 +2464,19 @@
           "place": "Book V",
           "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=In%20the%20morning%2C%20when%20thou%20art%20sluggish"
         },
-        "reading": "A Roman emperor’s advice to himself for mornings when he did not want to get up."
+        "reading": "A Roman emperor’s advice to himself for mornings when he did not want to get up.",
+        "extra": [
+          {
+            "line": "… increases are of | growth, but the way to ruin is rapid.",
+            "hint": "It is the opposite of “rapid”.",
+            "ref": {
+              "author": "Seneca",
+              "title": "Letters to Lucilius",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Seneca_the_Younger#:~:text=increases%20are%20of%20sluggish%20growth%2C%20but%20the"
+            }
+          }
+        ]
       }
     ],
     "compare": [
@@ -2492,7 +2647,19 @@
           "place": "Film, 1996",
           "url": "https://en.wikiquote.org/wiki/Star_Trek:_First_Contact#:~:text=Your%20culture%20will%20adapt%20to%20service%20us"
         },
-        "reading": "The Borg say this to everyone they are about to conquer."
+        "reading": "The Borg say this to everyone they are about to conquer.",
+        "extra": [
+          {
+            "line": "It is | to argue as to which single leaf, which design of branch, or which attractive flower you like …",
+            "hint": "There is no point in arguing about it.",
+            "ref": {
+              "author": "Bruce Lee",
+              "title": "Striking Thoughts",
+              "place": "p. 11",
+              "url": "https://en.wikiquote.org/wiki/Bruce_Lee#:~:text=It%20is%20futile%20to%20argue%20as%20to"
+            }
+          }
+        ]
       }
     ]
   },
@@ -2565,6 +2732,29 @@
           "peel off",
           "pass up",
           "explain away"
+        ],
+        "extra": [
+          {
+            "line": "The youth who | by being afraid to speak what he thinks will usually end by being afraid to think what he wishes.",
+            "hint": "It is the opposite of “end”.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            },
+            "form": "starts out"
+          },
+          {
+            "line": "We should | every morning with a clean slate.",
+            "hint": "It is about the beginning of the day.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
         ]
       }
     ]
@@ -2681,7 +2871,19 @@
           "title": "Harijan",
           "place": "19 November 1938",
           "url": "https://en.wikiquote.org/wiki/Mahatma_Gandhi#:~:text=A%20small%20body%20of%20determined%20spirits%20fired"
-        }
+        },
+        "extra": [
+          {
+            "line": "Everything considered, a | soul will always manage.",
+            "hint": "This person does not give up.",
+            "ref": {
+              "author": "Albert Camus",
+              "title": "The Myth of Sisyphus",
+              "place": "An Absurd Reasoning",
+              "url": "https://en.wikiquote.org/wiki/Albert_Camus#:~:text=Everything%20considered%2C%20a%20determined%20soul%20will%20always"
+            }
+          }
+        ]
       }
     ]
   },
@@ -2970,6 +3172,18 @@
           "in particular",
           "right away",
           "of note"
+        ],
+        "extra": [
+          {
+            "line": "Absolute size by itself is no indicator of success and achievement, | of managerial competence.",
+            "hint": "If the first thing is not true, the second is even less likely.",
+            "ref": {
+              "author": "Peter Drucker",
+              "title": "Management",
+              "place": "p. 672",
+              "url": "https://en.wikiquote.org/wiki/Peter_Drucker#:~:text=Absolute%20size%20by%20itself%20is%20no%20indicator"
+            }
+          }
         ]
       }
     ]
@@ -3093,7 +3307,19 @@
           "place": "30 January 1969",
           "url": "https://en.wikiquote.org/wiki/John_Lennon#:~:text=I%E2%80%99d%20like%20to%20say%20%E2%80%9Cthank%20you%E2%80%9D%20on"
         },
-        "reading": "Lennon’s joke at the end of the last Beatles concert. They were already the most famous band in the world."
+        "reading": "Lennon’s joke at the end of the last Beatles concert. They were already the most famous band in the world.",
+        "extra": [
+          {
+            "line": "There is nothing more useful in combating the tragedy of life than to struggle with all your soul | the good.",
+            "hint": "You fight for the good, as if you represented it.",
+            "ref": {
+              "author": "Jordan Peterson",
+              "title": "Harvard talk, 2017",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Jordan_Peterson#:~:text=There%20is%20nothing%20more%20useful%20in%20combating"
+            }
+          }
+        ]
       }
     ]
   },
@@ -3145,7 +3371,19 @@
           "url": "https://en.wikiquote.org/wiki/Kurt_Vonnegut#:~:text=Peculiar%20travel%20suggestions%20are%20dancing%20lessons%20from"
         },
         "form": "Peculiar",
-        "reading": "When life sends you somewhere strange, go and enjoy it."
+        "reading": "When life sends you somewhere strange, go and enjoy it.",
+        "extra": [
+          {
+            "line": "Some people have the | quality of touching the best that is in us; others stir up the bad.",
+            "hint": "The quality is unusual.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
+        ]
       }
     ]
   },
@@ -3240,7 +3478,19 @@
           "place": "Of Counsel",
           "url": "https://www.gutenberg.org/cache/epub/575/pg575-images.html#:~:text=a%20remedy%20worse%20than%20the%20disease"
         },
-        "reading": "Now a common saying. It describes a solution that does more harm than the problem."
+        "reading": "Now a common saying. It describes a solution that does more harm than the problem.",
+        "extra": [
+          {
+            "line": "There is only one known | for the victims of indecision, and that is prompt decision.",
+            "hint": "It solves the problem.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
+        ]
       }
     ]
   },
@@ -3721,6 +3971,18 @@
           "versatile",
           "receptive",
           "auspicious"
+        ],
+        "extra": [
+          {
+            "line": "… an athlete in the greatest of all contests—the struggle not to be | by anything that happens.",
+            "hint": "Don't let events become too much for you.",
+            "ref": {
+              "author": "Marcus Aurelius",
+              "title": "Meditations",
+              "place": "III, 4",
+              "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=an%20athlete%20in%20the%20greatest%20of%20all"
+            }
+          }
         ]
       }
     ]
@@ -4105,7 +4367,19 @@
           "title": "The Road to the Sea",
           "place": "The Collected Stories",
           "url": "https://en.wikiquote.org/wiki/Arthur_C._Clarke#:~:text=Great%20art%20and%20domestic%20bliss%20are%20mutually"
-        }
+        },
+        "extra": [
+          {
+            "line": "Happiness is | with stagnation.",
+            "hint": "The two cannot exist together.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
+        ]
       }
     ]
   },
@@ -4354,7 +4628,29 @@
           "place": "Act 2, scene 1 · Duke Senior",
           "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Sweet%20are%20the%20uses%20of%20adversity"
         },
-        "reading": "Hard times can be good for you. They are like an ugly toad that, in old stories, has a jewel inside its head."
+        "reading": "Hard times can be good for you. They are like an ugly toad that, in old stories, has a jewel inside its head.",
+        "extra": [
+          {
+            "line": "Every | has the seed of an equivalent or greater benefit.",
+            "hint": "Hard times can bring something good.",
+            "ref": {
+              "author": "Napoleon Hill",
+              "title": "Success Through a Positive Mental Attitude",
+              "place": "With W. Clement Stone, 1960",
+              "url": "https://en.wikiquote.org/wiki/Napoleon_Hill#:~:text=Every%20adversity%20has%20the%20seed%20of%20an"
+            }
+          },
+          {
+            "line": "It is not every calamity that is a curse, and early | is often a blessing.",
+            "hint": "Early difficulties can make a person stronger.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
+        ]
       }
     ]
   },
@@ -4579,7 +4875,29 @@
           "url": "https://www.gutenberg.org/cache/epub/1365/pg1365-images.html#:~:text=The%20heights%20by%20great%20men%20reached%20and"
         },
         "form": "attained",
-        "reading": "Success did not come suddenly. They worked at night while other people were sleeping."
+        "reading": "Success did not come suddenly. They worked at night while other people were sleeping.",
+        "extra": [
+          {
+            "line": "To | knowledge, add things every day.",
+            "hint": "It means “to reach” or “to gain”.",
+            "ref": {
+              "author": "Laozi",
+              "title": "Tao Te Ching",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Laozi#:~:text=To%20attain%20knowledge%2C%20add%20things%20every%20day"
+            }
+          },
+          {
+            "line": "Simplicity is not so simple to |.",
+            "hint": "It is hard to reach.",
+            "ref": {
+              "author": "Nassim Nicholas Taleb",
+              "title": "Antifragile",
+              "place": "p. 11",
+              "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=Simplicity%20is%20not%20so%20simple%20to%20attain"
+            }
+          }
+        ]
       }
     ]
   },
@@ -4986,6 +5304,18 @@
           "behold",
           "attain",
           "await"
+        ],
+        "extra": [
+          {
+            "line": "… the pain is not due to the thing itself, but to your estimate of it; and this you have the power to | at any moment.",
+            "hint": "You can take your judgment back.",
+            "ref": {
+              "author": "Marcus Aurelius",
+              "title": "Meditations",
+              "place": "VII, 11",
+              "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=the%20pain%20is%20not%20due%20to%20the"
+            }
+          }
         ]
       }
     ]
@@ -5139,7 +5469,29 @@
           "place": "Chapter 3",
           "url": "https://www.gutenberg.org/cache/epub/16/pg16-images.html#:~:text=every%20time%20a%20child%20says%2C%20%E2%80%98I%20don%E2%80%99t%20believe"
         },
-        "reading": "Peter Pan is telling Wendy why there are so few fairies left."
+        "reading": "Peter Pan is telling Wendy why there are so few fairies left.",
+        "extra": [
+          {
+            "line": "No matter if they call you a visionary, a crank, or a dreamer; you must | yourself.",
+            "hint": "Trust that you can do it.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          },
+          {
+            "line": "The future belongs to those who | the beauty of their dreams.",
+            "hint": "They trust their dreams.",
+            "ref": {
+              "author": "Eleanor Roosevelt",
+              "title": "Attributed",
+              "place": "No original source is known",
+              "url": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt#:~:text=The%20future%20belongs%20to%20those%20who%20believe"
+            }
+          }
+        ]
       }
     ]
   },
@@ -5976,7 +6328,19 @@
           "title": "A Brave and Startling Truth",
           "place": "1995",
           "url": "https://en.wikiquote.org/wiki/Maya_Angelou#:~:text=It%20is%20possible%20and%20imperative%20that%20we"
-        }
+        },
+        "extra": [
+          {
+            "line": "Courage and an optimistic outlook upon life are | to the winner.",
+            "hint": "The winner must have them.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
+        ]
       }
     ]
   },
@@ -6655,6 +7019,18 @@
           "dreary",
           "runaway",
           "insolent"
+        ],
+        "extra": [
+          {
+            "line": "A man should conceive of a | purpose in his heart, and set out to accomplish it.",
+            "hint": "The aim should be right and fair.",
+            "ref": {
+              "author": "James Allen",
+              "title": "As a Man Thinketh",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/4507"
+            }
+          }
         ]
       }
     ],
@@ -6754,7 +7130,20 @@
           "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=Data%21%20data%21%20data%21%E2%80%9D%20he%20cried%20impatiently.%20%E2%80%9CI"
         },
         "form": "bricks",
-        "reading": "Holmes means that he cannot solve a case without facts."
+        "reading": "Holmes means that he cannot solve a case without facts.",
+        "extra": [
+          {
+            "line": "Man is not merely the architect of his own fate, but he must lay the | himself.",
+            "hint": "People build houses with them.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            },
+            "form": "bricks"
+          }
+        ]
       }
     ]
   },
@@ -6812,7 +7201,29 @@
           "place": "1968",
           "url": "https://en.wikiquote.org/wiki/Martin_Luther_King_Jr.#:~:text=Ultimately%20a%20genuine%20leader%20is%20not%20a"
         },
-        "reading": "A real leader does not wait until everyone agrees. They help people reach agreement."
+        "reading": "A real leader does not wait until everyone agrees. They help people reach agreement.",
+        "extra": [
+          {
+            "line": "| love is volitional rather than emotional.",
+            "hint": "This love is real. It is a choice, not only a feeling.",
+            "ref": {
+              "author": "M. Scott Peck",
+              "title": "The Road Less Traveled",
+              "place": "As quoted on Goodreads",
+              "url": "https://www.goodreads.com/work/quotes/2747475-the-road-less-traveled-a-new-psychology-of-love-traditional-values-a"
+            }
+          },
+          {
+            "line": "Concentrate every minute like a Roman—like a man—on doing what's in front of you with precise and | seriousness …",
+            "hint": "The seriousness is real, not a show.",
+            "ref": {
+              "author": "Marcus Aurelius",
+              "title": "Meditations",
+              "place": "II, 5",
+              "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=Concentrate%20every%20minute%20like%20a%20Roman%E2%80%94like%20a"
+            }
+          }
+        ]
       }
     ]
   },
@@ -7012,7 +7423,20 @@
           "place": "Chapter LII · Pudd’nhead Wilson’s New Calendar",
           "url": "https://www.gutenberg.org/cache/epub/2895/pg2895-images.html#:~:text=Wrinkles%20should%20merely%20indicate%20where%20smiles%20have"
         },
-        "form": "Wrinkles"
+        "form": "Wrinkles",
+        "extra": [
+          {
+            "line": "| that mar are drawn by folly, passion, and pride.",
+            "hint": "They are lines on a face.",
+            "ref": {
+              "author": "James Allen",
+              "title": "As a Man Thinketh",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/4507"
+            },
+            "form": "Wrinkles"
+          }
+        ]
       }
     ]
   },
@@ -7063,6 +7487,18 @@
           "laughter",
           "deficit",
           "ingenuity"
+        ],
+        "extra": [
+          {
+            "line": "The first requisite of civilization, therefore, is that of justice—that is, the | that a law once made will not be broken in favour of an individual.",
+            "hint": "People need to be sure of it, like a promise.",
+            "ref": {
+              "author": "Sigmund Freud",
+              "title": "Civilization and Its Discontents",
+              "place": "Ch. 3",
+              "url": "https://en.wikiquote.org/wiki/Sigmund_Freud#:~:text=The%20first%20requisite%20of%20civilization%2C%20therefore%2C%20is"
+            }
+          }
         ]
       }
     ],
@@ -7292,7 +7728,20 @@
           "title": "Interview, December 1930",
           "place": "Attributed in The Encarta Book of Quotations",
           "url": "https://en.wikiquote.org/wiki/Albert_Einstein#:~:text=I%20never%20think%20of%20the%20future.%20It"
-        }
+        },
+        "extra": [
+          {
+            "line": "Risk is what's left over when you think you've | everything.",
+            "hint": "You believe that you have forgotten nothing.",
+            "ref": {
+              "author": "Morgan Housel",
+              "title": "The Psychology of Money",
+              "place": "As quoted on Goodreads",
+              "url": "https://www.goodreads.com/work/quotes/65374007-the-psychology-of-money-timeless-lessons-on-wealth-greed-and-happines"
+            },
+            "form": "thought of"
+          }
+        ]
       }
     ]
   },
@@ -7314,6 +7763,18 @@
           "ingratitude",
           "laughter",
           "appetite"
+        ],
+        "extra": [
+          {
+            "line": "Too much guidance and | hinder the formation of habits of self-help.",
+            "hint": "Too much control is bad for a learner.",
+            "ref": {
+              "author": "Samuel Smiles",
+              "title": "Self-Help",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/935"
+            }
+          }
         ]
       }
     ],
@@ -7447,7 +7908,19 @@
           "title": "Antifragile",
           "place": "2012",
           "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=The%20fragile%20wants%20tranquility%2C%20the%20antifragile%20grows"
-        }
+        },
+        "extra": [
+          {
+            "line": "For the |, an error is information.",
+            "hint": "Strong people learn from an error and do not break.",
+            "ref": {
+              "author": "Nassim Nicholas Taleb",
+              "title": "The Bed of Procrustes",
+              "place": "p. 72",
+              "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=For%20the%20robust%2C%20an%20error%20is%20information"
+            }
+          }
+        ]
       }
     ]
   },
@@ -7469,6 +7942,19 @@
           "exude",
           "phase out",
           "audit"
+        ],
+        "extra": [
+          {
+            "line": "If a man has been his mother’s undisputed darling he | throughout life the triumphant feeling …",
+            "hint": "He keeps the feeling all his life.",
+            "ref": {
+              "author": "Sigmund Freud",
+              "title": "A Childhood Recollection",
+              "place": "1917",
+              "url": "https://en.wikiquote.org/wiki/Sigmund_Freud#:~:text=If%20a%20man%20has%20been%20his%20mother%E2%80%99s"
+            },
+            "form": "retains"
+          }
         ]
       }
     ]
@@ -8026,7 +8512,19 @@
           "place": "Act 2, scene 7 · Amiens, singing",
           "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Blow%2C%20blow%2C%20thou%20winter%20wind"
         },
-        "reading": "The cold winter wind hurts less than a person who forgets the help you gave them."
+        "reading": "The cold winter wind hurts less than a person who forgets the help you gave them.",
+        "extra": [
+          {
+            "line": "We learn the most from fools ... yet we pay them back with the worst |.",
+            "hint": "We never thank them.",
+            "ref": {
+              "author": "Nassim Nicholas Taleb",
+              "title": "The Bed of Procrustes",
+              "place": "p. 85",
+              "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=We%20learn%20the%20most%20from%20fools"
+            }
+          }
+        ]
       }
     ]
   },
@@ -8228,7 +8726,19 @@
           "url": "https://en.wikiquote.org/wiki/The_Princess_Bride_(film)#:~:text=Get%20used%20to%20disappointment"
         },
         "form": "Get used to",
-        "reading": "Inigo asks the masked man who he is. The man refuses to say, and gives this answer."
+        "reading": "Inigo asks the masked man who he is. The man refuses to say, and gives this answer.",
+        "extra": [
+          {
+            "line": "That’s the problem, we do | things.",
+            "hint": "After some time, nothing seems strange or special.",
+            "ref": {
+              "author": "Paulo Coelho",
+              "title": "The Zahir",
+              "place": "p. 226",
+              "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=That%E2%80%99s%20the%20problem%2C%20we%20do%20get%20used"
+            }
+          }
+        ]
       }
     ]
   },
@@ -8857,6 +9367,19 @@
           "top off",
           "think of",
           "keep up"
+        ],
+        "extra": [
+          {
+            "line": "We are | by too much caution.",
+            "hint": "Being too careful stops us from acting.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            },
+            "form": "held back"
+          }
         ]
       }
     ]
@@ -8886,7 +9409,19 @@
           "place": "5 September 1952",
           "url": "https://en.wikiquote.org/wiki/Adlai_Stevenson_II#:~:text=Man%20does%20not%20live%20by%20words%20alone"
         },
-        "reading": "“To eat your words” means to admit that what you said was wrong."
+        "reading": "“To eat your words” means to admit that what you said was wrong.",
+        "extra": [
+          {
+            "line": "Defeat is for those who, | their fears, live with enthusiasm and faith.",
+            "hint": "They are afraid, but it does not stop them.",
+            "ref": {
+              "author": "Paulo Coelho",
+              "title": "Manuscript Found in Accra",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=Defeat%20is%20for%20those%20who%2C%20despite%20their"
+            }
+          }
+        ]
       }
     ]
   },
@@ -8974,6 +9509,18 @@
           "ingratitude",
           "appetite",
           "nepotism"
+        ],
+        "extra": [
+          {
+            "line": "Secretiveness repels as much as | attracts.",
+            "hint": "It is the opposite of secretiveness.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
         ]
       }
     ],
@@ -9031,7 +9578,19 @@
           "place": "1961",
           "url": "https://en.wikiquote.org/wiki/Joseph_Heller#:~:text=The%20Texan%20turned%20out%20to%20be%20good%2Dnatured"
         },
-        "reading": "The joke is that he was so nice that everyone began to hate him."
+        "reading": "The joke is that he was so nice that everyone began to hate him.",
+        "extra": [
+          {
+            "line": "Without courage we cannot practice any other virtue with consistency. We can't be kind, true, merciful, |, or honest.",
+            "hint": "It is a good quality, close to “kind”.",
+            "ref": {
+              "author": "Maya Angelou",
+              "title": "As quoted in USA Today",
+              "place": "5 March 1988",
+              "url": "https://en.wikiquote.org/wiki/Maya_Angelou#:~:text=Without%20courage%20we%20cannot%20practice%20any%20other"
+            }
+          }
+        ]
       }
     ]
   },
@@ -9358,7 +9917,29 @@
           "place": "On how to make a speech",
           "url": "https://en.wikiquote.org/wiki/Franklin_D._Roosevelt#:~:text=Be%20sincere%2C%20be%20brief%2C%20be%20seated"
         },
-        "reading": "His three rules for a good speech: be honest, keep it short, then sit down."
+        "reading": "His three rules for a good speech: be honest, keep it short, then sit down.",
+        "extra": [
+          {
+            "line": "Nothing in the world is more dangerous than | ignorance and conscientious stupidity.",
+            "hint": "These people really believe what they say.",
+            "ref": {
+              "author": "Martin Luther King Jr.",
+              "title": "Strength to Love",
+              "place": "Ch. 4",
+              "url": "https://en.wikiquote.org/wiki/Martin_Luther_King_Jr.#:~:text=Nothing%20in%20the%20world%20is%20more%20dangerous"
+            }
+          },
+          {
+            "line": "A friend is a person with whom I may be |.",
+            "hint": "You do not have to pretend.",
+            "ref": {
+              "author": "Ralph Waldo Emerson",
+              "title": "Friendship",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/16643"
+            }
+          }
+        ]
       }
     ]
   },
@@ -9612,7 +10193,19 @@
           "title": "National Self-Sufficiency",
           "place": "1933",
           "url": "https://en.wikiquote.org/wiki/John_Maynard_Keynes#:~:text=Words%20ought%20to%20be%20a%20little%20wild"
-        }
+        },
+        "extra": [
+          {
+            "line": "He was a man who looked at what | be done, not to the reputation which is got by a man's acts.",
+            "hint": "He asked what was right.",
+            "ref": {
+              "author": "Marcus Aurelius",
+              "title": "Meditations",
+              "place": "I, 16",
+              "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=He%20was%20a%20man%20who%20looked%20at"
+            }
+          }
+        ]
       }
     ]
   },
@@ -9676,6 +10269,2695 @@
     ],
     "compare": [
       "say"
+    ]
+  },
+  {
+    "term": "whereabouts",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The place where a person or thing is.",
+        "line": "Police are asking for help in finding the | of the missing boy.",
+        "hint": "The police want to know where he is.",
+        "example": "Her exact whereabouts are still unknown.",
+        "choices": [
+          "disposition",
+          "rebuttal",
+          "onset",
+          "tenet"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "cut up",
+    "level": "A2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To cut something into small pieces.",
+        "line": "Could you | the carrots for the soup?",
+        "hint": "Use a knife.",
+        "example": "Dad cut up the pizza and gave everyone a slice.",
+        "choices": [
+          "pile up",
+          "get around",
+          "pinch off",
+          "get in"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "for a while",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "For a period of time, not very long and not exact.",
+        "line": "Sit down and rest |; you look tired.",
+        "hint": "It means “for some time”.",
+        "example": "I haven't seen him for a while.",
+        "choices": [
+          "as much",
+          "far away",
+          "in lieu of",
+          "much as"
+        ],
+        "extra": [
+          {
+            "line": "Walking away may hurt |, but your heart will eventually heal.",
+            "hint": "The pain will not last forever.",
+            "ref": {
+              "author": "Don Miguel Ruiz",
+              "title": "The Four Agreements",
+              "place": "As quoted on Goodreads",
+              "url": "https://www.goodreads.com/work/quotes/376130-the-four-agreements-a-practical-guide-to-personal-freedom"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "chevron",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A V-shaped mark or pattern.",
+        "line": "The sergeant's uniform had a | on each sleeve.",
+        "hint": "It is shaped like the letter V.",
+        "example": "Yellow chevrons on the road warned drivers of the sharp bend.",
+        "choices": [
+          "sediment",
+          "vault",
+          "glyph",
+          "partition"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "chirp",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make short, high sounds, as small birds and insects do.",
+        "line": "Birds began to | outside my window at dawn.",
+        "hint": "Birds make this sound.",
+        "example": "The smoke alarm chirps when its battery is low.",
+        "choices": [
+          "drip",
+          "taper",
+          "sweep",
+          "recline"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "taper",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To become gradually narrower at one end, or gradually less.",
+        "line": "The candle is wide at the bottom and | to a point.",
+        "hint": "It gets narrower.",
+        "example": "Runners taper their training in the week before a race.",
+        "choices": [
+          "overhaul",
+          "abide",
+          "aggregate",
+          "chirp"
+        ],
+        "form": "tapers"
+      }
+    ]
+  },
+  {
+    "term": "rebuttal",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A statement that says an argument is wrong and gives reasons.",
+        "line": "The lawyer had two minutes to give a | to the claim.",
+        "hint": "It is an answer that disagrees.",
+        "example": "Her article was a calm rebuttal of his theory.",
+        "choices": [
+          "dilemma",
+          "caveat",
+          "backlash",
+          "vault"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "convey",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To communicate a feeling, idea or message.",
+        "line": "Words cannot | how grateful I am.",
+        "hint": "It is close to “express”.",
+        "example": "His tone conveyed more anger than his words did.",
+        "choices": [
+          "confiscate",
+          "declutter",
+          "terminate",
+          "avenge"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "stratified",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Arranged in separate layers or levels.",
+        "line": "Society was deeply |, and few people ever moved up a class.",
+        "hint": "Think of layers, one above another.",
+        "example": "The rock is stratified, with a dark band every few centimeters.",
+        "choices": [
+          "volatile",
+          "jagged",
+          "contemplative",
+          "heartwarming"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sediment",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Solid material that settles at the bottom of a liquid.",
+        "line": "Leave the wine to stand until the | sinks to the bottom.",
+        "hint": "It collects at the bottom.",
+        "example": "The river carries tons of sediment to the sea.",
+        "choices": [
+          "glyph",
+          "meadow",
+          "dogma",
+          "backlash"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "instantiate",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To create a real example of something abstract; in programming, to create an object from a class.",
+        "line": "In Java, you | a class with the word “new”.",
+        "hint": "Programmers do this to get an object.",
+        "example": "The code instantiates one player object for each user.",
+        "choices": [
+          "offset",
+          "yearn",
+          "uphold",
+          "entice"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "jagged",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having a rough edge with many sharp points.",
+        "line": "He cut his hand on the | edge of the broken glass.",
+        "hint": "The edge is rough and sharp.",
+        "example": "Jagged mountains rose above the lake.",
+        "choices": [
+          "ductile",
+          "dedicated",
+          "explicit",
+          "stratified"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "foothill",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A low hill at the bottom of a mountain or mountain range.",
+        "line": "We camped in the | before climbing the mountain.",
+        "hint": "It comes before the high mountains.",
+        "example": "Their village lies in the foothills of the Alps.",
+        "choices": [
+          "burglar",
+          "lane",
+          "parking lot",
+          "vault"
+        ],
+        "form": "foothills"
+      }
+    ]
+  },
+  {
+    "term": "projector",
+    "level": "A2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A machine that shows pictures or films on a screen or wall.",
+        "line": "Connect your laptop to the | so that everyone can see the slides.",
+        "hint": "It throws a picture onto the wall.",
+        "example": "The projector stopped working in the middle of the film.",
+        "choices": [
+          "freezer",
+          "gauge",
+          "refrigerator",
+          "foothill"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "once in a blue moon",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "Very rarely.",
+        "line": "My brother lives abroad, so I see him only |.",
+        "hint": "It almost never happens.",
+        "example": "Once in a blue moon, we eat at an expensive restaurant.",
+        "choices": [
+          "for a while",
+          "just as",
+          "far away",
+          "thereabouts"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "billiards",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A game played on a table with long sticks and hard balls.",
+        "line": "They spent the evening playing | in the hotel bar.",
+        "hint": "Players hit balls with a long stick.",
+        "example": "You need a steady hand to be good at billiards.",
+        "choices": [
+          "confectionery",
+          "drainage",
+          "fire drill",
+          "revenge"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "discretion",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The ability to avoid upsetting people or giving away secrets; also, the freedom to decide.",
+        "line": "You can trust her |; she never repeats private conversations.",
+        "hint": "She is careful about what she says.",
+        "example": "Refunds are given at the manager's discretion.",
+        "choices": [
+          "fatigue",
+          "inadequacy",
+          "confinement",
+          "depletion"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "bias",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An unfair preference for or against someone or something.",
+        "line": "The study found a | against women in the hiring process.",
+        "hint": "It is not fair.",
+        "example": "Everyone has some bias, even good scientists.",
+        "choices": [
+          "onset",
+          "discretion",
+          "insight",
+          "rebuttal"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "erroneous",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Wrong; based on false information.",
+        "line": "The report was |, and the newspaper had to apologize.",
+        "hint": "It contained mistakes.",
+        "example": "He was arrested on the erroneous belief that he had a gun.",
+        "choices": [
+          "holistic",
+          "dedicated",
+          "explicit",
+          "ductile"
+        ],
+        "extra": [
+          {
+            "line": "In the light of a deeper knowledge and wider experience such judgment is found to be |.",
+            "hint": "The judgment is wrong.",
+            "ref": {
+              "author": "James Allen",
+              "title": "As a Man Thinketh",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/4507"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "explicit",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Clear and exact, with nothing hidden or left unsaid.",
+        "line": "She gave me | instructions, so I knew exactly what to do.",
+        "hint": "Nothing was left unclear.",
+        "example": "The rules are explicit about phones: none are allowed.",
+        "choices": [
+          "erroneous",
+          "volatile",
+          "miscellaneous",
+          "jagged"
+        ]
+      }
+    ],
+    "compare": [
+      "explicitly"
+    ]
+  },
+  {
+    "term": "undulation",
+    "ipa": "ˌʌndʒəˈleɪʃən",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A gentle rising and falling movement or shape, like waves.",
+        "line": "From the air, the | of the sand dunes looked like a sea.",
+        "hint": "Think of waves.",
+        "example": "Each undulation in the road made the car bounce.",
+        "choices": [
+          "partition",
+          "dogma",
+          "confinement",
+          "rebuttal"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "drip",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To fall in small drops.",
+        "line": "Water began to | from the ceiling into a bucket.",
+        "hint": "The water falls drop by drop.",
+        "example": "Your umbrella is dripping on the carpet.",
+        "choices": [
+          "sweep",
+          "chirp",
+          "recline",
+          "taper"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "as much",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "The same amount, or the thing that was just said.",
+        "line": "I thought |! I knew he was lying.",
+        "hint": "It means “exactly that”.",
+        "example": "She earns twice as much as I do.",
+        "choices": [
+          "even so",
+          "in that",
+          "for a while",
+          "far away"
+        ],
+        "extra": [
+          {
+            "line": "He weights losses about twice | as gains, which is normal.",
+            "hint": "Losing hurts two times more than winning pleases.",
+            "ref": {
+              "author": "Daniel Kahneman",
+              "title": "Thinking, Fast and Slow",
+              "place": "Ch. 26",
+              "url": "https://en.wikiquote.org/wiki/Daniel_Kahneman#:~:text=He%20weights%20losses%20about%20twice%20as%20much"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "have yet to",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Used to say that something has not happened so far.",
+        "line": "Scientists | find a cure for the common cold.",
+        "hint": "It has not happened until now.",
+        "example": "I have yet to meet anyone who likes that film.",
+        "choices": [
+          "err on the side of",
+          "make up your mind",
+          "get around",
+          "reflect on"
+        ],
+        "extra": [
+          {
+            "line": "What is a weed? A plant whose virtues | be discovered.",
+            "hint": "Nobody has discovered them so far.",
+            "ref": {
+              "author": "Ralph Waldo Emerson",
+              "title": "Fortune of the Republic",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson#:~:text=What%20is%20a%20weed%3F%20A%20plant%20whose"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "struck",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Surprised or impressed by something you notice.",
+        "line": "I was | by how kind everyone was on my first day.",
+        "hint": "Something made a strong impression on the speaker.",
+        "example": "She was struck by the silence of the forest.",
+        "choices": [
+          "depleted",
+          "rather",
+          "dedicated",
+          "sought"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "approach",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To come near to someone or something. It is used without “to”.",
+        "line": "Slow down as you | the crossing.",
+        "hint": "You come nearer to it.",
+        "example": "A stranger approached me and asked for directions.",
+        "choices": [
+          "terminate",
+          "yearn",
+          "avenge",
+          "overhaul"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "get in",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To enter a car or a building, or to arrive.",
+        "line": "| the car! We're going to be late.",
+        "hint": "Use it with “car” and “taxi”. With “bus”, use “get on”.",
+        "example": "What time does your train get in?",
+        "choices": [
+          "get down",
+          "pile up",
+          "cut up",
+          "get over"
+        ]
+      }
+    ],
+    "compare": [
+      "get out",
+      "get on"
+    ]
+  },
+  {
+    "term": "get out",
+    "level": "A2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To leave a car, a building or a room.",
+        "line": "The driver stopped, and we all had to | and push the car.",
+        "hint": "It is the opposite of “get in”.",
+        "example": "Get out! The building is on fire!",
+        "choices": [
+          "get around",
+          "pinch off",
+          "set back",
+          "get over"
+        ]
+      }
+    ],
+    "compare": [
+      "get in"
+    ]
+  },
+  {
+    "term": "disposition",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person's natural character or mood.",
+        "line": "She has a sunny | and is almost always smiling.",
+        "hint": "It describes what someone is usually like.",
+        "example": "He is a man of a nervous disposition.",
+        "choices": [
+          "depletion",
+          "partition",
+          "drainage",
+          "eventuality"
+        ],
+        "extra": [
+          {
+            "line": "A sweet, noble | is absolutely essential to the highest form of beauty.",
+            "hint": "Beauty needs a good character.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "surroundings",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Everything that is around a person or place. As an adjective, use “surrounding”.",
+        "line": "It took the cat a week to feel safe in its new |.",
+        "hint": "It means everything around the cat.",
+        "example": "The hotel is set in beautiful surroundings.",
+        "choices": [
+          "eventuality",
+          "tenet",
+          "rebuttal",
+          "backlash"
+        ],
+        "extra": [
+          {
+            "line": "| which men call unfavorable can not prevent the unfolding of your powers.",
+            "hint": "The place around you cannot stop you.",
+            "ref": {
+              "author": "Orison Swett Marden",
+              "title": "Pushing to the Front",
+              "place": "",
+              "url": "https://www.gutenberg.org/ebooks/21291"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "err on the side of",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "To choose the safer or more careful option when you are not sure.",
+        "line": "When you write to a client, | politeness.",
+        "hint": "If you are not sure, choose more of this, not less.",
+        "example": "Let's err on the side of caution and leave an hour early.",
+        "choices": [
+          "have yet to",
+          "make it through",
+          "in lieu of",
+          "break into"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "far away",
+    "level": "A1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "At a great distance. It is used without “in”.",
+        "line": "My grandparents live |, so we talk by video.",
+        "hint": "It is the opposite of “near”.",
+        "example": "We could hear thunder far away.",
+        "choices": [
+          "as much",
+          "even so",
+          "just as",
+          "in that"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "miscellaneous",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Of many different kinds that do not belong to one group.",
+        "line": "The drawer is full of | things: keys, batteries, string and old tickets.",
+        "hint": "The things do not go together.",
+        "example": "We spent fifty dollars on miscellaneous expenses.",
+        "choices": [
+          "contemplative",
+          "stratified",
+          "explicit",
+          "desperate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "just as",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "At the same moment that something happens, or in the same way.",
+        "line": "The phone rang | I was falling asleep.",
+        "hint": "The two things happened at the same moment.",
+        "example": "He is just as tall as his father.",
+        "choices": [
+          "in lieu of",
+          "far away",
+          "for a while",
+          "once in a blue moon"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "in that",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "For the reason that; used to explain what you have just said.",
+        "line": "I'm lucky | I have a job I love.",
+        "hint": "The second part explains the first.",
+        "example": "The two plans are similar in that both cost very little.",
+        "choices": [
+          "in lieu of",
+          "as much",
+          "for a while",
+          "far away"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "much as",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Although; even though someone does something very much.",
+        "line": "| I would love to come, I have to work tonight.",
+        "hint": "The second half is a surprise after the first.",
+        "example": "Much as we respect him, we cannot agree with him.",
+        "choices": [
+          "as much",
+          "in lieu of",
+          "for a while",
+          "far away"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "even so",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In spite of that.",
+        "line": "He had a high fever; |, he went to work.",
+        "hint": "It is close to “however”.",
+        "example": "The camera is expensive, but even so, it sells well.",
+        "choices": [
+          "in that",
+          "just as",
+          "viz.",
+          "inasmuch as"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "contemplative",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Thinking quietly and seriously.",
+        "line": "After the funeral, everyone was in a quiet, | mood.",
+        "hint": "People were lost in their thoughts.",
+        "example": "Fishing suits people with a contemplative nature.",
+        "choices": [
+          "volatile",
+          "erroneous",
+          "jagged",
+          "ductile"
+        ]
+      }
+    ],
+    "compare": [
+      "contemplate"
+    ]
+  },
+  {
+    "term": "overhaul",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To examine and repair or improve every part of something.",
+        "line": "The government promised to | the tax system from top to bottom.",
+        "hint": "Everything will be changed and improved.",
+        "example": "The mechanics overhaul each engine once a year.",
+        "choices": [
+          "abide",
+          "confer",
+          "yearn",
+          "entice"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "aggregate",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Total; formed by adding several amounts together.",
+        "line": "The team won by an | score of five to three over two games.",
+        "hint": "Add the scores together.",
+        "example": "Aggregate demand fell in the second quarter.",
+        "choices": [
+          "dedicated",
+          "contemplative",
+          "desperate",
+          "heartwarming"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "declutter",
+    "ipa": "diːˈklʌtɚ",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make a place tidy by getting rid of things you do not need.",
+        "line": "I want to | my closet and give half of my clothes away.",
+        "hint": "Fewer things, more space.",
+        "example": "Decluttering your desk can help you to think clearly.",
+        "choices": [
+          "abide",
+          "convey",
+          "confiscate",
+          "avenge"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "vault",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A strong room, often in a bank, where money and valuable things are kept safe.",
+        "line": "The bank keeps its gold in an underground |.",
+        "hint": "It has thick walls and a heavy door.",
+        "example": "The thieves needed six hours to open the vault.",
+        "choices": [
+          "meadow",
+          "lane",
+          "freezer",
+          "parking lot"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "insight",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A clear and deep understanding of something.",
+        "line": "Thank you for your |; it helped me to see the problem in a new way.",
+        "hint": "The person understood something deeply.",
+        "example": "The book gives a rare insight into life in prison.",
+        "choices": [
+          "fatigue",
+          "confinement",
+          "drainage",
+          "revenge"
+        ],
+        "extra": [
+          {
+            "line": "… for me a life of leisure is the product of philosophical |.",
+            "hint": "It means a deep understanding.",
+            "ref": {
+              "author": "Nassim Nicholas Taleb",
+              "title": "The Bed of Procrustes",
+              "place": "p. 84",
+              "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=for%20me%20a%20life%20of%20leisure%20is"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "get around",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To move from place to place, or to find a way to avoid a problem.",
+        "line": "The best way to | the city is by bicycle.",
+        "hint": "It is about traveling inside a place.",
+        "example": "He found a way to get around the new rules.",
+        "choices": [
+          "pile up",
+          "cut up",
+          "pinch off",
+          "get over"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "in lieu of",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Instead of.",
+        "line": "The family asked for donations to charity | flowers.",
+        "hint": "It is a formal way to say “instead of”.",
+        "example": "She took extra vacation days in lieu of pay.",
+        "choices": [
+          "in that",
+          "just as",
+          "inasmuch as",
+          "much as"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "avenge",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To punish someone who has harmed you or your family or friends.",
+        "line": "In the play, Hamlet must | his father's murder.",
+        "hint": "It is a verb. The noun is “revenge”.",
+        "example": "He swore to avenge his brother's death.",
+        "choices": [
+          "uphold",
+          "aggregate",
+          "offset",
+          "abide"
+        ],
+        "extra": [
+          {
+            "line": "When will our consciences grow so tender that we will act to prevent human misery rather than | it?",
+            "hint": "It means punishing someone after the harm is done.",
+            "ref": {
+              "author": "Eleanor Roosevelt",
+              "title": "As quoted by Hillary Rodham Clinton",
+              "place": "October 1998",
+              "url": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt#:~:text=When%20will%20our%20consciences%20grow%20so%20tender"
+            }
+          }
+        ]
+      }
+    ],
+    "compare": [
+      "revenge"
+    ]
+  },
+  {
+    "term": "revenge",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Harm that you do to someone because they harmed you.",
+        "line": "He wanted | on the man who had ruined his business.",
+        "hint": "He wants to hurt the man back.",
+        "example": "She hid his keys in revenge for the joke.",
+        "choices": [
+          "insight",
+          "discretion",
+          "approach",
+          "surroundings"
+        ],
+        "extra": [
+          {
+            "line": "The best | is not to be like your enemy.",
+            "hint": "Someone hurt you. This is the best answer.",
+            "ref": {
+              "author": "Marcus Aurelius",
+              "title": "Meditations",
+              "place": "VI, 6",
+              "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=The%20best%20revenge%20is%20not%20to%20be"
+            }
+          }
+        ]
+      }
+    ],
+    "compare": [
+      "avenge"
+    ]
+  },
+  {
+    "term": "freezer",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A machine that keeps food frozen, below zero degrees.",
+        "line": "Put the ice cream back in the | before it melts.",
+        "hint": "It is colder than a refrigerator.",
+        "example": "There is a pizza in the freezer if you are hungry.",
+        "choices": [
+          "refrigerator",
+          "vault",
+          "projector",
+          "lane"
+        ]
+      }
+    ],
+    "compare": [
+      "refrigerator"
+    ]
+  },
+  {
+    "term": "refrigerator",
+    "level": "A2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A kitchen machine that keeps food cold but not frozen; also called a “fridge”.",
+        "line": "Keep milk in the |, not the freezer, or it will turn to ice.",
+        "hint": "It is cold, but not below zero.",
+        "example": "There is nothing in the refrigerator except butter.",
+        "choices": [
+          "freezer",
+          "projector",
+          "vault",
+          "gauge"
+        ]
+      }
+    ],
+    "compare": [
+      "freezer"
+    ]
+  },
+  {
+    "term": "burglar",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who enters a building in order to steal.",
+        "line": "A | broke in through the kitchen window and took our television.",
+        "hint": "This person steals from houses.",
+        "example": "The alarm frightened the burglar away.",
+        "choices": [
+          "foothill",
+          "scoundrel",
+          "novice",
+          "sage"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "heartwarming",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Making you feel happy because it shows kindness or love.",
+        "line": "It was | to see the whole town help to rebuild her house.",
+        "hint": "It gives you a warm, happy feeling.",
+        "example": "The film tells the heartwarming story of a boy and his dog.",
+        "choices": [
+          "erroneous",
+          "jagged",
+          "volatile",
+          "stratified"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "inadequacy",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The feeling or fact of not being good enough.",
+        "line": "Perfect photos online can leave people with a sense of |.",
+        "hint": "People feel that they are not good enough.",
+        "example": "The storm showed the inadequacy of the city's drains.",
+        "choices": [
+          "discretion",
+          "eventuality",
+          "revenge",
+          "insight"
+        ]
+      }
+    ],
+    "compare": [
+      "inadequate"
+    ]
+  },
+  {
+    "term": "abide",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To accept or obey something, in the expression “abide by”; also, to tolerate.",
+        "line": "If you join the club, you must | by its rules.",
+        "hint": "“By” comes after this verb.",
+        "example": "I can't abide people who are rude to waiters.",
+        "choices": [
+          "yearn",
+          "convey",
+          "taper",
+          "sweep"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "yearn",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To want something very strongly, often something you may never have.",
+        "line": "After years abroad, she began to | for home.",
+        "hint": "It is stronger than “want”.",
+        "example": "He yearned to be a pilot.",
+        "choices": [
+          "abide",
+          "drip",
+          "confer",
+          "recline"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "pro rata",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In proportion to how much time or how large a share is involved.",
+        "line": "Part-time staff are paid |, so half the hours means half the salary.",
+        "hint": "The payment follows the hours.",
+        "example": "The fee is charged pro rata if you join in the middle of the month.",
+        "choices": [
+          "viz.",
+          "even so",
+          "far away",
+          "industriously"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "volatile",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Likely to change suddenly, often for the worse.",
+        "line": "The stock market is | this week, up one day and down the next.",
+        "hint": "It changes fast and without warning.",
+        "example": "He has a volatile temper.",
+        "choices": [
+          "dedicated",
+          "explicit",
+          "holistic",
+          "ductile"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "confectionery",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Sweets and chocolate.",
+        "line": "The shop sells newspapers, drinks and |.",
+        "hint": "Children love it, and dentists don't.",
+        "example": "Taxes on confectionery rose this year.",
+        "choices": [
+          "sediment",
+          "billiards",
+          "drainage",
+          "dogma"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "meadow",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A field with grass and often wild flowers.",
+        "line": "Cows were lying in a | full of yellow flowers.",
+        "hint": "Grass and flowers grow there.",
+        "example": "We had a picnic in the meadow by the river.",
+        "choices": [
+          "vault",
+          "parking lot",
+          "freezer",
+          "partition"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "confer",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To give someone an honor, title or degree; also, to discuss something before deciding.",
+        "line": "The university will | an honorary degree on the writer.",
+        "hint": "“On” comes before the person who gets it.",
+        "example": "The judges left the room to confer.",
+        "choices": [
+          "confiscate",
+          "taper",
+          "recline",
+          "offset"
+        ],
+        "extra": [
+          {
+            "line": "In war, numbers alone | no advantage.",
+            "hint": "It is a formal word for “give”.",
+            "ref": {
+              "author": "Sun Tzu",
+              "title": "The Art of War",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Sun_Tzu#:~:text=In%20war%2C%20numbers%20alone%20confer%20no%20advantage"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "backlash",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A strong negative reaction by many people to something that has happened.",
+        "line": "The price increase drew an angry | from customers.",
+        "hint": "Many people reacted badly.",
+        "example": "The minister resigned after a public backlash.",
+        "choices": [
+          "insight",
+          "caveat",
+          "onset",
+          "meadow"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "recline",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To lean or lie back in a relaxed position.",
+        "line": "Press this button if you want your seat to |.",
+        "hint": "You can almost lie down.",
+        "example": "He was reclining on the sofa with a book.",
+        "choices": [
+          "chirp",
+          "drip",
+          "confer",
+          "abide"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "gauge",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To judge or measure something.",
+        "line": "She looked at their faces to | their reaction to the news.",
+        "hint": "She wanted to know how they felt.",
+        "example": "It is hard to gauge how long the work will take.",
+        "choices": [
+          "entice",
+          "terminate",
+          "avenge",
+          "confiscate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hand-wavy",
+    "ipa": "ˌhændˈweɪvi",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Informal: not explained exactly, with important details left out.",
+        "line": "His proof was a bit |; he skipped the hardest step.",
+        "hint": "The details are missing.",
+        "example": "Investors were tired of hand-wavy answers about profit.",
+        "choices": [
+          "explicit",
+          "dedicated",
+          "ductile",
+          "jagged"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "caveat",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A warning that something has a limit or a condition.",
+        "line": "I'll lend you the car, with one |: bring it back before six.",
+        "hint": "There is a condition.",
+        "example": "The results are good, but they come with a few caveats.",
+        "choices": [
+          "insight",
+          "vault",
+          "backlash",
+          "foothill"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "tantamount",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having the same bad effect as something else, in the expression “tantamount to”.",
+        "line": "In his eyes, silence was | to an admission of guilt.",
+        "hint": "“To” comes after it. It means “equal”.",
+        "example": "Leaving now would be tantamount to giving up.",
+        "choices": [
+          "dedicated",
+          "volatile",
+          "contemplative",
+          "desperate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "parking lot",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "American: an area where people can leave their cars.",
+        "line": "The | was full, so we left the car on the street.",
+        "hint": "Cars stop here. The British say “car park”.",
+        "example": "I'll meet you in the parking lot behind the cinema.",
+        "choices": [
+          "meadow",
+          "vault",
+          "foothill",
+          "partition"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "thereabouts",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Near the number, time or place just mentioned, after “or”.",
+        "line": "The bridge was built in 1900 or |.",
+        "hint": "The date is not exact.",
+        "example": "He must be forty or thereabouts.",
+        "choices": [
+          "even so",
+          "far away",
+          "apparently",
+          "precisely"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "inasmuch as",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Formal: because, or to the degree that.",
+        "line": "The trip was useful | it showed us what not to do.",
+        "hint": "It explains why or how far something is true.",
+        "example": "She is responsible inasmuch as she signed the contract.",
+        "choices": [
+          "in lieu of",
+          "once in a blue moon",
+          "for a while",
+          "viz."
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ductile",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Able to be stretched into a wire without breaking. The opposite is “nonductile” or “brittle”.",
+        "line": "Copper is so | that it can be drawn into very thin wire.",
+        "hint": "You can pull it, and it will not break.",
+        "example": "Ductile metals bend before they break.",
+        "choices": [
+          "volatile",
+          "jagged",
+          "erroneous",
+          "stratified"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "pile up",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To increase in amount until there is too much.",
+        "line": "If you don't read your emails every day, they |.",
+        "hint": "There are more and more of them.",
+        "example": "Dirty dishes piled up in the sink.",
+        "choices": [
+          "get around",
+          "pinch off",
+          "cut up",
+          "get in"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "kaleidoscopic",
+    "ipa": "kəˌlaɪdəˈskɑpɪk",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Full of many different and changing colors, patterns or parts.",
+        "line": "The market was a | mix of colors, smells and languages.",
+        "hint": "Think of a toy tube with changing colored patterns.",
+        "example": "The film is a kaleidoscopic picture of life in the city.",
+        "choices": [
+          "ductile",
+          "explicit",
+          "desperate",
+          "tantamount"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "viz.",
+    "ipa": "vɪz",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Formal, in writing: namely; used before the exact names or details.",
+        "line": "Two countries refused to sign, | France and Spain.",
+        "hint": "The names come right after it.",
+        "example": "One thing was missing, viz. money.",
+        "choices": [
+          "thereabouts",
+          "even so",
+          "pro rata",
+          "far away"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "fatigue",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Extreme tiredness.",
+        "line": "After thirty hours without sleep, the nurse was ill with |.",
+        "hint": "She was much too tired.",
+        "example": "Driver fatigue causes many accidents at night.",
+        "choices": [
+          "revenge",
+          "insight",
+          "discretion",
+          "dogma"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "i.e.",
+    "ipa": "ˌaɪ ˈiː",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "abbreviation",
+        "meaning": "That is; used to explain exactly what you mean.",
+        "line": "The museum is closed on the first day of the week, | Monday.",
+        "hint": "It means “in other words”, not “for example”.",
+        "example": "Bring some ID, i.e. a passport; nothing else is accepted.",
+        "choices": [
+          "e.g.",
+          "viz.",
+          "even so",
+          "thereabouts"
+        ]
+      }
+    ],
+    "compare": [
+      "e.g."
+    ]
+  },
+  {
+    "term": "e.g.",
+    "ipa": "ˌiː ˈdʒiː",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "abbreviation",
+        "meaning": "For example.",
+        "line": "Eat more fruit, | apples, oranges and bananas.",
+        "hint": "A few examples follow. There are others.",
+        "example": "Bring something warm, e.g. a sweater.",
+        "choices": [
+          "i.e.",
+          "pro rata",
+          "even so",
+          "thereabouts"
+        ]
+      }
+    ],
+    "compare": [
+      "i.e."
+    ]
+  },
+  {
+    "term": "reflect on",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To think carefully about something.",
+        "line": "At the end of each day, take five minutes to | what you learned.",
+        "hint": "It is quiet, careful thinking.",
+        "example": "She needed time to reflect on her future.",
+        "choices": [
+          "pinch off",
+          "cut up",
+          "break into",
+          "get around"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "desperate",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having little hope and ready to do anything, or needing something very much.",
+        "line": "After three days without water, the sailors were |.",
+        "hint": "They were ready to try anything.",
+        "example": "He was desperate for a job.",
+        "choices": [
+          "contemplative",
+          "holistic",
+          "explicit",
+          "miscellaneous"
+        ],
+        "extra": [
+          {
+            "line": "To hope means to be ready at every moment for that which is not yet born, and yet not become | if there is no birth in our lifetime.",
+            "hint": "It means having lost hope.",
+            "ref": {
+              "author": "Erich Fromm",
+              "title": "The Revolution of Hope",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Erich_Fromm#:~:text=To%20hope%20means%20to%20be%20ready%20at"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "apparently",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "According to what you have heard or what seems to be true.",
+        "line": "|, they are getting married; my sister saw the ring.",
+        "hint": "The speaker heard it but is not completely sure.",
+        "example": "He was apparently healthy until last week.",
+        "choices": [
+          "industriously",
+          "precisely",
+          "inescapably",
+          "thereabouts"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "execute",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To carry out a plan, an order or a program.",
+        "line": "It was a good plan, but the team failed to | it well.",
+        "hint": "It is a formal way to say “carry out”.",
+        "example": "The computer executes millions of instructions per second.",
+        "choices": [
+          "abide",
+          "yearn",
+          "confiscate",
+          "entice"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "precisely",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Exactly.",
+        "line": "The train leaves at | 9:04, not a minute later.",
+        "hint": "There is no mistake in the number.",
+        "example": "That is precisely what I wanted to say.",
+        "choices": [
+          "apparently",
+          "industriously",
+          "rather",
+          "thereabouts"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "inescapably",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a way that you cannot avoid.",
+        "line": "All the evidence led | to one conclusion: he was guilty.",
+        "hint": "There was no other way to go.",
+        "example": "Growing older is inescapably part of life.",
+        "choices": [
+          "industriously",
+          "apparently",
+          "rather",
+          "thereabouts"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "scoundrel",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Old-fashioned: a dishonest or bad man.",
+        "line": "That | sold my grandmother a car that didn't work!",
+        "hint": "It is an old word for a bad man.",
+        "example": "In the novel, a handsome scoundrel steals her money.",
+        "choices": [
+          "novice",
+          "vault",
+          "foothill",
+          "tenet"
+        ],
+        "extra": [
+          {
+            "line": "Man grows used to everything, the |.",
+            "hint": "It is a rude old word for a bad person.",
+            "ref": {
+              "author": "Fyodor Dostoevsky",
+              "title": "Crime and Punishment",
+              "place": "",
+              "url": "https://en.wikiquote.org/wiki/Fyodor_Dostoevsky#:~:text=Man%20grows%20used%20to%20everything%2C%20the%20scoundrel"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "industriously",
+    "ipa": "ɪnˈdʌstriəsli",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a hard-working way.",
+        "line": "The students worked | all night to finish the model.",
+        "hint": "They worked very hard.",
+        "example": "Ants were industriously carrying crumbs to their nest.",
+        "choices": [
+          "apparently",
+          "inescapably",
+          "thereabouts",
+          "rather"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "make up your mind",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "To decide.",
+        "line": "The menu was so long that I couldn't |.",
+        "hint": "It was hard to choose.",
+        "example": "Make up your mind: tea or coffee?",
+        "choices": [
+          "make it through",
+          "have yet to",
+          "reflect on",
+          "get around"
+        ],
+        "form": "make up my mind"
+      }
+    ],
+    "compare": [
+      "make up"
+    ]
+  },
+  {
+    "term": "dilemma",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A situation in which you must choose between two difficult options.",
+        "line": "She faced a |: keep the job she hated or lose her home.",
+        "hint": "Both choices are bad.",
+        "example": "Doctors often face moral dilemmas.",
+        "choices": [
+          "onset",
+          "vault",
+          "sediment",
+          "glyph"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "uphold",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To support or defend a law, rule or principle.",
+        "line": "Police officers promise to | the law.",
+        "hint": "It is close to “defend”.",
+        "example": "The court upheld the earlier decision.",
+        "choices": [
+          "avenge",
+          "confiscate",
+          "entice",
+          "declutter"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sought",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "Past tense of “seek”: tried to find or get something.",
+        "line": "For years, the family | the truth about what had happened.",
+        "hint": "They looked for it.",
+        "example": "Many refugees sought safety across the border.",
+        "choices": [
+          "struck",
+          "offset",
+          "dedicated",
+          "depleted"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "rather",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "To some degree; quite. In “would rather”, it shows what you prefer.",
+        "line": "It's | cold today, so take a coat.",
+        "hint": "It means “quite”.",
+        "example": "I would rather walk than take the bus.",
+        "choices": [
+          "precisely",
+          "industriously",
+          "apparently",
+          "thereabouts"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "drainage",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The way or system by which water flows away from a place.",
+        "line": "The field floods every spring because the | is poor.",
+        "hint": "Water does not flow away.",
+        "example": "Good drainage keeps the roots of the plant healthy.",
+        "choices": [
+          "insight",
+          "confinement",
+          "fatigue",
+          "discretion"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "eventuality",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Something, usually bad, that may happen.",
+        "line": "We packed medicine, food and a tent to be ready for every |.",
+        "hint": "It is something that might happen.",
+        "example": "The insurance covers every eventuality, even war.",
+        "choices": [
+          "dogma",
+          "foothill",
+          "rebuttal",
+          "discretion"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sweep",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To clean a floor with a brush; also, to move quickly and smoothly.",
+        "line": "Please | the kitchen floor; there are crumbs everywhere.",
+        "hint": "You need a broom.",
+        "example": "A cold wind swept across the valley.",
+        "choices": [
+          "drip",
+          "recline",
+          "abide",
+          "taper"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "depleted",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Reduced until little is left.",
+        "line": "After the long winter, our supply of wood was badly |.",
+        "hint": "Almost nothing was left.",
+        "example": "Fish stocks in the bay are seriously depleted.",
+        "choices": [
+          "dedicated",
+          "explicit",
+          "struck",
+          "jagged"
+        ]
+      }
+    ],
+    "compare": [
+      "depletion"
+    ]
+  },
+  {
+    "term": "depletion",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The loss of so much of something that little is left.",
+        "line": "Heavy farming has caused the | of minerals in the soil.",
+        "hint": "There is much less than before.",
+        "example": "The treaty was signed to stop the depletion of the ozone layer.",
+        "choices": [
+          "undulation",
+          "insight",
+          "confinement",
+          "disposition"
+        ]
+      }
+    ],
+    "compare": [
+      "depleted"
+    ]
+  },
+  {
+    "term": "pinch off",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To remove a small piece, or stop a flow, by squeezing between two points.",
+        "line": "| the dead flowers with your finger and thumb.",
+        "hint": "Use two fingers.",
+        "example": "A kink in the hose pinched off the water.",
+        "choices": [
+          "pile up",
+          "get around",
+          "get in",
+          "reflect on"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "terminate",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "Formal: to end something, or to come to an end.",
+        "line": "Either side may | the contract with thirty days' notice.",
+        "hint": "It is a formal word for “end”.",
+        "example": "This train terminates at the next station.",
+        "choices": [
+          "abide",
+          "entice",
+          "convey",
+          "avenge"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "unnerved",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Made nervous or less confident.",
+        "line": "She was | by the strange silence in the house.",
+        "hint": "It made her afraid.",
+        "example": "The unnerved player missed an easy shot.",
+        "choices": [
+          "dedicated",
+          "depleted",
+          "holistic",
+          "explicit"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "dedicated",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Giving a lot of time and energy to something; also, made for one purpose.",
+        "line": "He is a | teacher who stays late to help his students.",
+        "hint": "He gives his work everything.",
+        "example": "The studio has a dedicated room for recording.",
+        "choices": [
+          "volatile",
+          "erroneous",
+          "jagged",
+          "depleted"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "make it through",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To survive or finish something difficult.",
+        "line": "I didn't think we would | the winter, but we did.",
+        "hint": "It was hard, but they reached the end.",
+        "example": "He made it through surgery and is resting.",
+        "choices": [
+          "make up your mind",
+          "have yet to",
+          "reflect on",
+          "err on the side of"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "partition",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A thin wall or a division that separates a space into parts.",
+        "line": "A glass | separates the kitchen from the dining room.",
+        "hint": "It divides one space into two.",
+        "example": "The disk has a separate partition for backups.",
+        "choices": [
+          "meadow",
+          "disposition",
+          "sediment",
+          "onset"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "lane",
+    "level": "A2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A narrow road, or one of the parts of a wide road, marked by lines.",
+        "line": "Stay in the right | unless you want to pass another car.",
+        "hint": "A big road has two or more.",
+        "example": "A quiet lane led to the farm.",
+        "choices": [
+          "vault",
+          "meadow",
+          "gauge",
+          "glyph"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "bitstream",
+    "ipa": "ˈbɪtˌstriːm",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A sequence of bits, the zeros and ones that computers send and store.",
+        "line": "The decoder turns the | back into video.",
+        "hint": "It is made of zeros and ones.",
+        "example": "A single error in the bitstream can ruin the picture.",
+        "choices": [
+          "sediment",
+          "backlash",
+          "glyph",
+          "chevron"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "Duchenne smile",
+    "ipa": "duːˈʃɛn ˈsmaɪl",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A real smile that moves the mouth and also makes the skin around the eyes wrinkle.",
+        "line": "Psychologists say a | is hard to fake because it uses the muscles around the eyes.",
+        "hint": "It is a genuine smile, named after a French doctor.",
+        "example": "Only a few of the photos showed a true Duchenne smile.",
+        "choices": [
+          "fire drill",
+          "parking lot",
+          "foothill",
+          "rebuttal"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "fire drill",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A practice of what to do and how to leave a building if there is a fire.",
+        "line": "During the |, everyone left the school in three minutes.",
+        "hint": "There was no real fire.",
+        "example": "We have a fire drill twice a year.",
+        "choices": [
+          "parking lot",
+          "confinement",
+          "Duchenne smile",
+          "vault"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "glyph",
+    "ipa": "ɡlɪf",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A written sign or symbol, or the shape of a letter in a font.",
+        "line": "An unknown | was carved into the wall of the temple.",
+        "hint": "It is a kind of written sign.",
+        "example": "The font has no glyph for that letter.",
+        "choices": [
+          "meadow",
+          "burglar",
+          "dilemma",
+          "onset"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "swear",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To promise very seriously that something is true; also, to use rude words.",
+        "line": "I | on my mother's life that I didn't take the money.",
+        "hint": "It is a very serious promise.",
+        "example": "Don't swear in front of the children.",
+        "choices": [
+          "abide",
+          "approach",
+          "confer",
+          "yearn"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "get on",
+    "level": "A2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To enter a bus, train, plane or ship, or to climb onto something.",
+        "line": "Hurry! We have to | the train before the doors close.",
+        "hint": "Use it with “bus” and “train”. With “car”, use “get in”.",
+        "example": "The police shouted, “Get on the ground!”",
+        "choices": [
+          "get down",
+          "cut up",
+          "get over",
+          "pile up"
+        ]
+      }
+    ],
+    "compare": [
+      "get in"
+    ]
+  },
+  {
+    "term": "get down",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To move to a lower position; also, to make someone sad.",
+        "line": "“| on your knees!” shouted the police officer.",
+        "hint": "The body goes lower.",
+        "example": "This rainy weather gets me down.",
+        "choices": [
+          "get around",
+          "get over",
+          "pile up",
+          "get out"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "onset",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The beginning of something, usually something unpleasant.",
+        "line": "Treatment works best in the first hours after the | of symptoms.",
+        "hint": "It means the start.",
+        "example": "Birds fly south before the onset of winter.",
+        "choices": [
+          "vault",
+          "dilemma",
+          "discretion",
+          "tenet"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "confiscate",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To take something away officially, often as a punishment.",
+        "line": "The teacher will | your phone if you use it in class.",
+        "hint": "You will not have it for a while.",
+        "example": "Customs officers confiscated the fake watches.",
+        "choices": [
+          "uphold",
+          "convey",
+          "overhaul",
+          "aggregate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "offset",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To balance the effect of something with an opposite effect.",
+        "line": "Higher sales helped to | the rise in costs.",
+        "hint": "One thing cancels the other.",
+        "example": "The airline plants trees to offset its pollution.",
+        "choices": [
+          "convey",
+          "entice",
+          "recline",
+          "confer"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "confinement",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The state of being kept in a closed space, such as a prison.",
+        "line": "The prisoner spent a month in solitary |.",
+        "hint": "The person could not leave the room.",
+        "example": "Months of confinement had made the dog afraid of open spaces.",
+        "choices": [
+          "drainage",
+          "revenge",
+          "insight",
+          "sediment"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "tenet",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "One of the main beliefs of a religion, theory or group.",
+        "line": "Nonviolence was a central | of Gandhi's philosophy.",
+        "hint": "It is a basic belief.",
+        "example": "Free speech is a basic tenet of democracy.",
+        "choices": [
+          "vault",
+          "sediment",
+          "onset",
+          "caveat"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "dogma",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A belief that people are expected to accept without asking questions.",
+        "line": "Your time is limited, so don't waste it living someone else's life. Don't be trapped by | — which is living with the results of other people's thinking.",
+        "hint": "You accept other people’s beliefs without asking questions.",
+        "example": "Scientists should question every dogma.",
+        "choices": [
+          "fatigue",
+          "drainage",
+          "sediment",
+          "revenge"
+        ],
+        "ref": {
+          "author": "Steve Jobs",
+          "title": "Stanford commencement address",
+          "place": "12 June 2005",
+          "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=Your%20time%20is%20limited"
+        }
+      }
+    ]
+  },
+  {
+    "term": "hysteresis",
+    "ipa": "ˌhɪstəˈrisɪs",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "In science: when the state of a system depends on what happened to it before.",
+        "line": "Because of |, the magnet stayed magnetized after the current was switched off.",
+        "hint": "The past still has an effect.",
+        "example": "The heater uses hysteresis so that it does not switch on and off every second.",
+        "choices": [
+          "convolution",
+          "extrapolation",
+          "undulation",
+          "depletion"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "extrapolation",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Guessing about something unknown by using facts you already have.",
+        "line": "The forecast is only an | from last year's sales.",
+        "hint": "It extends a known trend into the unknown.",
+        "example": "Extrapolation far beyond the data is risky.",
+        "choices": [
+          "hysteresis",
+          "confinement",
+          "undulation",
+          "rebuttal"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "holistic",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Looking at the whole of something, not only its separate parts.",
+        "line": "A | design process looks at cost, safety and the environment together.",
+        "hint": "It considers everything at once.",
+        "example": "She takes a holistic view of health: food, sleep and stress.",
+        "choices": [
+          "ductile",
+          "erroneous",
+          "jagged",
+          "volatile"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "entice",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To attract someone by offering something pleasant.",
+        "line": "The smell of fresh bread will | people into the shop.",
+        "hint": "It is close to “tempt”.",
+        "example": "They tried to entice her to stay with a higher salary.",
+        "choices": [
+          "terminate",
+          "confiscate",
+          "avenge",
+          "offset"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "interstitial",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 5,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "In the small spaces between things.",
+        "line": "An | atom sits in the gaps between the other atoms of a crystal.",
+        "hint": "Think of the gaps in between.",
+        "example": "Doctors found interstitial fluid between the cells.",
+        "choices": [
+          "holistic",
+          "desperate",
+          "erroneous",
+          "dedicated"
+        ]
+      }
     ]
   }
 ]
