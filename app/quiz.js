@@ -23,7 +23,7 @@ function page(q){
       <blockquote class="${style}">${context?filled(w.term,s,done):esc(s.meaning)}</blockquote>
       ${context?attribution(s.ref,done):`<div class="credit"><div>${esc(s.pos||'Definition')}</div></div>`}
     </div>
-    <div class="art ${w.art}" aria-hidden="true"></div>
+    <div class="art ${wordArt(w)}" aria-hidden="true"></div>
   </article>`;
 }
 function choices(q){

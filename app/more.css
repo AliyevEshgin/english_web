@@ -17,7 +17,7 @@
 .category:not(:disabled):hover{border-color:#679a85;box-shadow:0 3px 12px #164b3b14}
 .category:disabled{background:#f2f3ec}
 .category:disabled .art{opacity:.45;filter:grayscale(.7)}
-.category .art{margin:0;min-height:0;aspect-ratio:2.9;width:100%;mask-image:linear-gradient(#000 70%,transparent)}
+.category .art{background-repeat:no-repeat;margin:0;min-height:0;aspect-ratio:2.9;width:100%;mask-image:linear-gradient(#000 70%,transparent)}
 .categories.verbs{grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:12px}
 .category.verb{gap:3px;padding:14px 17px}
 .verb .categoryName{font-size:22px}
