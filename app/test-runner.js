@@ -76,7 +76,7 @@ function testResults(t,r){
 function gradeTest(i){
   const t=testIndex.get(testView.id),r=getRun(t),idx=r.order[r.i];
   if(r.done||r.a[idx]!==null||i>=t.questions[idx].choices.length)return;
-  r.a[idx]=i;r.updated=Date.now();save();render(false);
+  r.a[idx]=i;r.updated=Date.now();recordAnswer(i===t.questions[idx].answer);save();render(false);
   const feedback=$('.examFeedback');
   feedback.focus({preventScroll:true});
   if(feedback.getBoundingClientRect().bottom>innerHeight||feedback.getBoundingClientRect().top<0)feedback.scrollIntoView({block:'center'});
