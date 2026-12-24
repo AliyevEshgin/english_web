@@ -92,6 +92,8 @@ const mainVerbs=Object.keys(verbCounts).filter(v=>v!=='other'&&verbCounts[v]>3).
 const verbGroups={phrasal:'All phrasal verbs',...Object.fromEntries(mainVerbs.map(v=>['verb-'+v,v])),'verb-other':'Other verbs'};
 const inVerbGroup=(v,key)=>!!v&&(key==='phrasal'||key==='verb-'+(mainVerbs.includes(v)?v:'other'));
 const levels=Object.values(bands).flatMap(b=>b.levels);
+// Each word shows its level's picture. Your own words have no level and use the Easy one.
+const wordArt=w=>(Object.values(bands).find(b=>b.levels.includes(w.level))||bands.easy).art;
 const lists={all:'All words',review:'To review',saved:'Bookmarked',personal:'My words',latest:'Latest additions',pairs:'Word comparisons'};
 const categoryName=key=>bands[key]?.name||lists[key]||(mainVerbs.includes(verbGroups[key])?`Phrasal verbs with “${verbGroups[key]}”`:key==='verb-other'?'Other phrasal verbs':verbGroups[key])||(levels.includes(key)?'Level '+key:'Selected words');
 function inCategory(w,key){
