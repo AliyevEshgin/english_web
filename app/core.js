@@ -84,12 +84,20 @@ const bands={
   medium:{name:'Medium',levels:['B2'],art:'petersburg'},
   hard:{name:'Hard',levels:['C1','C2'],art:'observatory'}
 };
+// Phrasal verbs are grouped by main verb. Verbs with only a few share one group.
+const phrasalVerb=w=>w.verb||(w.senses.some(s=>s.pos==='phrasal verb')?w.term.split(' ')[0]:'');
+const verbCounts={};
+for(const v of base.map(phrasalVerb))if(v)verbCounts[v]=(verbCounts[v]||0)+1;
+const mainVerbs=Object.keys(verbCounts).filter(v=>v!=='other'&&verbCounts[v]>3).sort();
+const verbGroups={phrasal:'All phrasal verbs',...Object.fromEntries(mainVerbs.map(v=>['verb-'+v,v])),'verb-other':'Other verbs'};
+const inVerbGroup=(v,key)=>!!v&&(key==='phrasal'||key==='verb-'+(mainVerbs.includes(v)?v:'other'));
 const levels=Object.values(bands).flatMap(b=>b.levels);
 const lists={all:'All words',review:'To review',saved:'Bookmarked',personal:'My words',latest:'Latest additions',pairs:'Word comparisons'};
-const categoryName=key=>bands[key]?.name||lists[key]||(levels.includes(key)?'Level '+key:'Selected words');
+const categoryName=key=>bands[key]?.name||lists[key]||(mainVerbs.includes(verbGroups[key])?`Phrasal verbs with “${verbGroups[key]}”`:key==='verb-other'?'Other phrasal verbs':verbGroups[key])||(levels.includes(key)?'Level '+key:'Selected words');
 function inCategory(w,key){
   if(bands[key])return bands[key].levels.includes(w.level);
   if(levels.includes(key))return w.level===key;
+  if(Object.hasOwn(verbGroups,key))return inVerbGroup(phrasalVerb(w),key);
   return key==='all'||(key==='latest'&&w.batch===latestBatch)||(key==='pairs'&&!!w.compare?.length)||
     (key==='saved'&&state.pins.includes(w.term))||(key==='review'&&need(w.term))||(key==='personal'&&!!w.mine);
 }

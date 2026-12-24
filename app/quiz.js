@@ -64,13 +64,22 @@ function categoryCard(key){
     <span class="muted small">${!words.length?none:key==='review'?count:`${count} · ${practiced} practiced`}</span>
     ${words.length?`<span class="actionText">${!current?'Start':r.done?`Continue · ${r.right} of ${r.done} correct`:'Continue'} ${icon('arrow',17)}</span>`:''}</span></button>`;
 }
+function verbCard(key){
+  const words=wordsIn(key),r=state.round,current=r?.category===key;
+  const practiced=words.filter(w=>stats(w.term).seen).length;
+  return `<button class="panel category verb" data-category="${key}">
+    <span class="categoryName">${verbGroups[key]}</span>
+    <span class="muted small">${words.length} verbs${practiced?` · ${practiced} practiced`:''}</span>
+    ${current?`<span class="actionText">Continue ${icon('arrow',17)}</span>`:''}</button>`;
+}
 function picker(){
   const cards=keys=>keys.map(categoryCard).join('');
-  const r=state.round,other=r&&!bands[r.category]&&!['all','review','saved','personal'].includes(r.category);
+  const r=state.round,other=r&&!bands[r.category]&&!Object.hasOwn(verbGroups,r.category)&&!['all','review','saved','personal'].includes(r.category);
   return `<div class="row top"><h1>Practice</h1>${other?`<button class="primary" data-do="continue">Continue ${esc(categoryName(r.category))} ${icon('arrow',17)}</button>`:''}</div>
     <p class="muted pickerNote">Choose a category. Random questions keep coming until you stop.</p>
     <h2 class="sectionTitle">Difficulty</h2><div class="categories bands">${cards(Object.keys(bands))}</div>
-    <h2 class="sectionTitle">Your lists</h2><div class="categories">${cards(['all','review','saved','personal'])}</div>`;
+    <h2 class="sectionTitle">Your lists</h2><div class="categories">${cards(['all','review','saved','personal'])}</div>
+    <h2 class="sectionTitle">Phrasal verbs</h2><div class="categories verbs">${Object.keys(verbGroups).map(verbCard).join('')}</div>`;
 }
 function practice(){
   const r=state.round,q=active();

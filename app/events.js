@@ -12,7 +12,7 @@ function bank(){
   const options=(name,entries)=>`<optgroup label="${name}">${entries.map(([key,label])=>`<option value="${key}" ${key===filter?'selected':''}>${label}</option>`).join('')}</optgroup>`;
   return `<div class="row top"><h1>Word bank</h1><button class="primary" id="practiceList" data-do="subset"></button></div>
     <div class="tools"><label class="search">${icon('search',20)}<input type="search" id="search" placeholder="Find a word, meaning, or author" aria-label="Search word bank" value="${esc(query)}"></label>
-    <select id="filter" aria-label="Filter words">${options('Lists',Object.entries(lists))}${options('Difficulty',Object.entries(bands).map(([key,b])=>[key,b.name]))}${options('Level',levels.map(l=>[l,l]))}</select></div>
+    <select id="filter" aria-label="Filter words">${options('Lists',Object.entries(lists))}${options('Difficulty',Object.entries(bands).map(([key,b])=>[key,b.name]))}${options('Level',levels.map(l=>[l,l]))}${options('Phrasal verbs',Object.entries(verbGroups))}</select></div>
     <p class="small muted count" id="count" aria-live="polite"></p>
     <div class="panel" id="list"></div>`;
 }
@@ -58,7 +58,7 @@ function detail(term){
     <blockquote>${filled(w.term,s,true)}</blockquote>${attribution(s.ref,true)}
     ${s.ref&&(s.reading||readingNotes[term])?`<p class="reading">${esc(s.reading||readingNotes[term])}</p>`:''}
     ${s.example?`<p class="note">${esc(s.example)}</p>`:''}
-    ${term==='imputation'&&!s.ref?'<a class="small" href="https://pubmed.ncbi.nlm.nih.gov/11778675/" target="_blank" rel="noopener noreferrer">Read about multiple imputation ↗</a>':''}
+    ${term==='imputation'&&!s.ref&&s.meaning.includes('missing data')?'<a class="small" href="https://pubmed.ncbi.nlm.nih.gov/11778675/" target="_blank" rel="noopener noreferrer">Read about multiple imputation ↗</a>':''}
     ${s.more?`<a class="small moreSource" target="_blank" rel="noopener noreferrer" href="${esc(s.more.url)}">${esc(s.more.label)}</a>`:''}</section>`).join(''));
 }
 function addForm(term){
@@ -96,6 +96,7 @@ function submitWord(e){
 function about(){
   pop('About Folio',`<div class="prose"><p>Choose one of five words to complete a passage or match a definition. Pick a category, and random questions continue until you stop. Select a bookmark to keep a word for later.</p>
     <p>Easy covers levels A1 to B1, Medium is B2, and Hard is C1 and C2. The levels run from A1 for beginners to C2 for proficient speakers, and each word’s level is an estimate. Words you add have no level, so find them under My words and All words.</p>
+    <p>Phrasal verbs are grouped by their main verb, such as get, take and look. The answer choices show the basic form, so “take over” can appear as “took over” in the sentence.</p>
     <p>New and missed words come up more often. After a correct answer, words with more than one meaning rotate to the next one. Missed and skipped meanings stay in review.</p>
     <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
@@ -157,7 +158,7 @@ function validated(d){
     const terms=Array.isArray(r.terms)?r.terms.filter(t=>words.has(t)):[];
     // Older sessions name their list in kind.
     const wanted=r.category??r.kind;
-    const known=Object.hasOwn(bands,wanted)||Object.hasOwn(lists,wanted)||levels.includes(wanted)||(wanted==='selection'&&terms.length);
+    const known=Object.hasOwn(bands,wanted)||Object.hasOwn(lists,wanted)||levels.includes(wanted)||Object.hasOwn(verbGroups,wanted)||(wanted==='selection'&&terms.length);
     const kept=questions.slice(Math.max(0,r.i-recentLimit),r.i+1);
     return {kind:'normal',category:known?wanted:'all',i:kept.length-1,questions:kept,
       done:counted?r.done:asked.length,right:counted?r.right:asked.filter(isRight).length,...(known&&terms.length&&{terms})};
