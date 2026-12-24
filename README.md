@@ -31,6 +31,8 @@ The local file and the website have separate storage. Each visitor starts with t
 
 **Back up your work** through **Progress → Back up data → Export backup**. Save the downloaded JSON somewhere private. Use **Restore backup** in the same menu to transfer your words and scores. Restoring replaces the current progress. Tests absent from the destination edition are skipped, so keep your original laptop backup.
 
+**Progress → Over time** graphs the questions you have answered and your accuracy from your first visit until now. It counts practice and the test library, including skips. Accuracy covers the latest 20 answers at each moment, so 20 correct in a row reaches 100%. Change `accuracyWindow` in `app/history.js` to use another number. Answers from before the graph was added have no saved times and are left out.
+
 ## Login and saved progress
 
 Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers and scores. It never stores the test questions.

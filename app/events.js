@@ -32,9 +32,10 @@ function progress(){
   const trouble=all.filter(w=>need(w.term));
   const learned=attempts.length;
   return `<div class="row top"><h1>Progress</h1><button class="outline" data-do="backup">${icon('down')} Back up data</button></div>
+    ${historyPanel()}
     <h2 class="sectionTitle">Vocabulary practice</h2><section class="panel totals">
       <div><span>Words practiced</span><strong>${learned} <small>/ ${all.length}</small></strong></div>
-      <div><span>Accuracy</span><strong>${seen?Math.round(wins/seen*100)+'%':'—'}</strong></div>
+      <div><span>Overall accuracy</span><strong>${seen?Math.round(wins/seen*100)+'%':'—'}</strong></div>
       <div><span>Correct answers</span><strong>${wins} <small>/ ${seen}</small></strong></div>
       <div><span>Words to review</span><strong>${trouble.length}</strong></div>
     </section>
@@ -43,7 +44,7 @@ function progress(){
     `<div class="empty"><h3>${seen?'All caught up':'Ready for your first question?'}</h3>
     <p>Words you miss or skip stay here until you answer them correctly.</p>
     <button class="textBtn" data-go="practice">Go to practice ${icon('arrow')}</button></div>`}</div>
-    <p class="small muted explanation">Accuracy counts every answer, including skips and reviews. ${whereSaved()}</p>${testStats()}`;
+    <p class="small muted explanation">Overall accuracy counts every practice answer, including skips and reviews. ${whereSaved()}</p>${testStats()}`;
 }
 function pop(title,content){
   modal.innerHTML=`<div class="dialogTop"><h2 id="modalTitle">${esc(title)}</h2><button class="iconBtn" aria-label="Close" data-do="close">${icon('close',23)}</button></div>${content}`;
@@ -163,7 +164,7 @@ function validated(d){
     return {kind:'normal',category:known?wanted:'all',i:kept.length-1,questions:kept,
       done:counted?r.done:asked.length,right:counted?r.right:asked.filter(isRight).length,...(known&&terms.length&&{terms})};
   }
-  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests)};
+  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests),history:cleanHistory(d.history)};
 }
 let pending=null;
 modal.addEventListener('close',()=>{
@@ -227,7 +228,10 @@ document.addEventListener('click',e=>{
     case 'backup':backup();return;
     case 'download':download();return;
     case 'import':$('#upload').click();return;
-    case 'restore':if(!pending)return;state=pending;pending=null;modal.close();picking=false;save();query='';filter='all';message('Backup restored');break;
+    case 'restore':if(!pending)return;
+      // Keep recorded answer times, which older backups do not have.
+      pending.history=mergeHistory(undefined,state.history,pending.history);
+      state=pending;pending=null;modal.close();picking=false;save();query='';filter='all';message('Backup restored');break;
     default:return;
   }
   tab='practice';render();
@@ -241,8 +245,13 @@ document.addEventListener('keydown',e=>{
     else if(key==='H'){e.preventDefault();$('.hintBtn').click()}
   }else if(key==='ENTER'&&!e.target.closest('a,button')){e.preventDefault();advance()}
 });
-try{const saved=localStorage.getItem(storeKey);if(saved)state=validated(JSON.parse(saved))}
+try{
+  const saved=localStorage.getItem(storeKey);if(saved)state=validated(JSON.parse(saved));
+  // The graph starts at the first visit.
+  if(!state.history){state.history=newHistory(state);localStorage.setItem(storeKey,JSON.stringify(state))}
+}
 catch{message('Could not load saved progress.')}
+state.history??=newHistory(state);
 loadAccount();
 function openLatest(){
   if(location.hash==='#latest'){tab='bank';query='';filter='latest'}

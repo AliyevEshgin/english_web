@@ -140,6 +140,7 @@ function answer(n){
   r.done++;r.right+=Number(isRight(q));
   const old=stats(q.term);
   state.stats[q.term]={seen:old.seen+1,correct:old.correct+Number(isRight(q)),si:q.si,success:isRight(q),order:sum(Object.values(state.stats),'seen')+1};
+  recordAnswer(isRight(q));
   save();render(false);$('.report').focus({preventScroll:true});
   if(matchMedia('(max-width:800px)').matches)main.scrollIntoView({block:'start'});
 }
@@ -156,6 +157,7 @@ function render(top=true){
     `<div class="bottom">${live?`<button class="help" data-do="keys">${icon('keyboard',18)} ${live.pick===null?'Press A–E to answer':'Press Enter to continue'}</button>`:''}
     ${accountButton()}<button class="about" data-do="about">${icon('info',16)} About Folio</button></div>`;
   if(tab==='bank')updateList();
+  if(tab==='progress')drawHistory();
   if(tab==='tests'&&!testView.id)updateTests();
   if(tab==='tests'&&$('.passage .targetGap')){
     const box=$('.passage'),spot=$('.passage .targetGap');
