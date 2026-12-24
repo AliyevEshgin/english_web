@@ -80,9 +80,9 @@ function makeQuestion(word){
 }
 // Practice has no fixed length. Each category keeps drawing random words.
 const bands={
-  easy:{name:'Easy',levels:['A1','A2','B1'],art:'meadow'},
-  medium:{name:'Medium',levels:['B2'],art:'petersburg'},
-  hard:{name:'Hard',levels:['C1','C2'],art:'observatory'}
+  easy:{name:'Easy',levels:['A1','A2','B1'],art:'village-easy'},
+  medium:{name:'Medium',levels:['B2'],art:'village-medium'},
+  hard:{name:'Hard',levels:['C1','C2'],art:'village-hard'}
 };
 // Phrasal verbs are grouped by main verb. Verbs with only a few share one group.
 const phrasalVerb=w=>w.verb||(w.senses.some(s=>s.pos==='phrasal verb')?w.term.split(' ')[0]:'');

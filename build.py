@@ -79,7 +79,7 @@ def make(public):
     page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt'),read('assets/cmudict.txt')]))
     for f in ('DMSans','Newsreader','NewsreaderI'):
         page=page.replace('FONT_'+f+'!',asset(f+'.woff2'))
-    for f in ('petersburg','meadow','observatory'):
+    for f in ('petersburg','meadow','observatory','village-easy','village-medium','village-hard'):
         page=page.replace('ART_'+f+'!',asset(f+'.webp'))
     page=page.replace('/*deck*/',data)
     if public:

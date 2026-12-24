@@ -21,6 +21,7 @@ Use the letter keys for the choices shown, or number keys 1–9 and 0 for the te
 | Public directory of links to the publisher | [data/links.json](data/links.json) |
 | App layout, design and behavior | [app](app/) |
 | Fonts, licenses, illustrations and prompts | [assets](assets/) |
+| Easy, Medium and Hard pictures, drawn from a photo of the village | [tools/make_village_art.py](tools/make_village_art.py) |
 | Private question bank and file inventory | [private/imported.json](private/imported.json) |
 | Original folder used for PDF links | [private/pdf-folder.txt](private/pdf-folder.txt) |
 | Standalone web edition | [Web/index.html](../Web/index.html) |
