@@ -24,7 +24,20 @@
      "title": "Final news conference as President",
      "place": "January 2017",
      "url": "https://en.wikiquote.org/wiki/Barack_Obama#:~:text=And%20so%2C%20you%20get%20knocked%20down"
-    }
+    },
+    "extra": [
+     {
+      "line": "\"Oh, by | every time I fell down,\" he replied.",
+      "hint": "It is the opposite of falling down.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      },
+      "form": "getting up"
+     }
+    ]
    }
   ]
  },
@@ -105,7 +118,29 @@
      "title": "The Picture of Dorian Gray",
      "place": "Chapter 2 · Lord Henry",
      "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html"
-    }
+    },
+    "extra": [
+     {
+      "line": "If you never accomplish anything else in life, | worry.",
+      "hint": "Throw your worry away.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     },
+     {
+      "line": "Someone who says “I am busy” is either declaring incompetence (and lack of control of his life) or trying to | you.",
+      "hint": "This person wants you to go away.",
+      "ref": {
+       "author": "Nassim Nicholas Taleb",
+       "title": "The Bed of Procrustes",
+       "place": "p. 26",
+       "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=Someone%20who%20says%20%E2%80%9CI%20am%20busy%E2%80%9D%20is"
+      }
+     }
+    ]
    }
   ]
  },
@@ -163,7 +198,19 @@
      "title": "Interview in The Guardian",
      "place": "27 September 2005 · On his disability",
      "url": "https://en.wikiquote.org/wiki/Stephen_Hawking#:~:text=One%20has%20to%20get%20on%20with"
-    }
+    },
+    "extra": [
+     {
+      "line": "Sometimes when you innovate, you make mistakes. It is best to admit them quickly, and | improving your other innovations.",
+      "hint": "Don't stop because of a mistake. Continue.",
+      "ref": {
+       "author": "Steve Jobs",
+       "title": "Steve Jobs: The Journey Is the Reward",
+       "place": "As quoted by Jeffrey S. Young, 1988",
+       "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=Sometimes%20when%20you%20innovate%2C%20you%20make%20mistakes"
+      }
+     }
+    ]
    },
    {
     "pos": "phrasal verb",
@@ -285,6 +332,18 @@
      "get away",
      "get rid of",
      "get by"
+    ],
+    "extra": [
+     {
+      "line": "Morale in an organization does not mean that \"people | together\"; the test is performance not conformance.",
+      "hint": "It is about being friendly with each other.",
+      "ref": {
+       "author": "Peter Drucker",
+       "title": "The Effective Executive",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Peter_Drucker#:~:text=Morale%20in%20an%20organization%20does%20not%20mean"
+      }
+     }
     ]
    }
   ]
@@ -368,6 +427,19 @@
      "get up",
      "get rid of",
      "get off"
+    ],
+    "extra": [
+     {
+      "line": "Other things equal, it is the keen observer who |.",
+      "hint": "This person is more successful than others.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      },
+      "form": "gets ahead"
+     }
     ]
    }
   ]
@@ -565,7 +637,20 @@
      "title": "Meditations",
      "place": "Book V, 16 · Translated by Gregory Hays",
      "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=Your%20soul%20takes%20on%20the%20color"
-    }
+    },
+    "extra": [
+     {
+      "line": "The entire person | the characteristics of one's usual way of doing things.",
+      "hint": "Your habits slowly become your character.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      },
+      "form": "takes on"
+     }
+    ]
    },
    {
     "pos": "phrasal verb",
@@ -578,6 +663,19 @@
      "take apart",
      "take off",
      "take back"
+    ],
+    "extra": [
+     {
+      "line": "If you are already rich, there is no upside to | a lot more risk, but there is disgrace on the downside.",
+      "hint": "It means accepting something heavy or dangerous.",
+      "ref": {
+       "author": "Warren Buffett",
+       "title": "Remarks to students",
+       "place": "18 November 2016",
+       "url": "https://en.wikiquote.org/wiki/Warren_Buffett#:~:text=If%20you%20are%20already%20rich%2C%20there%20is"
+      },
+      "form": "taking on"
+     }
     ]
    }
   ]
@@ -601,6 +699,19 @@
      "take apart",
      "take over",
      "take part in"
+    ],
+    "extra": [
+     {
+      "line": "In all affairs – love, religion, politics, or business – it's a healthy idea, now and then, to hang a question mark on the things you have long |.",
+      "hint": "You have stopped asking about these things.",
+      "ref": {
+       "author": "Bertrand Russell",
+       "title": "Attributed",
+       "place": "The Reader’s Digest, 1940",
+       "url": "https://en.wikiquote.org/wiki/Bertrand_Russell#:~:text=In%20all%20affairs%20%E2%80%93%20love%2C%20religion%2C%20politics"
+      },
+      "form": "taken for granted"
+     }
     ]
    }
   ]
@@ -630,7 +741,30 @@
      "title": "Moral Letters to Lucilius",
      "place": "Letter 59",
      "url": "https://en.wikiquote.org/wiki/Seneca_the_Younger#:~:text=That%20which%20Fortune%20has%20not%20given"
-    }
+    },
+    "extra": [
+     {
+      "line": "Whatever life | from you, let it go.",
+      "hint": "You had it, and now you don't.",
+      "ref": {
+       "author": "Don Miguel Ruiz",
+       "title": "The Four Agreements",
+       "place": "As quoted on Goodreads",
+       "url": "https://www.goodreads.com/work/quotes/376130-the-four-agreements-a-practical-guide-to-personal-freedom"
+      },
+      "form": "takes away"
+     },
+     {
+      "line": "You can | a man's gods, but only to give him others in return.",
+      "hint": "It is the opposite of “give”.",
+      "ref": {
+       "author": "Carl Jung",
+       "title": "The Undiscovered Self",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Carl_Jung#:~:text=You%20can%20take%20away%20a%20man%27s%20gods"
+      }
+     }
+    ]
    }
   ]
  },
@@ -659,7 +793,19 @@
      "title": "Alice’s Adventures in Wonderland",
      "place": "Chapter 9 · The Duchess, playing on the proverb about pence and pounds",
      "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html"
-    }
+    },
+    "extra": [
+     {
+      "line": "Few understand that procrastination is our natural defense, letting things | themselves and exercise their antifragility.",
+      "hint": "Things sometimes get better without our help.",
+      "ref": {
+       "author": "Nassim Nicholas Taleb",
+       "title": "Antifragile",
+       "place": "p. 122",
+       "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=Few%20understand%20that%20procrastination%20is%20our%20natural"
+      }
+     }
+    ]
    }
   ]
  },
@@ -729,6 +875,18 @@
      "take off",
      "take over",
      "take after"
+    ],
+    "extra": [
+     {
+      "line": "Is any man afraid of change? Why what can | without change?",
+      "hint": "It means “happen”.",
+      "ref": {
+       "author": "Marcus Aurelius",
+       "title": "Meditations",
+       "place": "VII, 18",
+       "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=Is%20any%20man%20afraid%20of%20change%3F%20Why"
+      }
+     }
     ]
    }
   ]
@@ -980,7 +1138,29 @@
      "title": "Mister Rogers Talks with Parents",
      "place": "1983 · His mother’s advice about frightening news",
      "url": "https://en.wikiquote.org/wiki/Fred_Rogers#:~:text=Always%20look%20for%20the%20helpers.%20There%E2%80%99s"
-    }
+    },
+    "extra": [
+     {
+      "line": "Do not go out and | a successful personality and duplicate it.",
+      "hint": "Don't try to find someone to copy.",
+      "ref": {
+       "author": "Bruce Lee",
+       "title": "Radio interview",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Bruce_Lee#:~:text=Do%20not%20go%20out%20and%20look%20for"
+      }
+     },
+     {
+      "line": "If we | nothing in particular, we find just that and no more.",
+      "hint": "You do this before you find something.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
+    ]
    }
   ]
  },
@@ -1038,7 +1218,19 @@
      "title": "Advice to his children",
      "place": "ABC News, 2010",
      "url": "https://time.com/4045560/stephen-hawking-quotes"
-    }
+    },
+    "extra": [
+     {
+      "line": "Man cannot aspire if he look down; if he will rise, he must |.",
+      "hint": "It is the opposite of “look down”.",
+      "ref": {
+       "author": "Samuel Smiles",
+       "title": "Self-Help",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/935"
+      }
+     }
+    ]
    },
    {
     "pos": "phrasal verb",
@@ -1168,7 +1360,29 @@
      "title": "“How to Stay Young”",
      "place": "Rule 6 · Baseball pitcher",
      "url": "https://en.wikiquote.org/wiki/Satchel_Paige"
-    }
+    },
+    "extra": [
+     {
+      "line": "Don't be mortgaged to the past, and never |.",
+      "hint": "Don't think about the past.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     },
+     {
+      "line": "Reason well from the beginning and then there will never be any need to | with confusion and doubt.",
+      "hint": "It means thinking about the past.",
+      "ref": {
+       "author": "The Dalai Lama",
+       "title": "The Path to Enlightenment",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Tenzin_Gyatso,_14th_Dalai_Lama#:~:text=Reason%20well%20from%20the%20beginning%20and%20then"
+      }
+     }
+    ]
    }
   ]
  },
@@ -1314,6 +1528,18 @@
      "look into",
      "look up to",
      "look for"
+    ],
+    "extra": [
+     {
+      "line": "When I |, I always learn something: to be always yourself, and to express yourself, to have faith in yourself.",
+      "hint": "He watches the world on every side.",
+      "ref": {
+       "author": "Bruce Lee",
+       "title": "Radio interview",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Bruce_Lee#:~:text=When%20I%20look%20around%2C%20I%20always%20learn"
+      }
+     }
     ]
    }
   ]
@@ -1337,6 +1563,30 @@
      "look after",
      "look into",
      "look over"
+    ],
+    "extra": [
+     {
+      "line": "It's not just what it | and feels like. Design is how it works.",
+      "hint": "It is about what the eyes see.",
+      "ref": {
+       "author": "Steve Jobs",
+       "title": "The New York Times, 2003",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=It%27s%20not%20just%20what%20it%20looks%20like"
+      },
+      "form": "looks like"
+     },
+     {
+      "line": "What they call “play” (gym, travel, sports) | work.",
+      "hint": "You see one thing, but it seems to be another.",
+      "ref": {
+       "author": "Nassim Nicholas Taleb",
+       "title": "The Bed of Procrustes",
+       "place": "p. 40",
+       "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=What%20they%20call%20%E2%80%9Cplay%E2%80%9D%20%28gym%2C%20travel%2C%20sports%29"
+      },
+      "form": "looks like"
+     }
     ]
    }
   ]
@@ -1366,7 +1616,19 @@
      "title": "Traditional theater saying",
      "place": "Meaning: continue, whatever has happened",
      "url": "https://en.wikiquote.org/wiki/English_proverbs#:~:text=The%20show%20must%20go%20on"
-    }
+    },
+    "extra": [
+     {
+      "line": "You may break your heart, but men will still | as before.",
+      "hint": "They will not stop or change.",
+      "ref": {
+       "author": "Marcus Aurelius",
+       "title": "Meditations",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=You%20may%20break%20your%20heart%2C%20but%20men"
+      }
+     }
+    ]
    },
    {
     "pos": "phrasal verb",
@@ -1497,7 +1759,19 @@
      "title": "Alice’s Adventures in Wonderland",
      "place": "Chapter 10 · Alice",
      "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html"
-    }
+    },
+    "extra": [
+     {
+      "line": "No one can |, but everyone can go forward.",
+      "hint": "It is the opposite of “go forward”.",
+      "ref": {
+       "author": "Paulo Coelho",
+       "title": "Manuscript Found in Accra",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=No%20one%20can%20go%20back%2C%20but%20everyone"
+      }
+     }
+    ]
    }
   ]
  },
@@ -1913,6 +2187,18 @@
      "come from",
      "come up with",
      "come down with"
+    ],
+    "extra": [
+     {
+      "line": "If I am really a part of your dream, you'll | one day.",
+      "hint": "She believes that he will return.",
+      "ref": {
+       "author": "Paulo Coelho",
+       "title": "The Alchemist",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=If%20I%20am%20really%20a%20part%20of"
+      }
+     }
     ]
    }
   ]
@@ -1943,7 +2229,20 @@
      "title": "Interview remark",
      "place": "As quoted in Forbes",
      "url": "https://en.wikiquote.org/wiki/Warren_Buffett#:~:text=Risk%20comes%20from%20not%20knowing%20what"
-    }
+    },
+    "extra": [
+     {
+      "line": "Much of aging | a misunderstanding of the effect of comfort.",
+      "hint": "It tells you the cause.",
+      "ref": {
+       "author": "Nassim Nicholas Taleb",
+       "title": "Antifragile",
+       "place": "p. 55",
+       "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=Much%20of%20aging%20comes%20from%20a%20misunderstanding"
+      },
+      "form": "comes from"
+     }
+    ]
    }
   ]
  },
@@ -1990,6 +2289,29 @@
      "come across",
      "come from",
      "come apart"
+    ],
+    "extra": [
+     {
+      "line": "What a computer is to me is it's the most remarkable tool that we have ever |.",
+      "hint": "People thought of it and invented it.",
+      "ref": {
+       "author": "Steve Jobs",
+       "title": "Memory and Imagination",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=What%20a%20computer%20is%20to%20me%20is"
+      }
+     },
+     {
+      "line": "In fact, it might be the greatest idea that human beings ever |.",
+      "hint": "People thought of it.",
+      "ref": {
+       "author": "Jordan Peterson",
+       "title": "Biblical Series V",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Jordan_Peterson#:~:text=In%20fact%2C%20it%20might%20be%20the%20greatest"
+      },
+      "form": "came up with"
+     }
     ]
    }
   ]
@@ -2073,7 +2395,19 @@
      "title": "The Alchemist",
      "place": "1988",
      "url": "https://en.wikiquote.org/wiki/The_Alchemist_(novel)#:~:text=It%E2%80%99s%20the%20possibility%20of%20having%20a"
-    }
+    },
+    "extra": [
+     {
+      "line": "He had worked for an entire year to make a dream |, and that dream, minute by minute, was becoming less important.",
+      "hint": "The dream was going to become real.",
+      "ref": {
+       "author": "Paulo Coelho",
+       "title": "The Alchemist",
+       "place": "p. 65",
+       "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=He%20had%20worked%20for%20an%20entire%20year"
+      }
+     }
+    ]
    }
   ]
  },
@@ -2256,6 +2590,19 @@
      "come up with",
      "come apart",
      "come down with"
+    ],
+    "extra": [
+     {
+      "line": "As for life, it is a battle and a sojourning in a strange land; but the fame that | is oblivion.",
+      "hint": "First there is life, and then this.",
+      "ref": {
+       "author": "Marcus Aurelius",
+       "title": "Meditations",
+       "place": "II, 17",
+       "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=As%20for%20life%2C%20it%20is%20a%20battle"
+      },
+      "form": "comes after"
+     }
     ]
    }
   ]
@@ -2308,7 +2655,19 @@
      "title": "Letters to His Son",
      "place": "26 December 1749",
      "url": "https://www.gutenberg.org/cache/epub/3361/pg3361-images.html"
-    }
+    },
+    "extra": [
+     {
+      "line": "How much harder and more disagreeable, too, it is to do work which has been |!",
+      "hint": "The work was left for later.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
+    ]
    }
   ]
  },
@@ -2622,6 +2981,18 @@
      "turn out",
      "turn against",
      "turn to"
+    ],
+    "extra": [
+     {
+      "line": "Business men ought to know how to | brain power when they are not using it.",
+      "hint": "We do this with a light or a machine.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
     ]
    }
   ]
@@ -2651,7 +3022,19 @@
      "title": "The Screwtape Letters",
      "place": "Letter 10",
      "url": "https://en.wikiquote.org/wiki/C._S._Lewis#:~:text=All%20mortals%20tend%20to%20turn%20into"
-    }
+    },
+    "extra": [
+     {
+      "line": "The healthy man does not torture others—generally it is the tortured who | torturers.",
+      "hint": "They change and become the thing that hurt them.",
+      "ref": {
+       "author": "Carl Jung",
+       "title": "Du, May 1941",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Carl_Jung#:~:text=The%20healthy%20man%20does%20not%20torture%20others%E2%80%94generally"
+      }
+     }
+    ]
    }
   ]
  },
@@ -2786,6 +3169,19 @@
      "turn down",
      "turn against",
      "turn off"
+    ],
+    "extra": [
+     {
+      "line": "I think if you do something and it | pretty good, then you should go do something else wonderful …",
+      "hint": "The result is good.",
+      "ref": {
+       "author": "Steve Jobs",
+       "title": "NBC Nightly News, 2006",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=I%20think%20if%20you%20do%20something%20and"
+      },
+      "form": "turns out"
+     }
     ]
    }
   ]
@@ -2939,7 +3335,31 @@
      "title": "Manuscript Found in Accra",
      "place": "2012",
      "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=Only%20he%20who%20gives%20up%20is"
-    }
+    },
+    "extra": [
+     {
+      "line": "You are | instead of getting hard!",
+      "hint": "The person is stopping too soon.",
+      "ref": {
+       "author": "David Goggins",
+       "title": "Can’t Hurt Me",
+       "place": "As quoted on Goodreads",
+       "url": "https://www.goodreads.com/work/quotes/65082544-can-t-hurt-me-master-your-mind-and-defy-the-odds"
+      },
+      "form": "giving up"
+     },
+     {
+      "line": "Our greatest weakness lies in |. The most certain way to succeed is always to try just one more time.",
+      "hint": "It is the opposite of trying again.",
+      "ref": {
+       "author": "Thomas Edison",
+       "title": "As quoted in Edison & Ford Quote Book",
+       "place": "2003",
+       "url": "https://en.wikiquote.org/wiki/Thomas_Edison#:~:text=Our%20greatest%20weakness%20lies%20in%20giving%20up"
+      },
+      "form": "giving up"
+     }
+    ]
    },
    {
     "pos": "phrasal verb",
@@ -3087,6 +3507,18 @@
      "give off",
      "give way to",
      "give out"
+    ],
+    "extra": [
+     {
+      "line": "The world is full of wonderful things you haven’t seen yet. Don’t ever | the chance of seeing them.",
+      "hint": "Keep believing that you will see them.",
+      "ref": {
+       "author": "J. K. Rowling",
+       "title": "A message to a reader on Twitter",
+       "place": "2015",
+       "url": "https://en.wikiquote.org/wiki/J._K._Rowling#:~:text=The%20world%20is%20full%20of%20wonderful%20things"
+      }
+     }
     ]
    }
   ]
@@ -3193,6 +3625,19 @@
      "make out",
      "make do with",
      "make up for"
+    ],
+    "extra": [
+     {
+      "line": "Flaming enthusiasm, backed up by horse sense and persistence, is the quality that most frequently | success.",
+      "hint": "This quality helps to produce success.",
+      "ref": {
+       "author": "Dale Carnegie",
+       "title": "As quoted in A Joke, a Quote, & the Word",
+       "place": "2006",
+       "url": "https://en.wikiquote.org/wiki/Dale_Carnegie#:~:text=Flaming%20enthusiasm%2C%20backed%20up%20by%20horse%20sense"
+      },
+      "form": "makes for"
+     }
     ]
    }
   ]
@@ -3369,7 +3814,20 @@
      "title": "Film, 1994",
      "place": "Red, newly out of prison",
      "url": "https://en.wikiquote.org/wiki/The_Shawshank_Redemption#:~:text=All%20I%20want%20is%20to%20be"
-    }
+    },
+    "extra": [
+     {
+      "line": "Our comforting conviction that the world | rests on a secure foundation: our almost unlimited ability to ignore our ignorance.",
+      "hint": "We like to believe that the world is logical.",
+      "ref": {
+       "author": "Daniel Kahneman",
+       "title": "Thinking, Fast and Slow",
+       "place": "Ch. 19",
+       "url": "https://en.wikiquote.org/wiki/Daniel_Kahneman#:~:text=Our%20comforting%20conviction%20that%20the%20world%20makes"
+      },
+      "form": "makes sense"
+     }
+    ]
    }
   ]
  },
@@ -3525,6 +3983,30 @@
      "bring down",
      "bring in",
      "bring together"
+    ],
+    "extra": [
+     {
+      "line": "A good indignation | all one's powers.",
+      "hint": "Anger at something wrong can make your strength visible.",
+      "ref": {
+       "author": "Ralph Waldo Emerson",
+       "title": "Journals",
+       "place": "1841",
+       "url": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson#:~:text=A%20good%20indignation%20brings%20out%20all%20one%27s"
+      },
+      "form": "brings out"
+     },
+     {
+      "line": "She has | the best in them because she saw the best in them.",
+      "hint": "She made their good qualities easy to see.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      },
+      "form": "brought out"
+     }
     ]
    }
   ]
@@ -3913,6 +4395,18 @@
      "call back",
      "call in",
      "call out"
+    ],
+    "extra": [
+     {
+      "line": "It is easy to live for others; everybody does. I | you to live for yourselves.",
+      "hint": "He is asking them, in a serious way.",
+      "ref": {
+       "author": "Ralph Waldo Emerson",
+       "title": "Journals",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson#:~:text=It%20is%20easy%20to%20live%20for%20others"
+      }
+     }
     ]
    }
   ]
@@ -4013,6 +4507,19 @@
      "carry away",
      "carry around",
      "carry over"
+    ],
+    "extra": [
+     {
+      "line": "The way positive reinforcement is | is more important than the amount.",
+      "hint": "It is about how something is done.",
+      "ref": {
+       "author": "B. F. Skinner",
+       "title": "As quoted in Meditations for Parents Who Do Too Much",
+       "place": "1993",
+       "url": "https://en.wikiquote.org/wiki/B._F._Skinner#:~:text=The%20way%20positive%20reinforcement%20is%20carried%20out"
+      },
+      "form": "carried out"
+     }
     ]
    }
   ]
@@ -4339,7 +4846,42 @@
      "title": "Love, Life & Work",
      "place": "“Exclusive Friendships”, 1906",
      "url": "https://en.wikiquote.org/wiki/Friendship#:~:text=The%20finest%20friendships%20are%20between%20those"
-    }
+    },
+    "extra": [
+     {
+      "line": "Beauty has no obvious use; nor is there any clear cultural necessity for it. Yet civilization could not | it.",
+      "hint": "People need it, even if it is not useful.",
+      "ref": {
+       "author": "Sigmund Freud",
+       "title": "Civilization and Its Discontents",
+       "place": "Ch. 2",
+       "url": "https://en.wikiquote.org/wiki/Sigmund_Freud#:~:text=Beauty%20has%20no%20obvious%20use%3B%20nor%20is"
+      },
+      "choices": [
+       "do over",
+       "do up",
+       "put off",
+       "run out of"
+      ]
+     },
+     {
+      "line": "Optimism is the faith that leads to achievement; nothing can be | hope.",
+      "hint": "Hope is always needed.",
+      "ref": {
+       "author": "Helen Keller",
+       "title": "Optimism",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Helen_Keller#:~:text=Optimism%20is%20the%20faith%20that%20leads%20to"
+      },
+      "form": "done without",
+      "choices": [
+       "do over",
+       "do up",
+       "put off",
+       "run out of"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -4464,6 +5006,18 @@
      "fall back on",
      "fall out with",
      "fall apart"
+    ],
+    "extra": [
+     {
+      "line": "Thousands of youths fail to get on because they never | their work.",
+      "hint": "They do not feel strongly about what they do.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
     ]
    }
   ]
@@ -4641,7 +5195,30 @@
      "title": "Human, All Too Human",
      "place": "Section 283 · He calls anyone without two-thirds of the day for himself a slave",
      "url": "https://en.wikiquote.org/wiki/Friedrich_Nietzsche#:~:text=Today%20as%20always%2C%20men%20fall%20into"
-    }
+    },
+    "extra": [
+     {
+      "line": "You drown not by | a river, but by staying submerged in it.",
+      "hint": "One moment you are on land, and the next you are in the water.",
+      "ref": {
+       "author": "Paulo Coelho",
+       "title": "As quoted in Publishing Tips",
+       "place": "2008",
+       "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=You%20drown%20not%20by%20falling%20into%20a"
+      },
+      "form": "falling into"
+     },
+     {
+      "line": "If you dig a pit for others to |, you will fall into it yourself.",
+      "hint": "It is a hole in the ground, so be careful.",
+      "ref": {
+       "author": "Rumi",
+       "title": "Masnavi",
+       "place": "I, 1311",
+       "url": "https://en.wikiquote.org/wiki/Rumi#:~:text=If%20you%20dig%20a%20pit%20for%20others"
+      }
+     }
+    ]
    }
   ]
  },
@@ -4699,7 +5276,20 @@
      "title": "If—",
      "place": "1910",
      "url": "https://en.wikiquote.org/wiki/Rudyard_Kipling#:~:text=And%20so%20hold%20on%20when%20there"
-    }
+    },
+    "extra": [
+     {
+      "line": "Permanent success is oftener won by | than by sudden dash, however brilliant.",
+      "hint": "It means not giving up.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      },
+      "form": "holding on"
+     }
+    ]
    }
   ]
  },
@@ -4876,7 +5466,30 @@
      "title": "Quoted in Marketing Insights from A to Z",
      "place": "Songwriter of “White Christmas”",
      "url": "https://en.wikiquote.org/wiki/Success#:~:text=The%20toughest%20thing%20about%20success%20is"
-    }
+    },
+    "extra": [
+     {
+      "line": "Most of the important things in the world have been accomplished by people who have | trying when there seemed to be no hope at all.",
+      "hint": "They did not stop.",
+      "ref": {
+       "author": "Dale Carnegie",
+       "title": "As quoted in The Ring of Truth",
+       "place": "2004",
+       "url": "https://en.wikiquote.org/wiki/Dale_Carnegie#:~:text=Most%20of%20the%20important%20things%20in%20the"
+      },
+      "form": "kept on"
+     },
+     {
+      "line": "Sometimes, when loneliness seems about to crush everything, the only way to resist is to | loving.",
+      "hint": "Don't stop.",
+      "ref": {
+       "author": "Paulo Coelho",
+       "title": "Manuscript Found in Accra",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Paulo_Coelho#:~:text=Sometimes%2C%20when%20loneliness%20seems%20about%20to%20crush"
+      }
+     }
+    ]
    }
   ]
  },
@@ -5091,6 +5704,29 @@
      "let off",
      "let in",
      "let out"
+    ],
+    "extra": [
+     {
+      "line": "… at some point in our lives, we have to | the fantasy of creating a better past.",
+      "hint": "Stop holding this idea. The past cannot change.",
+      "ref": {
+       "author": "Lori Gottlieb",
+       "title": "Maybe You Should Talk to Someone",
+       "place": "As quoted on Goodreads",
+       "url": "https://www.goodreads.com/work/quotes/59181770-maybe-you-should-talk-to-someone-a-therapist-her-therapist-and-our-li"
+      }
+     },
+     {
+      "line": "Authenticity is the daily practice of | who we think we’re supposed to be and embracing who we are.",
+      "hint": "It is the opposite of “embracing”.",
+      "ref": {
+       "author": "Brené Brown",
+       "title": "The Gifts of Imperfection",
+       "place": "As quoted on Goodreads",
+       "url": "https://www.goodreads.com/work/quotes/7261277-the-gifts-of-imperfection"
+      },
+      "form": "letting go of"
+     }
     ]
    }
   ]
@@ -5189,7 +5825,19 @@
      "title": "Reported saying",
      "place": "Published after his death",
      "url": "https://en.wikiquote.org/wiki/Abraham_Lincoln#:~:text=I%20am%20not%20bound%20to%20succeed"
-    }
+    },
+    "extra": [
+     {
+      "line": "If a man does not have an ideal and try to | it, then he becomes a mean, base, and sordid creature, no matter how successful.",
+      "hint": "Try to be as good as your ideal.",
+      "ref": {
+       "author": "Theodore Roosevelt",
+       "title": "Letter to his son Kermit",
+       "place": "Published 1915",
+       "url": "https://en.wikiquote.org/wiki/Theodore_Roosevelt#:~:text=If%20a%20man%20does%20not%20have%20an"
+      }
+     }
+    ]
    }
   ]
  },
@@ -5213,6 +5861,18 @@
      "live through",
      "live without",
      "live together"
+    ],
+    "extra": [
+     {
+      "line": "I couldn't | a rigid schedule. I try to live freely from moment to moment, letting things happen and adjusting to them.",
+      "hint": "He does not want a strict rule for every day.",
+      "ref": {
+       "author": "Bruce Lee",
+       "title": "Striking Thoughts",
+       "place": "p. 13",
+       "url": "https://en.wikiquote.org/wiki/Bruce_Lee#:~:text=I%20couldn%27t%20live%20by%20a%20rigid%20schedule"
+      }
+     }
     ]
    }
   ]
@@ -5236,6 +5896,28 @@
      "live through",
      "live without",
      "live down"
+    ],
+    "extra": [
+     {
+      "line": "For the secret of man's being is not only to live but to have something to |.",
+      "hint": "A person needs a reason to be alive.",
+      "ref": {
+       "author": "Fyodor Dostoevsky",
+       "title": "The Brothers Karamazov",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Fyodor_Dostoevsky#:~:text=For%20the%20secret%20of%20man%27s%20being%20is"
+      }
+     },
+     {
+      "line": "There is only one enduring happiness in life—to | others.",
+      "hint": "Other people are the main reason for your life.",
+      "ref": {
+       "author": "Leo Tolstoy",
+       "title": "Family Happiness",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Leo_Tolstoy#:~:text=There%20is%20only%20one%20enduring%20happiness%20in"
+      }
+     }
     ]
    }
   ]
@@ -5333,7 +6015,29 @@
      "title": "To Kill a Mockingbird",
      "place": "Chapter 11 · Atticus Finch",
      "url": "https://en.wikiquote.org/wiki/Harper_Lee"
-    }
+    },
+    "extra": [
+     {
+      "line": "I think that somehow, we learn who we really are and then | that decision.",
+      "hint": "We accept it, even if it is hard.",
+      "ref": {
+       "author": "Eleanor Roosevelt",
+       "title": "As quoted in Peter’s Quotations",
+       "place": "1972",
+       "url": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt#:~:text=I%20think%20that%20somehow%2C%20we%20learn%20who"
+      }
+     },
+     {
+      "line": "There is \"what is\" only when there is no comparison at all, and to | what is, is to be peaceful.",
+      "hint": "Accept things as they are.",
+      "ref": {
+       "author": "Bruce Lee",
+       "title": "Striking Thoughts",
+       "place": "p. 19",
+       "url": "https://en.wikiquote.org/wiki/Bruce_Lee#:~:text=There%20is%20%22what%20is%22%20only%20when%20there"
+      }
+     }
+    ]
    }
   ]
  },
@@ -5386,7 +6090,19 @@
      "title": "Remaining Awake Through a Great Revolution",
      "place": "Speech, 1965",
      "url": "https://en.wikiquote.org/wiki/Martin_Luther_King_Jr.#:~:text=We%20must%20all%20learn%20to%20live"
-    }
+    },
+    "extra": [
+     {
+      "line": "We have to face the fact that either all of us are going to die together or we are going to learn to | and if we are to live together we have to talk.",
+      "hint": "It is the choice that brings peace.",
+      "ref": {
+       "author": "Eleanor Roosevelt",
+       "title": "The New York Times",
+       "place": "1960",
+       "url": "https://en.wikiquote.org/wiki/Eleanor_Roosevelt#:~:text=We%20have%20to%20face%20the%20fact%20that"
+      }
+     }
+    ]
    }
   ]
  },
@@ -5415,7 +6131,19 @@
      "title": "Popular saying",
      "place": "Often heard at weddings",
      "url": "https://en.wikiquote.org/wiki/English_proverbs#:~:text=Love%20is%20not%20finding%20someone%20to"
-    }
+    },
+    "extra": [
+     {
+      "line": "Just as man cannot | dreams, he cannot live without hope.",
+      "hint": "We need dreams and hope.",
+      "ref": {
+       "author": "Elie Wiesel",
+       "title": "Nobel lecture",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Elie_Wiesel#:~:text=Just%20as%20man%20cannot%20live%20without%20dreams"
+      }
+     }
+    ]
    }
   ]
  },
@@ -5481,7 +6209,19 @@
      "title": "This Too Shall Pass Away",
      "place": "Poem based on an old saying",
      "url": "https://en.wikiquote.org/wiki/Time"
-    }
+    },
+    "extra": [
+     {
+      "line": "Old friends |, new friends appear. It is just like the days.",
+      "hint": "It is the opposite of “appear”.",
+      "ref": {
+       "author": "The Dalai Lama",
+       "title": "The Policy of Kindness",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Tenzin_Gyatso,_14th_Dalai_Lama#:~:text=Old%20friends%20pass%20away%2C%20new%20friends%20appear"
+      }
+     }
+    ]
    }
   ]
  },
@@ -5658,7 +6398,19 @@
      "title": "Traditional saying",
      "place": "Meaning: low prices often mean low quality",
      "url": "https://en.wikiquote.org/wiki/English_proverbs#:~:text=You%20get%20what%20you%20pay%20for"
-    }
+    },
+    "extra": [
+     {
+      "line": "Sooner or later we have all to | what we do.",
+      "hint": "Every act has a cost.",
+      "ref": {
+       "author": "Oscar Wilde",
+       "title": "An Ideal Husband",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Oscar_Wilde#:~:text=Sooner%20or%20later%20we%20have%20all%20to"
+      }
+     }
+    ]
    }
   ]
  },
@@ -6148,7 +6900,19 @@
      "title": "Interview for the Press Association",
      "place": "3 May 1989",
      "url": "https://en.wikiquote.org/wiki/Margaret_Thatcher#:~:text=You%20know%2C%20if%20you%20just%20set"
-    }
+    },
+    "extra": [
+     {
+      "line": "A man should conceive of a legitimate purpose in his heart, and | to accomplish it.",
+      "hint": "First choose an aim. Then begin.",
+      "ref": {
+       "author": "James Allen",
+       "title": "As a Man Thinketh",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/4507"
+      }
+     }
+    ]
    }
   ]
  },
@@ -6207,6 +6971,18 @@
      "set off",
      "set back",
      "set out"
+    ],
+    "extra": [
+     {
+      "line": "It has always been the task of formal education to | behavior which would prove useful or enjoyable later in a student's life.",
+      "hint": "It means preparing something for later.",
+      "ref": {
+       "author": "B. F. Skinner",
+       "title": "As quoted in Performance-based Assessment",
+       "place": "2002",
+       "url": "https://en.wikiquote.org/wiki/B._F._Skinner#:~:text=It%20has%20always%20been%20the%20task%20of"
+      }
+     }
     ]
    }
   ]
@@ -6328,6 +7104,19 @@
      "stand out",
      "stand in for",
      "step into"
+    ],
+    "extra": [
+     {
+      "line": "How vain it is to sit down to write when you have not | to live.",
+      "hint": "It is the opposite of “sit down”.",
+      "ref": {
+       "author": "Henry David Thoreau",
+       "title": "Journal",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Henry_David_Thoreau#:~:text=How%20vain%20it%20is%20to%20sit%20down"
+      },
+      "form": "stood up"
+     }
     ]
    }
   ]
@@ -6438,6 +7227,28 @@
      "stand up to",
      "stand in for",
      "stand out"
+    ],
+    "extra": [
+     {
+      "line": "The ideas I | are not mine. I borrowed them from Socrates. I swiped them from Chesterfield. I stole them from Jesus.",
+      "hint": "These are the ideas that he supports.",
+      "ref": {
+       "author": "Dale Carnegie",
+       "title": "As quoted in Newsweek",
+       "place": "8 August 1955",
+       "url": "https://en.wikiquote.org/wiki/Dale_Carnegie#:~:text=The%20ideas%20I%20stand%20for%20are%20not"
+      }
+     },
+     {
+      "line": "We admire people who | something; who are centered in truth and honesty.",
+      "hint": "They have an idea that they support.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
     ]
    }
   ]
@@ -6575,7 +7386,19 @@
      "title": "Campaign speech",
      "place": "2016",
      "url": "https://en.wikiquote.org/wiki/Michelle_Obama#:~:text=We%20cannot%20sit%20back%20and%20hope"
-    }
+    },
+    "extra": [
+     {
+      "line": "It looks good on paper, but it fails to | in practice.",
+      "hint": "The plan does not succeed.",
+      "ref": {
+       "author": "Peter Drucker",
+       "title": "Management",
+       "place": "p. 707",
+       "url": "https://en.wikiquote.org/wiki/Peter_Drucker#:~:text=It%20looks%20good%20on%20paper%2C%20but%20it"
+      }
+     }
+    ]
    },
    {
     "pos": "phrasal verb",
@@ -6617,7 +7440,20 @@
      "title": "First iPhone presentation",
      "place": "January 2007",
      "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=It%27s%20very%20fortunate%20if%20you%20can"
-    }
+    },
+    "extra": [
+     {
+      "line": "A superior who | his own development sets an almost irresistible example.",
+      "hint": "This boss spends time improving himself.",
+      "ref": {
+       "author": "Peter Drucker",
+       "title": "Management",
+       "place": "p. 427",
+       "url": "https://en.wikiquote.org/wiki/Peter_Drucker#:~:text=A%20superior%20who%20works%20on%20his%20own"
+      },
+      "form": "works on"
+     }
+    ]
    }
   ]
  },
@@ -6716,7 +7552,30 @@
      "title": "American Greats",
      "place": "Quoted in the 1999 book",
      "url": "https://en.wikiquote.org/wiki/Thomas_Edison"
-    }
+    },
+    "extra": [
+     {
+      "line": "It is by | what something is not that one comes closest to understanding what it is.",
+      "hint": "It means “discover”.",
+      "ref": {
+       "author": "Alain de Botton",
+       "title": "The Consolations of Philosophy",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Alain_de_Botton#:~:text=It%20is%20by%20finding%20out%20what%20something"
+      },
+      "form": "finding out"
+     },
+     {
+      "line": "First | what the world needs and then supply the want.",
+      "hint": "Discover this fact first.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
+    ]
    }
   ]
  },
@@ -6739,6 +7598,28 @@
      "wear out",
      "hand over",
      "rule out"
+    ],
+    "extra": [
+     {
+      "line": "… not dwell on it for too long. Just | what's next.",
+      "hint": "Think, and find the answer.",
+      "ref": {
+       "author": "Steve Jobs",
+       "title": "NBC Nightly News, 2006",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=not%20dwell%20on%20it%20for%20too%20long"
+      }
+     },
+     {
+      "line": "We suffer. What do we do about it? We | how to bargain with the future.",
+      "hint": "We think until we find a way.",
+      "ref": {
+       "author": "Jordan Peterson",
+       "title": "Biblical Series IV",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Jordan_Peterson#:~:text=We%20suffer.%20What%20do%20we%20do%20about"
+      }
+     }
     ]
    }
   ]
@@ -6827,7 +7708,20 @@
      "title": "Traditional saying",
      "place": "Meaning: difficulties teach us how to succeed",
      "url": "https://en.wikiquote.org/wiki/English_proverbs_(alphabetically_by_proverb)#:~:text=Success%20grows%20out%20of%20struggles%20to"
-    }
+    },
+    "extra": [
+     {
+      "line": "Our strength | our weakness.",
+      "hint": "Weakness is where strength starts.",
+      "ref": {
+       "author": "Ralph Waldo Emerson",
+       "title": "Compensation",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/16643"
+      },
+      "form": "grows out of"
+     }
+    ]
    }
   ]
  },
@@ -6885,7 +7779,19 @@
      "title": "Film, 1999",
      "place": "Tyler Durden",
      "url": "https://en.wikiquote.org/wiki/Fight_Club_(film)#:~:text=The%20things%20you%20own%20end%20up"
-    }
+    },
+    "extra": [
+     {
+      "line": "The worst side effect of wealth is the social associations it forces on its victims, as people with big houses | socializing with other people with big houses.",
+      "hint": "They did not plan it, but it happens.",
+      "ref": {
+       "author": "Nassim Nicholas Taleb",
+       "title": "Antifragile",
+       "place": "p. 174",
+       "url": "https://en.wikiquote.org/wiki/Nassim_Nicholas_Taleb#:~:text=The%20worst%20side%20effect%20of%20wealth%20is"
+      }
+     }
+    ]
    }
   ]
  },
@@ -6915,7 +7821,19 @@
      "title": "Popular saying",
      "place": "Meaning: being present is most of the work",
      "url": "https://en.wikiquote.org/wiki/English_proverbs#:~:text=Eighty%20percent%20of%20life%20is%20showing"
-    }
+    },
+    "extra": [
+     {
+      "line": "It's about the choice to | and be real.",
+      "hint": "Be there, and don't hide.",
+      "ref": {
+       "author": "Brené Brown",
+       "title": "The Gifts of Imperfection",
+       "place": "As quoted on Goodreads",
+       "url": "https://www.goodreads.com/work/quotes/7261277-the-gifts-of-imperfection"
+      }
+     }
+    ]
    }
   ]
  },
@@ -7026,7 +7944,29 @@
      "title": "Travels with Charley",
      "place": "Part 2 · On American cities",
      "url": "https://en.wikiquote.org/wiki/John_Steinbeck#:~:text=The%20mountains%20of%20things%20we%20throw"
-    }
+    },
+    "extra": [
+     {
+      "line": "| all useless baggage, drop everything that is a drag, that hinders your progress.",
+      "hint": "You do not need it, so let it go.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     },
+     {
+      "line": "Many youths | little opportunities for self-culture because they cannot see great ones.",
+      "hint": "They waste them.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
+    ]
    }
   ]
  },
@@ -7078,6 +8018,18 @@
      "throw away",
      "hand over",
      "wake up"
+    ],
+    "extra": [
+     {
+      "line": "Strong, pure, and happy thoughts | the body in vigour and grace.",
+      "hint": "These thoughts make the body stronger.",
+      "ref": {
+       "author": "James Allen",
+       "title": "As a Man Thinketh",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/4507"
+      }
+     }
     ]
    }
   ]
@@ -7107,7 +8059,20 @@
      "title": "Popularly quoted remark",
      "place": "On love",
      "url": "https://en.wikiquote.org/wiki/Love#:~:text=If%20you%20find%20someone%20you%20love"
-    }
+    },
+    "extra": [
+     {
+      "line": "Whatever possessions and objects of its desires the lower self may obtain, it | them, refusing to let them go …",
+      "hint": "The greedy part of us does not let go.",
+      "ref": {
+       "author": "Rumi",
+       "title": "Masnavi",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Rumi#:~:text=Whatever%20possessions%20and%20objects%20of%20its%20desires"
+      },
+      "form": "hangs on to"
+     }
+    ]
    }
   ]
  },
@@ -7194,7 +8159,25 @@
      "title": "Film, 1994",
      "place": "Forrest",
      "url": "https://en.wikiquote.org/wiki/Forrest_Gump#:~:text=My%20Mama%20always%20said%20you%27ve%20got"
-    }
+    },
+    "extra": [
+     {
+      "line": "There are many ways to |, and pretending to feel a certain way isn’t one of them.",
+      "hint": "Life continues after something painful.",
+      "ref": {
+       "author": "Lori Gottlieb",
+       "title": "Maybe You Should Talk to Someone",
+       "place": "As quoted on Goodreads",
+       "url": "https://www.goodreads.com/work/quotes/59181770-maybe-you-should-talk-to-someone-a-therapist-her-therapist-and-our-li"
+      },
+      "choices": [
+       "wear out",
+       "hang on to",
+       "sum up",
+       "drop out"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -7440,7 +8423,19 @@
      "title": "Harry Potter and the Philosopher’s Stone",
      "place": "Chapter 12 · Dumbledore",
      "url": "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher's_Stone#:~:text=It%20does%20not%20do%20to%20dwell"
-    }
+    },
+    "extra": [
+     {
+      "line": "… then you should go do something else wonderful, not | it for too long. Just figure out what's next.",
+      "hint": "Don't keep thinking about it.",
+      "ref": {
+       "author": "Steve Jobs",
+       "title": "NBC Nightly News, 2006",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Steve_Jobs#:~:text=then%20you%20should%20go%20do%20something%20else"
+      }
+     }
+    ]
    }
   ]
  },
@@ -7469,7 +8464,19 @@
      "title": "The 48 Laws of Power",
      "place": "Law 39",
      "url": "https://www.shortform.com/blog/what-are-the-48-laws-of-power/"
-    }
+    },
+    "extra": [
+     {
+      "line": "Some people have the peculiar quality of touching the best that is in us; others | the bad.",
+      "hint": "They wake bad feelings in us.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
+    ]
    }
   ]
  },
@@ -7645,7 +8652,31 @@
      "title": "Conversations with Maya Angelou",
      "place": "1989",
      "url": "https://en.wikiquote.org/wiki/Maya_Angelou#:~:text=You%20have%20to%20back%20up%20what"
-    }
+    },
+    "extra": [
+     {
+      "line": "I have a perfect horror of words that are not | by deeds.",
+      "hint": "Actions should support your words.",
+      "ref": {
+       "author": "Theodore Roosevelt",
+       "title": "Speech at Oyster Bay",
+       "place": "7 July 1915",
+       "url": "https://en.wikiquote.org/wiki/Theodore_Roosevelt#:~:text=I%20have%20a%20perfect%20horror%20of%20words"
+      },
+      "form": "backed up"
+     },
+     {
+      "line": "Flaming enthusiasm, | by horse sense and persistence, is the quality that most frequently makes for success.",
+      "hint": "Enthusiasm needs this support.",
+      "ref": {
+       "author": "Dale Carnegie",
+       "title": "As quoted in A Joke, a Quote, & the Word",
+       "place": "2006",
+       "url": "https://en.wikiquote.org/wiki/Dale_Carnegie#:~:text=Flaming%20enthusiasm%2C%20backed%20up%20by%20horse%20sense"
+      },
+      "form": "backed up"
+     }
+    ]
    }
   ]
  },
@@ -7768,6 +8799,19 @@
      "hand in",
      "settle for",
      "rush in"
+    ],
+    "extra": [
+     {
+      "line": "But from this lukewarm air the bracing oxygen of effort is |.",
+      "hint": "Effort is missing.",
+      "ref": {
+       "author": "William James",
+       "title": "Talks to Teachers on Psychology",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/16287"
+      },
+      "form": "left out"
+     }
     ]
    }
   ]
@@ -7886,6 +8930,18 @@
      "settle for",
      "drop out",
      "stick to"
+    ],
+    "extra": [
+     {
+      "line": "The public is very quick to | shams.",
+      "hint": "People are not tricked.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      }
+     }
     ]
    }
   ]
@@ -7932,6 +8988,30 @@
      "settle for",
      "point out",
      "dwell on"
+    ],
+    "extra": [
+     {
+      "line": "Luck | chance; labor, on character.",
+      "hint": "Luck needs chance. Work needs character.",
+      "ref": {
+       "author": "Orison Swett Marden",
+       "title": "Pushing to the Front",
+       "place": "",
+       "url": "https://www.gutenberg.org/ebooks/21291"
+      },
+      "form": "relies on"
+     },
+     {
+      "line": "In war, numbers alone confer no advantage. Do not advance | sheer military power.",
+      "hint": "Don't put all your trust in it.",
+      "ref": {
+       "author": "Sun Tzu",
+       "title": "The Art of War",
+       "place": "",
+       "url": "https://en.wikiquote.org/wiki/Sun_Tzu#:~:text=In%20war%2C%20numbers%20alone%20confer%20no%20advantage"
+      },
+      "form": "relying on"
+     }
     ]
    }
   ]

@@ -79,6 +79,9 @@ dialog::backdrop{background:#132e2663;backdrop-filter:blur(3px)}
 .sense:last-child{padding-bottom:0}
 .sense .def{margin:4px 0 20px;font-size:17px;font-weight:540}
 .sense blockquote{font:440 23px/1.38 var(--serif);white-space:pre-line;margin-bottom:15px}
+.sense .moreLines{margin:24px 0 12px;font-size:15px;font-weight:630}
+.sense blockquote.extra{font-size:19px;margin-bottom:9px}
+.sense blockquote.extra:not(:first-of-type){margin-top:20px}
 .sense .credit{font-size:14px}
 .sense .note{margin-bottom:3px;font-size:15px}
 .sense .credit cite{font-size:17px}

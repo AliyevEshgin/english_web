@@ -71,7 +71,8 @@ def make(public):
             assert 0<=q['answer']<len(q['choices']) and all(c.strip() for c in q['choices'])
     for w in bank:
         for s in w['senses']:
-            assert s['line'].count('|')==1 and len(set([w['term']]+s['choices']))==5
+            for line in [s]+s.get('extra',[]):
+                assert line['line'].count('|')==1 and line['hint'] and len(set([w['term']]+line.get('choices',s['choices'])))==5, w['term']
     data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\n'
     app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','quiz','library','test-runner','merge','account','events'])
     css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests'])
