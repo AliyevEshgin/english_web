@@ -66,7 +66,7 @@ function pop(title,content){
 }
 function detail(term){
   const w=byTerm(term),a=stats(term);
-  pop(term,`<div class="row detailbar"><span class="muted small">${a.seen?a.correct+' of '+a.seen+' correct':'New word'}</span><div>${w.mine?`<button data-edit="${esc(term)}" class="textBtn">Edit</button>`:''}${pin(term)}</div></div>`+
+  pop(term,`<div class="row detailbar"><span class="muted small">${a.seen?a.correct+' of '+a.seen+' correct':'New word'}</span><div>${w.mine?`<button data-edit="${esc(term)}" class="textBtn">Edit</button>`:''}${pin(term)}</div></div>`+pronunciation(w)+
     (w.compare?.length?`<div class="compareBar"><span>Compare with</span>${w.compare.map(term=>{const other=list().find(x=>x.term.toLowerCase()===term.toLowerCase());return other?`<button class="outline" data-detail="${esc(other.term)}">${esc(other.term)}</button>`:''}).join('')}</div>`:'')+
     w.senses.map(s=>`<section class="sense"><div class="pos">${esc(s.pos)}</div><p class="def">${esc(s.meaning)}</p>
     <blockquote>${filled(w.term,s,true)}</blockquote>${attribution(s.ref,true)}
@@ -110,12 +110,13 @@ function submitWord(e){
 function about(){
   pop('About Folio',`<div class="prose"><p>Choose one of five words to complete a passage or match a definition. Each session covers up to ten words. Select a bookmark to keep a word for later.</p>
     <p>New words come first. After a correct answer, words with more than one meaning rotate to the next one. Missed and skipped meanings stay in review.</p>
+    <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
     <p>Published passages link to their sources after you answer and in the word bank. Ellipses show omissions. Line breaks and quotation marks may vary by edition. Other practice sentences are labeled as examples.</p>
     <h3>Test library</h3><p>${localEdition?'The imported tests are for personal study. They use the printed answer keys from English Tests Online. Open an original PDF to check a question.':'Folio tests include explanations. External test links open English Tests Online, where their own terms apply.'}</p>
     <h3>Your data</h3><p>${cloud?'Personal words and scores stay in this browser. Log in to also save them to your account and continue on another device.':'Personal words and scores stay in this browser. There is no account or automatic syncing between devices.'} Use Progress to export a backup before switching browsers or clearing site data.</p>
     <details><summary>Illustration credits</summary><p>Made with the built-in ImageGen tool. The following prompts produced the three illustrations.</p>${prompts.map(p=>`<p class="small">${esc(p)}</p>`).join('')}</details>
-    <details><summary>Font licenses</summary>${licenses.map(l=>`<pre>${esc(l)}</pre>`).join('')}</details>
+    <details><summary>Font and pronunciation licenses</summary>${licenses.map(l=>`<pre>${esc(l)}</pre>`).join('')}</details>
   </div>`);
 }
 function backup(){
@@ -204,6 +205,9 @@ document.addEventListener('click',e=>{
       if(tab==='bank'&&filter==='saved')updateList();
       message(on?'Bookmarked':'Bookmark removed');return;
     }
+    case 'say':speak(a.word);
+      // After a mouse click, Enter should still move to the next question.
+      if(e.detail&&!modal.open)$('.report')?.focus({preventScroll:true});return;
     case 'skip':answer(-1);return;
     case 'next':advance();return;
     case 'hint':active().hint=!active().hint;save();render(false);$('.hintBtn').focus({preventScroll:true});

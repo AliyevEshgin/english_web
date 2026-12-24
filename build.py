@@ -6,7 +6,7 @@ directory or the private build. Only the generated Web folder is public.
 from base64 import b64encode
 from pathlib import Path
 from urllib.parse import urlparse
-import json, re, sys
+import gzip, json, re, sys
 
 root = Path(__file__).resolve().parent
 output = root.parent
@@ -27,6 +27,10 @@ def account_settings():
         return None
     assert re.fullmatch(r'[\w-]+',s['apiKey']) and re.fullmatch(r'[a-z][a-z0-9-]+',s['projectId']), 'Check data/account.json'
     return {'apiKey':s['apiKey'],'projectId':s['projectId']}
+
+def packed(name):
+    text=read(name).replace('\r\n','\n').encode('utf-8')
+    return b64encode(gzip.compress(text,9,mtime=0)).decode('ascii')
 
 def title(s):
     s=re.sub(r' - Quiz \(Online Exercise With Answers\)| - ESL Vocabulary Exercises| - Online Exercises','',s,flags=re.I)
@@ -66,11 +70,11 @@ def make(public):
     for w in bank:
         for s in w['senses']:
             assert s['line'].count('|')==1 and len(set([w['term']]+s['choices']))==5
-    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst cloud='+js(account_settings())+';\n'
-    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','quiz','library','test-runner','merge','account','events'])
+    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\n'
+    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','pronounce','quiz','library','test-runner','merge','account','events'])
     css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests'])
     page=read('app/page.html').replace('/*style*/',css).replace('/*app*/',app)
-    page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt')]))
+    page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt'),read('assets/cmudict.txt')]))
     for f in ('DMSans','Newsreader','NewsreaderI'):
         page=page.replace('FONT_'+f+'!',asset(f+'.woff2'))
     for f in ('petersburg','meadow','observatory'):
