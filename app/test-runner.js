@@ -43,7 +43,7 @@ function testPage(t){
     <div class="track testTrack" aria-hidden="true" style="--completion:${100*position/total}%">${r.order.map((k,j)=>`<i class="${r.a[k]===null?j===r.i?'now':'':r.a[k]===t.questions[k].answer?'pass':'miss'}"></i>`).join('')}</div>
     <span class="score">${icon('correct',19)} ${right} correct</span></div>
     <div class="session exam ${long?'longTest':''}">
-      <article class="page prompt"><div class="pageText"><div class="label">${esc(t.topic)}${r.review?' · Q'+q.n:''}</div>
+      <article class="page prompt"><div class="pageText"><div class="label">${mineMark(t)}${esc(t.topic)}${r.review?' · Q'+q.n:''}</div>
       <blockquote class="${long?'passage':q.text.length>125?'long':''}">${testStatement(q,answered)}</blockquote>
       ${imported(t)?`<div class="sourceLinks">${t.file?`<a href="${esc(t.uri)}#page=${q.page}" target="_blank" rel="noopener">PDF · Page ${q.page}</a>`:''}
       ${t.url?`<a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Publisher’s test</a>`:''}</div>`:''}

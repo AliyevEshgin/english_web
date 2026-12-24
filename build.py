@@ -63,6 +63,9 @@ def make(public):
             t['uri']=(source/t['file']).as_uri()
             t['title']=title(t['title'])
             tests.append(t)
+        # Questions from the owner's notes. Optional, private, and never in the public build.
+        if (root/'private/notes.json').exists():
+            tests+=[{**t,'mine':True} for t in load('private/notes.json')['tests']]
     assert len(tests)==len({t['id'] for t in tests})
     for t in tests:
         assert isinstance(t['id'],str) and t['questions']
@@ -84,7 +87,7 @@ def make(public):
         page=page.replace('ART_'+f+'!',asset(f+'.webp'))
     page=page.replace('/*deck*/',data)
     if public:
-        assert all(s not in page.lower() for s in ['file:///','onedrive','c:\\users','"keypage":','"printedanswer":','"uri":','"file":','"files":'])
+        assert all(s not in page.lower() for s in ['file:///','onedrive','c:\\users','"keypage":','"printedanswer":','"uri":','"file":','"files":','"mine":'])
         target=output/'Web'/'index.html'
     else:
         target=output/'Folio.html'

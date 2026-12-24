@@ -3,6 +3,7 @@ const $ = selector=>document.querySelector(selector);
 const main=$('#main'), modal=$('#modal'),letters='ABCDE',storeKey='folio.study.v1';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paths={
+  mine:'M14.5 5.5l4 4M4 20l1-4.500L16 4.500a2.100 2.100 0 0 1 3 3L8 18.800z',
   tests:'M6 4h-1a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1M9 2h6a1 1 0 0 1 1 1v3H8V3a1 1 0 0 1 1-1zM8 14l3 3 5-6',
   practice:'M3 8 12 3 21 8 12 13ZM3 12l9 5 9-5M3 16l9 5 9-5',
   bank:'M12 6C9.4 4.3 6 3.8 2 4.6v14c4-.8 7.4-.3 10 1.4 2.6-1.7 6-2.2 10-1.4v-14c-4-.8-7.4-.3-10 1.4ZM12 6v14',

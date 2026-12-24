@@ -1,11 +1,11 @@
-// Imported tests are private. The personal edition copies them to one Firestore
+// Imported tests and questions written from the owner's notes are private. The personal edition copies them to one Firestore
 // document that only the signed-in account can open, and the website loads them
 // from there after login. They are never part of the public page.
 const questionsKey='folio.questions.v1';
 let questionsVersion=null,questionsChecked=false,questionsBusy=false;
 // idle, none, ready, copying, denied, offline or failed
 let questionsStatus='idle',questionsSaved=null;
-const hasImported=()=>items.some(imported);
+const hasImported=()=>items.some(t=>t.imported);
 
 const questionsName=()=>`projects/${cloud.projectId}/databases/(default)/documents/questions/${account.uid}`;
 async function readQuestions(fields){
@@ -27,9 +27,9 @@ async function unpackQuestions(text){
   return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
 }
 // PDF names and pages only mean something on the computer that has the files.
-const forWebsite=({id,title,topic,url,questions})=>({id,title,topic,url,
-  questions:questions.map(({n,text,choices,answer,gap,note,underline,printedAnswer})=>({n,text,choices,answer,gap,note,underline,printedAnswer}))});
-const usableTest=t=>typeof t?.id==='string'&&/^https:\/\//.test(t.url)&&Array.isArray(t.questions)&&t.questions.length>0&&
+const forWebsite=({id,title,topic,url,mine,questions})=>({id,title,topic,url,mine,
+  questions:questions.map(({n,text,choices,answer,gap,note,why,underline,printedAnswer})=>({n,text,choices,answer,gap,note,why,underline,printedAnswer}))});
+const usableTest=t=>typeof t?.id==='string'&&(t.mine===true||/^https:\/\//.test(t.url))&&Array.isArray(t.questions)&&t.questions.length>0&&
   t.questions.every(q=>typeof q.text==='string'&&Array.isArray(q.choices)&&q.choices.length>1&&q.choices.length<=abcs.length&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.choices.length);
 
 function installQuestions(tests){
@@ -74,7 +74,7 @@ function forgetQuestions(){
   if(localEdition)return;
   dropQuestions();
   if(!testIndex.has(testView.id))testView.id=null;
-  if(testView.section==='pdf')Object.assign(testView,{section:'original',page:0,topic:'',status:'',search:''});
+  if(['pdf','mine'].includes(testView.section))Object.assign(testView,{section:'original',page:0,topic:'',status:'',search:''});
 }
 const questionsProblem=e=>e.code==='PERMISSION_DENIED'?'denied':e.code==='OFFLINE'?'offline':'failed';
 
@@ -118,7 +118,7 @@ async function checkQuestions(){
 async function copyQuestions(){
   if(!account?.refresh){accountDialog();return}
   if(questionsStatus==='copying')return;
-  const uid=account.uid,tests=items.filter(t=>t.file).map(forWebsite);
+  const uid=account.uid,tests=items.filter(t=>t.file||t.mine).map(forWebsite);
   questionsStatus='copying';showQuestions();
   try{
     const data=await packQuestions(tests),saved=new Date().toISOString();
@@ -160,7 +160,7 @@ function showQuestions(){
 // Shown in the account window on the website.
 function questionsDetail(){
   if(localEdition)return '';
-  if(hasImported())return `Your ${fmt(qCount(items.filter(imported)))} private questions are under Tests → My PDFs.`;
+  if(hasImported())return `Your ${fmt(qCount(items.filter(t=>t.imported)))} private questions are under Tests.`+(items.some(t=>t.mine)?' A pencil marks the ones from your notes.':'');
   return questionsStatus==='denied'?'Your private questions are blocked by the Firebase rules. Publish the text in firestore.rules.':
     questionsStatus==='none'?'To take your own tests here, open Folio.html on your computer and choose Tests → My PDFs → Copy to my website.':'';
 }
