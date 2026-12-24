@@ -23,6 +23,7 @@ const paths={
   restart:'M3.5 11A8.6 8.6 0 1 1 6 18M3 5v6h6',
   down:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
   up:'M12 15V3m-5 5 5-5 5 5M4 16v4h16v-4',
+  person:'M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M4.5 20.5c.6-4 3.5-6 7.5-6s6.9 2 7.5 6',
   info:'M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 0 1 19 0M12 11v5M12 7.6v.2'
 };
 const icon=(name,size=19)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${name==='progress'?2.6:1.8}" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`;
@@ -58,10 +59,15 @@ function shuffle(arr){
   }
   return copy;
 }
-function save(){
-  try{localStorage.setItem(storeKey,JSON.stringify(state));$('#notice').hidden=true}
-  catch{$('#notice').hidden=false}
+function store(){
+  try{
+    localStorage.setItem(storeKey,JSON.stringify(state));
+    // Keep the last synced version beside the state it belongs to.
+    if(account)localStorage.setItem(baseKey,JSON.stringify(shared));
+    $('#notice').hidden=true;
+  }catch{$('#notice').hidden=false}
 }
+function save(){store();queueSync()}
 function message(txt){
   const t=$('#toast'); t.textContent=txt;t.classList.add('show');clearTimeout(toastTimer);
   toastTimer=setTimeout(()=>t.classList.remove('show'),2400);
@@ -105,7 +111,7 @@ function render(top=true){
   const p=tab==='practice',live=p&&active();
   main.innerHTML=(p?practice():tab==='tests'?testsView():tab==='bank'?bank():progress())+
     `<div class="bottom">${live?`<button class="help" data-do="keys">${icon('keyboard',18)} ${live.pick===null?'Press A–E to answer':'Press Enter to continue'}</button>`:''}
-    <button class="about" data-do="about">${icon('info',16)} About Folio</button></div>`;
+    ${accountButton()}<button class="about" data-do="about">${icon('info',16)} About Folio</button></div>`;
   if(tab==='bank')updateList();
   if(tab==='tests'&&!testView.id)updateTests();
   if(tab==='tests'&&$('.passage .targetGap')){

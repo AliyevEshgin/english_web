@@ -57,7 +57,7 @@ function progress(){
     `<div class="empty"><h3>${seen?'All caught up':'Ready for your first question?'}</h3>
     <p>Words you miss or skip stay here until you answer them correctly.</p>
     <button class="textBtn" data-go="practice">Go to practice ${icon('arrow')}</button></div>`}</div>
-    <p class="small muted explanation">Accuracy counts every answer, including skips and reviews. Your progress is stored in this browser.</p>${testStats()}`;
+    <p class="small muted explanation">Accuracy counts every answer, including skips and reviews. ${whereSaved()}</p>${testStats()}`;
 }
 function pop(title,content){
   modal.innerHTML=`<div class="dialogTop"><h2 id="modalTitle">${esc(title)}</h2><button class="iconBtn" aria-label="Close" data-do="close">${icon('close',23)}</button></div>${content}`;
@@ -113,7 +113,7 @@ function about(){
     <h3>Reading the passages</h3>
     <p>Published passages link to their sources after you answer and in the word bank. Ellipses show omissions. Line breaks and quotation marks may vary by edition. Other practice sentences are labeled as examples.</p>
     <h3>Test library</h3><p>${localEdition?'The imported tests are for personal study. They use the printed answer keys from English Tests Online. Open an original PDF to check a question.':'Folio tests include explanations. External test links open English Tests Online, where their own terms apply.'}</p>
-    <h3>Your data</h3><p>Personal words and scores stay in this browser. There is no account or automatic syncing between devices. Use Progress to export a backup before switching browsers or clearing site data.</p>
+    <h3>Your data</h3><p>${cloud?'Personal words and scores stay in this browser. Log in to also save them to your account and continue on another device.':'Personal words and scores stay in this browser. There is no account or automatic syncing between devices.'} Use Progress to export a backup before switching browsers or clearing site data.</p>
     <details><summary>Illustration credits</summary><p>Made with the built-in ImageGen tool. The following prompts produced the three illustrations.</p>${prompts.map(p=>`<p class="small">${esc(p)}</p>`).join('')}</details>
     <details><summary>Font licenses</summary>${licenses.map(l=>`<pre>${esc(l)}</pre>`).join('')}</details>
   </div>`);
@@ -239,6 +239,7 @@ document.addEventListener('keydown',e=>{
 });
 try{const saved=localStorage.getItem(storeKey);if(saved)state=validated(JSON.parse(saved))}
 catch{message('Could not load saved progress.')}
+loadAccount();
 if(!state.round)start();
 function openLatest(){
   if(location.hash==='#latest'){tab='bank';query='';filter='latest'}
@@ -246,4 +247,5 @@ function openLatest(){
 openLatest();
 window.addEventListener('hashchange',()=>{openLatest();render()});
 render();
+queueSync(0);
 
