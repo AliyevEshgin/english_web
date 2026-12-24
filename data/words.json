@@ -650,5 +650,5999 @@
         }
       }
     ]
+  },
+  {
+    "term": "sage",
+    "ipa": "seɪdʒ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A very wise person, especially an old and respected one.",
+        "line": "The | lives content with little.",
+        "hint": "This person is wise and does not need much.",
+        "example": "The villagers walked for miles to ask the old sage for advice.",
+        "choices": [
+          "underdog",
+          "peasant",
+          "hedonist",
+          "usher"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 1 (The War Between Four Walls), chapter 16 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=The%20sage%20lives%20content%20with%20little"
+        }
+      }
+    ]
+  },
+  {
+    "term": "selective perception",
+    "ipa": "səˈlektɪv pɚˈsepʃən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "The tendency to notice what fits your expectations and overlook the rest.",
+        "line": "Because of |, each fan saw only the fouls committed by the other team.",
+        "hint": "Two people can watch the same game and notice different things.",
+        "example": "Selective perception makes us remember the evidence that supports our opinion.",
+        "choices": [
+          "situational awareness",
+          "sunk cost fallacy",
+          "specular reflection",
+          "buddy system"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "wallow",
+    "ipa": "ˈwɑːloʊ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To stay in an unhappy feeling for too long, almost as if you enjoy it.",
+        "line": "You can be sad for a day or two, but don't | in self-pity.",
+        "hint": "This verb is often followed by “in self-pity”.",
+        "example": "He wallowed in guilt for weeks instead of apologizing.",
+        "choices": [
+          "refrain",
+          "endeavor",
+          "surge",
+          "conform"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "compassion",
+    "ipa": "kəmˈpæʃən",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Sympathy for someone who is suffering, together with a wish to help.",
+        "line": "From the egotism of the man who suffers he passes to the | of the man who meditates.",
+        "hint": "His thoughts move from himself to other people's pain.",
+        "example": "The nurse treated every patient with patience and compassion.",
+        "choices": [
+          "hypocrisy",
+          "deterrence",
+          "demarcation",
+          "concealment"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 5 (The Excellence of Misfortune), chapter 3 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=From%20the%20egotism%20of%20the%20man%20who%20suffers"
+        }
+      }
+    ]
+  },
+  {
+    "term": "fret",
+    "ipa": "fret",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To worry about something, often more than necessary.",
+        "line": "Don’t |, friend—‘suffer an hour, live for an age!’ that’s how it is, my dear fellow.",
+        "hint": "The speaker is comforting someone: do not worry.",
+        "example": "Don't fret about the exam; you have prepared well.",
+        "choices": [
+          "amend",
+          "loiter",
+          "concede",
+          "endorse"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 12, chapter 12 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=Don%E2%80%99t%20fret%2C%20friend%E2%80%94%E2%80%98suffer%20an%20hour%2C%20live%20for%20an"
+        }
+      }
+    ]
+  },
+  {
+    "term": "misdemeanor",
+    "ipa": "ˌmɪsdəˈmiːnɚ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A crime that is less serious than a felony.",
+        "line": "Shoplifting a small item is usually charged as a |, not a felony.",
+        "hint": "In American law it is the lesser kind of crime.",
+        "example": "He paid a fine for the misdemeanor and avoided jail.",
+        "choices": [
+          "prescription",
+          "premise",
+          "compliment",
+          "requiem"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "underdog",
+    "ipa": "ˈʌndɚˌdɔːɡ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The person or team that is expected to lose.",
+        "line": "Everyone loves it when the | beats the champion.",
+        "hint": "Nobody expected this side to win.",
+        "example": "The small club entered the final as the underdog.",
+        "choices": [
+          "adherent",
+          "apex predator",
+          "sage",
+          "usher"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "obsession",
+    "ipa": "əbˈseʃən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Something or someone you cannot stop thinking about.",
+        "line": "He was free from that spell, that sorcery, that |!",
+        "hint": "Until now he had not been able to stop thinking about it.",
+        "example": "His interest in chess grew into an obsession; he played until four every morning.",
+        "choices": [
+          "affiliation",
+          "inference",
+          "exodus",
+          "upheaval"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "Crime and Punishment",
+          "place": "Part 1, chapter 5 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html#:~:text=He%20was%20free%20from%20that%20spell%2C%20that%20sorcery"
+        }
+      }
+    ]
+  },
+  {
+    "term": "determination",
+    "ipa": "dɪˌtɝːmɪˈneɪʃən",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The quality of continuing to try even when something is difficult.",
+        "line": "Nothing human could have held life in the boy but his | to tell all his wrong.",
+        "hint": "The dying boy refuses to give up until he has spoken.",
+        "example": "Through sheer determination, she learned to walk again after the accident.",
+        "choices": [
+          "hypocrisy",
+          "infatuation",
+          "deficiency",
+          "demarcation"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Tale of Two Cities",
+          "place": "Book 3, chapter 10",
+          "url": "https://www.gutenberg.org/cache/epub/98/pg98-images.html#:~:text=Nothing%20human%20could%20have%20held%20life%20in%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "consent",
+    "ipa": "kənˈsent",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Permission or agreement for something to happen.",
+        "line": "I am Miss Cardew’s guardian, and she cannot marry without my | until she comes of age.",
+        "hint": "The guardian has to say yes first.",
+        "example": "The surgeon cannot operate without the patient's written consent.",
+        "choices": [
+          "pretext",
+          "remedy",
+          "surplus",
+          "bearing"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Importance of Being Earnest",
+          "place": "Act 3 · Jack",
+          "url": "https://www.gutenberg.org/cache/epub/844/pg844-images.html#:~:text=I%20am%20Miss%20Cardew%E2%80%99s%20guardian%2C%20and%20she%20cannot"
+        }
+      }
+    ]
+  },
+  {
+    "term": "strand",
+    "ipa": "strænd",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A single thin piece of something such as hair, thread or wire.",
+        "line": "We all looked in silence at Mrs. Wilson, who removed a | of hair from over her eyes and looked back at us with a brilliant smile.",
+        "hint": "It is a thin piece of hair.",
+        "example": "She tucked a loose strand of hair behind her ear.",
+        "choices": [
+          "chunk",
+          "flake",
+          "ridge",
+          "groove"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 2",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=We%20all%20looked%20in%20silence%20at%20Mrs.%20Wilson"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "To leave someone somewhere with no way to get away.",
+        "line": "A cancelled flight can | hundreds of passengers at the airport overnight.",
+        "hint": "The passengers cannot leave.",
+        "example": "The storm stranded us on the island for two days.",
+        "choices": [
+          "usher",
+          "facilitate",
+          "retrieve",
+          "await"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "gibbous",
+    "ipa": "ˈɡɪbəs",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Describing the moon when more than half, but not all, of it is lit.",
+        "line": "… the full moon, yellow and |, came up out of an overflow of silver light in the north-east.",
+        "hint": "This word is used almost only for the moon.",
+        "example": "Two days before the full moon, a bright gibbous moon rose over the hills.",
+        "choices": [
+          "coarse",
+          "permeable",
+          "frayed",
+          "posterior"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The Time Machine",
+          "place": "Chapter 7",
+          "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html#:~:text=the%20full%20moon%2C%20yellow%20and%20gibbous%2C%20came%20up"
+        }
+      }
+    ]
+  },
+  {
+    "term": "pliers",
+    "ipa": "ˈplaɪɚz",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A hand tool with two jaws, used for holding, bending or cutting wire.",
+        "line": "Grip the wire with a pair of | and twist it gently.",
+        "hint": "You find “a pair of” these in a toolbox.",
+        "example": "He pulled out the bent nail with pliers.",
+        "choices": [
+          "callus",
+          "barley",
+          "autoclave",
+          "strand"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "chargeback",
+    "ipa": "ˈtʃɑːrdʒˌbæk",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A reversal of a card payment, started by the buyer's bank.",
+        "line": "When the package never arrived, she asked her bank for a |.",
+        "hint": "The money goes from the seller back to the buyer.",
+        "example": "Too many chargebacks can cost an online shop its payment account.",
+        "choices": [
+          "bargain",
+          "surplus",
+          "prescription",
+          "misdemeanor"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "give rise to",
+    "ipa": "ɡɪv ˈraɪz tə",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb phrase",
+        "meaning": "To cause something to exist or happen.",
+        "line": "There are not more than five musical notes, yet the combinations of these five | more melodies than can ever be heard.",
+        "hint": "Five notes are the cause; countless melodies are the result.",
+        "example": "Poor communication can give rise to serious misunderstandings.",
+        "choices": [
+          "do away with",
+          "run the risk of",
+          "believe in",
+          "explain away"
+        ],
+        "ref": {
+          "author": "Sun Tzu",
+          "title": "The Art of War",
+          "place": "Chapter 5 · Translated by Lionel Giles",
+          "url": "https://www.gutenberg.org/cache/epub/132/pg132-images.html#:~:text=There%20are%20not%20more%20than%20five%20musical%20notes"
+        }
+      }
+    ]
+  },
+  {
+    "term": "endeavor",
+    "ipa": "ɪnˈdevɚ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To try hard to do something.",
+        "line": "Let every one mind his own business, and | to be what he was made.",
+        "hint": "Thoreau tells people to try.",
+        "example": "We endeavor to answer every customer within one working day.",
+        "choices": [
+          "loiter",
+          "refrain",
+          "concede",
+          "wallow"
+        ],
+        "ref": {
+          "author": "Henry David Thoreau",
+          "title": "Walden",
+          "place": "Conclusion",
+          "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html#:~:text=Let%20every%20one%20mind%20his%20own%20business%2C%20and"
+        }
+      },
+      {
+        "pos": "noun",
+        "meaning": "A serious attempt or effort, often at something new or difficult.",
+        "line": "Going to the moon was the greatest scientific | of its time.",
+        "hint": "A big project that takes a lot of effort.",
+        "example": "I wish you luck in all your future endeavors.",
+        "choices": [
+          "pretext",
+          "surplus",
+          "hypocrisy",
+          "skit"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sway",
+    "ipa": "sweɪ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To move slowly from side to side.",
+        "line": "The platform began to |, and she fancied she was in the train again.",
+        "hint": "She feels the ground moving from side to side.",
+        "example": "The tall trees began to sway in the wind.",
+        "choices": [
+          "seize",
+          "brew",
+          "graze",
+          "conform"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "Anna Karenina",
+          "place": "Part 7, chapter 31 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html#:~:text=The%20platform%20began%20to%20sway%2C%20and%20she%20fancied"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "To influence someone so that they change their opinion.",
+        "line": "Nothing the lawyer said could | the jury.",
+        "hint": "The jury did not change its mind.",
+        "example": "Don't let the price alone sway your decision.",
+        "choices": [
+          "retrieve",
+          "parse",
+          "interrogate",
+          "assess"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "betroth",
+    "ipa": "bɪˈtroʊð",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To promise formally that someone will marry a particular person.",
+        "line": "In the old story, the king wants to | his daughter to a foreign prince.",
+        "hint": "It is an old-fashioned word connected with engagement.",
+        "example": "The young couple were betrothed in the spring and married in the fall.",
+        "choices": [
+          "interrogate",
+          "revoke",
+          "purge",
+          "amend"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "relinquish",
+    "ipa": "rɪˈlɪŋkwɪʃ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To give up power, control or a possession, often unwillingly.",
+        "line": "This amount I was compelled to make up, or | the privilege of hiring my time.",
+        "hint": "Douglass would have to give the privilege up.",
+        "example": "The founder refused to relinquish control of the company.",
+        "choices": [
+          "attain",
+          "seize",
+          "incur",
+          "enact"
+        ],
+        "ref": {
+          "author": "Frederick Douglass",
+          "title": "Narrative of the Life of Frederick Douglass",
+          "place": "Chapter 11",
+          "url": "https://www.gutenberg.org/cache/epub/23/pg23-images.html#:~:text=This%20amount%20I%20was%20compelled%20to%20make%20up"
+        }
+      }
+    ]
+  },
+  {
+    "term": "by any measure",
+    "ipa": "baɪ ˌeni ˈmeʒɚ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "No matter how you judge it; clearly.",
+        "line": "Selling ten million copies is, |, a huge success.",
+        "hint": "Whatever standard you use, the result is the same.",
+        "example": "By any measure, it was the hottest summer on record.",
+        "choices": [
+          "on behalf of",
+          "right away",
+          "without further ado",
+          "by no means"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "shone",
+    "ipa": "ʃoʊn",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "Past tense of “shine”: gave out or reflected light.",
+        "line": "The saintly soul of Elizabeth | like a shrine-dedicated lamp in our peaceful home.",
+        "hint": "Think of what a lamp does, in the past tense.",
+        "example": "The sun shone all day, and the beach was packed.",
+        "choices": [
+          "shed",
+          "swayed",
+          "surged",
+          "brewed"
+        ],
+        "ref": {
+          "author": "Mary Shelley",
+          "title": "Frankenstein",
+          "place": "Chapter 2",
+          "url": "https://www.gutenberg.org/cache/epub/84/pg84-images.html#:~:text=The%20saintly%20soul%20of%20Elizabeth%20shone%20like%20a"
+        }
+      }
+    ]
+  },
+  {
+    "term": "permeable",
+    "ipa": "ˈpɝːmiəbəl",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Letting liquid or gas pass through.",
+        "line": "Sandy soil is |, so rainwater drains away quickly.",
+        "hint": "Water can get through it.",
+        "example": "The cell membrane is permeable to oxygen.",
+        "choices": [
+          "immutable",
+          "seamless",
+          "obsolete",
+          "incompatible"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ridge",
+    "ipa": "rɪdʒ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A long, narrow, raised strip, such as the top of a line of hills.",
+        "line": "On that side a | of rocks ended in a sheer cliff which overlooked a stone-strewn slope.",
+        "hint": "It is a long, high line of rock.",
+        "example": "We followed the ridge along the mountain and could see both valleys below.",
+        "choices": [
+          "groove",
+          "strand",
+          "shrine",
+          "chunk"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 12",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=On%20that%20side%20a%20ridge%20of%20rocks%20ended"
+        }
+      }
+    ]
+  },
+  {
+    "term": "churlish",
+    "ipa": "ˈtʃɝːlɪʃ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Rude and ungrateful in an unfriendly way.",
+        "line": "I tell thee, | priest,\nA minist’ring angel shall my sister be\nWhen thou liest howling.",
+        "hint": "Laertes is angry at the priest's rude, unkind treatment of his sister.",
+        "example": "After they had cooked all day for us, it would be churlish to refuse dinner.",
+        "choices": [
+          "attentive",
+          "auspicious",
+          "imperative",
+          "receptive"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Hamlet",
+          "place": "Act 5, scene 1 · Laertes",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=I%20tell%20thee%2C%20churlish%20priest"
+        }
+      }
+    ]
+  },
+  {
+    "term": "satire",
+    "ipa": "ˈsætaɪɚ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Humor that criticizes people or society by making them look foolish.",
+        "line": "Dost thou think I care for a | or an epigram?",
+        "hint": "Benedick is not afraid of being laughed at in writing.",
+        "example": "Orwell's “Animal Farm” is a satire about how revolutions go wrong.",
+        "choices": [
+          "requiem",
+          "monograph",
+          "prescription",
+          "forecast"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Much Ado About Nothing",
+          "place": "Act 5, scene 4 · Benedick",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Dost%20thou%20think%20I%20care%20for%20a%20satire"
+        }
+      }
+    ]
+  },
+  {
+    "term": "prophylactic",
+    "ipa": "ˌprɑːfɪˈlæktɪk",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Intended to prevent disease.",
+        "line": "The dentist prescribed | antibiotics before the operation to prevent infection.",
+        "hint": "The medicine is given before the problem starts.",
+        "example": "Prophylactic treatment reduced the number of malaria cases.",
+        "choices": [
+          "terminally ill",
+          "adverse",
+          "ocular",
+          "gibbous"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ache",
+    "ipa": "eɪk",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To hurt with a steady, dull pain.",
+        "line": "Ah! you may look through that shirt till your eyes |; but you won’t find a hole in it, nor a threadbare place.",
+        "hint": "Looking too long would make your eyes hurt.",
+        "example": "My legs always ache after a long run.",
+        "choices": [
+          "sway",
+          "surge",
+          "exfoliate",
+          "bash"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Christmas Carol",
+          "place": "Stave 4",
+          "url": "https://www.gutenberg.org/cache/epub/46/pg46-images.html#:~:text=Ah%21%20you%20may%20look%20through%20that%20shirt%20till"
+        }
+      }
+    ]
+  },
+  {
+    "term": "bargain",
+    "ipa": "ˈbɑːrɡən",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To discuss a price or terms until both sides agree.",
+        "line": "I went to look after a piece of old brocade in Wardour Street and had to | for hours for it.",
+        "hint": "The buyer and seller could not agree on the price.",
+        "example": "At the market, tourists bargain with the sellers over every carpet.",
+        "choices": [
+          "retrieve",
+          "conform",
+          "loiter",
+          "await"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 4",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=I%20went%20to%20look%20after%20a%20piece%20of"
+        }
+      },
+      {
+        "pos": "noun",
+        "meaning": "Something bought for less than its usual price.",
+        "line": "At half price, these boots were a real |.",
+        "hint": "The buyer is pleased with the price.",
+        "example": "I only shop there when I want a bargain.",
+        "choices": [
+          "surplus",
+          "remedy",
+          "compromise",
+          "lure"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "overstated",
+    "ipa": "ˌoʊvɚˈsteɪtɪd",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Described as bigger, better or more important than it really is.",
+        "line": "Reports of the damage were |; only two windows were broken.",
+        "hint": "The truth was smaller than the reports.",
+        "example": "The benefits of the diet have been overstated.",
+        "choices": [
+          "unabridged",
+          "nominal",
+          "pristine",
+          "auspicious"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "monograph",
+    "ipa": "ˈmɑːnəˌɡræf",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A detailed book or long paper on one specialized subject.",
+        "line": "You may possibly have read my little | upon the subject.",
+        "hint": "Holmes has written a specialized study.",
+        "example": "The professor spent six years writing a monograph on medieval bridges.",
+        "choices": [
+          "satire",
+          "skit",
+          "prescription",
+          "conjunction"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 2",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=You%20may%20possibly%20have%20read%20my%20little%20monograph"
+        }
+      }
+    ]
+  },
+  {
+    "term": "right away",
+    "ipa": "ˌraɪt əˈweɪ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Immediately, without delay.",
+        "line": "I woke up out of the ether with an utterly abandoned feeling, and asked the nurse | if it was a boy or a girl.",
+        "hint": "She did not wait to ask.",
+        "example": "If you smell gas, leave the building right away.",
+        "choices": [
+          "by no means",
+          "for the time being",
+          "if nothing else",
+          "in particular"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=I%20woke%20up%20out%20of%20the%20ether%20with"
+        }
+      }
+    ]
+  },
+  {
+    "term": "cortisol",
+    "ipa": "ˈkɔːrtɪˌsɔːl",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A hormone the body releases in response to stress.",
+        "line": "Under stress, the body releases |, which raises blood sugar.",
+        "hint": "It is often called the stress hormone.",
+        "example": "Cortisol levels are usually highest in the morning.",
+        "choices": [
+          "coltan",
+          "exodus",
+          "deficiency",
+          "callus"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "explain away",
+    "ipa": "ɪkˌspleɪn əˈweɪ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To give reasons why something is unimportant or not your fault.",
+        "line": "Death and vulgarity are the only two facts in the nineteenth century that one cannot |.",
+        "hint": "Every other fact can be made to seem unimportant with a clever reason.",
+        "example": "The minister tried to explain away the missing money as an accounting error.",
+        "choices": [
+          "bottle up",
+          "land in",
+          "peel off",
+          "bring about"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 19",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=Death%20and%20vulgarity%20are%20the%20only%20two%20facts"
+        }
+      }
+    ]
+  },
+  {
+    "term": "concealment",
+    "ipa": "kənˈsiːlmənt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The act of hiding something or keeping it secret.",
+        "line": "I design to secrete it in the wall of the chimney, where I have slowly and laboriously made a place of | for it.",
+        "hint": "The writer is hiding his letter.",
+        "example": "The concealment of evidence is a crime in itself.",
+        "choices": [
+          "surplus",
+          "deployment",
+          "deterrence",
+          "affiliation"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Tale of Two Cities",
+          "place": "Book 3, chapter 10",
+          "url": "https://www.gutenberg.org/cache/epub/98/pg98-images.html#:~:text=I%20design%20to%20secrete%20it%20in%20the%20wall"
+        }
+      }
+    ]
+  },
+  {
+    "term": "bottle up",
+    "ipa": "ˌbɑːtəl ˈʌp",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To hide strong feelings instead of expressing them.",
+        "line": "I shall go for her; and you’ve only got to | your rapture, and keep Beth quiet, till that blessed lady gets here.",
+        "hint": "She must hide her joy for now.",
+        "example": "If you bottle up your emotions, they may come out all at once later.",
+        "choices": [
+          "bring about",
+          "start out",
+          "land in",
+          "pass up"
+        ],
+        "ref": {
+          "author": "Louisa May Alcott",
+          "title": "Little Women",
+          "place": "Chapter 18",
+          "url": "https://www.gutenberg.org/cache/epub/37106/pg37106-images.html#:~:text=I%20shall%20go%20for%20her%3B%20and%20you%27ve%20only"
+        }
+      }
+    ]
+  },
+  {
+    "term": "apex predator",
+    "ipa": "ˌeɪpeks ˈpredətɚ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "An animal at the top of the food chain, with no natural enemies.",
+        "line": "The orca is an |; nothing in the ocean hunts it.",
+        "hint": "No other animal hunts it.",
+        "example": "Removing the apex predator can upset a whole ecosystem.",
+        "choices": [
+          "reactionary",
+          "man of honor",
+          "peasant",
+          "underdog"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "pass up",
+    "ipa": "ˌpæs ˈʌp",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To not take an opportunity.",
+        "line": "It was too good an offer to |.",
+        "hint": "The offer should be accepted.",
+        "example": "I passed up a job in London to stay near my family.",
+        "choices": [
+          "bring about",
+          "mix up",
+          "bail out",
+          "start out"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "dorm",
+    "ipa": "dɔːrm",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A building where students live at a college; short for “dormitory”.",
+        "line": "First-year students live in a | and share a room.",
+        "hint": "Students sleep there.",
+        "example": "The dorm is quiet during exam week.",
+        "choices": [
+          "shrine",
+          "ridge",
+          "campus",
+          "quart"
+        ]
+      }
+    ],
+    "compare": [
+      "campus"
+    ]
+  },
+  {
+    "term": "campus",
+    "ipa": "ˈkæmpəs",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The land and buildings of a university or college.",
+        "line": "The library, labs and dorms are all on the same |.",
+        "hint": "It includes every building of the university.",
+        "example": "She rides her bike across campus to class.",
+        "choices": [
+          "shrine",
+          "dorm",
+          "monograph",
+          "groove"
+        ]
+      }
+    ],
+    "compare": [
+      "dorm"
+    ]
+  },
+  {
+    "term": "second",
+    "ipa": "ˈsekənd",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To formally support a proposal in a meeting so that it can be discussed.",
+        "line": "“I move that we end the meeting.” “I | the motion.”",
+        "hint": "It comes after someone else's proposal.",
+        "example": "Her suggestion was seconded by two other members.",
+        "choices": [
+          "revoke",
+          "amend",
+          "incur",
+          "traverse"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "requiem",
+    "ipa": "ˈrekwiəm",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A Catholic mass or piece of music for someone who has died.",
+        "line": "We should profane the service of the dead\nTo sing sage | and such rest to her\nAs to peace-parted souls.",
+        "hint": "It is sung for someone who has died.",
+        "example": "The choir performed Mozart's requiem in memory of the victims.",
+        "choices": [
+          "skit",
+          "satire",
+          "premise",
+          "forecast"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Hamlet",
+          "place": "Act 5, scene 1 · A priest",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=We%20should%20profane%20the%20service%20of%20the%20dead"
+        }
+      }
+    ]
+  },
+  {
+    "term": "incipient",
+    "ipa": "ɪnˈsɪpiənt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Just beginning to appear or develop.",
+        "line": "… he put his fingers to his eyes to remove | tears.",
+        "hint": "The tears were just beginning.",
+        "example": "The dentist spotted incipient decay and treated it before it became a cavity.",
+        "choices": [
+          "obsolete",
+          "cumulative",
+          "terminal",
+          "protracted"
+        ],
+        "ref": {
+          "author": "Emily Brontë",
+          "title": "Wuthering Heights",
+          "place": "Chapter 19",
+          "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html#:~:text=he%20put%20his%20fingers%20to%20his%20eyes%20to"
+        }
+      }
+    ]
+  },
+  {
+    "term": "if nothing else",
+    "ipa": "ɪf ˌnʌθɪŋ ˈels",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Even if there is no other benefit or reason.",
+        "line": "You must keep that ring and bracelet—|.",
+        "hint": "Even if she keeps no other jewel, she should keep these.",
+        "example": "The trip was tiring, but, if nothing else, we learned how not to pack.",
+        "choices": [
+          "as such",
+          "right away",
+          "without further ado",
+          "for the time being"
+        ],
+        "ref": {
+          "author": "George Eliot",
+          "title": "Middlemarch",
+          "place": "Book 1, chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/145/pg145-images.html#:~:text=You%20must%20keep%20that%20ring%20and%20bracelet%E2%80%94if%20nothing"
+        }
+      }
+    ]
+  },
+  {
+    "term": "situational awareness",
+    "ipa": "ˌsɪtʃuˌeɪʃənəl əˈwernəs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "Knowing what is happening around you and what it may lead to.",
+        "line": "Pilots are trained to keep their | even when an alarm distracts them.",
+        "hint": "A good driver always knows what the cars around are doing.",
+        "example": "Looking at your phone while crossing destroys your situational awareness.",
+        "choices": [
+          "selective perception",
+          "sunk cost fallacy",
+          "buddy system",
+          "specular reflection"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "courage",
+    "ipa": "ˈkɝːədʒ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The ability to do something that frightens you.",
+        "line": "But screw your | to the sticking-place,\nAnd we’ll not fail.",
+        "hint": "Lady Macbeth wants her husband to be brave.",
+        "example": "It took courage to stand up and tell the boss he was wrong.",
+        "choices": [
+          "hypocrisy",
+          "infatuation",
+          "compliment",
+          "surplus"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Macbeth",
+          "place": "Act 1, scene 7 · Lady Macbeth",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=But%20screw%20your%20courage%20to%20the%20sticking%2Dplace"
+        }
+      }
+    ]
+  },
+  {
+    "term": "nonchalant",
+    "ipa": "ˌnɑːnʃəˈlɑːnt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Calm and relaxed, as if nothing matters to you.",
+        "line": "They followed him up the bank attempting the tense yet | expression that is suitable for ladies on such occasions.",
+        "hint": "They want to look relaxed, although they are not.",
+        "example": "He tried to look nonchalant, but his hands were shaking.",
+        "choices": [
+          "frantic",
+          "overwhelmed",
+          "weary",
+          "attentive"
+        ],
+        "ref": {
+          "author": "E. M. Forster",
+          "title": "A Room with a View",
+          "place": "Part 2, chapter 12",
+          "url": "https://www.gutenberg.org/cache/epub/2641/pg2641-images.html#:~:text=They%20followed%20him%20up%20the%20bank%20attempting%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "stoic",
+    "ipa": "ˈstoʊɪk",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Accepting pain or trouble without complaining or showing emotion.",
+        "line": "He remained | at the funeral and did not shed a tear.",
+        "hint": "He showed no emotion.",
+        "example": "Her stoic acceptance of the news surprised everyone.",
+        "choices": [
+          "frantic",
+          "narcissistic",
+          "churlish",
+          "hilarious"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hypocrisy",
+    "ipa": "hɪˈpɑːkrəsi",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Claiming to have beliefs or morals that your own behavior contradicts.",
+        "line": "When they make up their ledger, they balance stupidity by wealth, and vice by |.",
+        "hint": "They hide their bad behavior by pretending to be good.",
+        "example": "Flying a private jet to a climate conference is pure hypocrisy.",
+        "choices": [
+          "compassion",
+          "determination",
+          "coherence",
+          "meritocracy"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 17",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=When%20they%20make%20up%20their%20ledger%2C%20they%20balance"
+        }
+      }
+    ]
+  },
+  {
+    "term": "eyeball",
+    "ipa": "ˈaɪˌbɔːl",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To measure or judge something just by looking at it.",
+        "line": "I never use a measuring cup; I just | the amount of flour.",
+        "hint": "No tool is used, only sight.",
+        "example": "Can you eyeball the distance from here?",
+        "choices": [
+          "disseminate",
+          "retrieve",
+          "autoclave",
+          "purge"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "bail out",
+    "ipa": "ˌbeɪl ˈaʊt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To rescue a person or company from financial trouble.",
+        "line": "The government had to | the bank to stop it from collapsing.",
+        "hint": "The bank needed money.",
+        "example": "My parents bailed me out when I couldn't pay the rent.",
+        "choices": [
+          "pass up",
+          "peel off",
+          "bottle up",
+          "mix up"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "coltan",
+    "ipa": "ˈkoʊltæn",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An ore containing tantalum, a metal used in phones and other electronics.",
+        "line": "Much of the | used in smartphone parts is mined in the Congo.",
+        "hint": "It is mined for the electronics industry.",
+        "example": "The price of coltan rose with demand for phones.",
+        "choices": [
+          "cortisol",
+          "barley",
+          "wheat",
+          "callus"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "skit",
+    "ipa": "skɪt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A short, funny performance.",
+        "line": "The students put on a | making fun of their teachers.",
+        "hint": "It is short and meant to make people laugh.",
+        "example": "The best skit of the night lasted only two minutes.",
+        "choices": [
+          "requiem",
+          "monograph",
+          "inference",
+          "shrine"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "popsicle",
+    "ipa": "ˈpɑːpsɪkəl",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A piece of flavored ice on a stick.",
+        "line": "On the hottest day of July, the kids sat outside, each eating a |.",
+        "hint": "It is cold and melts quickly.",
+        "example": "Her popsicle dripped all over her shirt.",
+        "choices": [
+          "callus",
+          "shrine",
+          "quart",
+          "flake"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "grudge",
+    "ipa": "ɡrʌdʒ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A lasting feeling of anger toward someone who hurt you in the past.",
+        "line": "If I can catch him once upon the hip,\nI will feed fat the ancient | I bear him.",
+        "hint": "Shylock has been angry with Antonio for a long time.",
+        "example": "He still holds a grudge against the teacher who failed him.",
+        "choices": [
+          "compliment",
+          "premise",
+          "surplus",
+          "remedy"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "The Merchant of Venice",
+          "place": "Act 1, scene 3 · Shylock",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=If%20I%20can%20catch%20him%20once%20upon%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "peasant",
+    "ipa": "ˈpezənt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A poor farmer or farm worker, especially in the past.",
+        "line": "In the Middle Ages, a | worked land that belonged to a lord.",
+        "hint": "This person was poor and worked on the land.",
+        "example": "The peasants rose up against the new tax.",
+        "choices": [
+          "sage",
+          "usher",
+          "hedonist",
+          "deist"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hedonist",
+    "ipa": "ˈhiːdənɪst",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who believes pleasure is the most important thing in life.",
+        "line": "A true |, he spent his money on good food, parties and travel.",
+        "hint": "Pleasure comes first for this person.",
+        "example": "You don't have to be a hedonist to enjoy a long lunch.",
+        "choices": [
+          "peasant",
+          "sage",
+          "deist",
+          "underdog"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "behold",
+    "ipa": "bɪˈhoʊld",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To see or look at something, especially something impressive.",
+        "line": "|, I stand at the door, and knock …",
+        "hint": "It is an old way of saying “look!”",
+        "example": "The Grand Canyon at sunrise is a wonder to behold.",
+        "choices": [
+          "fret",
+          "incur",
+          "loiter",
+          "parse"
+        ],
+        "ref": {
+          "author": "King James Bible",
+          "title": "Revelation",
+          "place": "Chapter 3, verse 20",
+          "url": "https://www.gutenberg.org/cache/epub/10/pg10-images.html#:~:text=Behold%2C%20I%20stand%20at%20the%20door%2C%20and%20knock"
+        }
+      }
+    ]
+  },
+  {
+    "term": "gentle",
+    "ipa": "ˈdʒentəl",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Kind, careful and not rough.",
+        "line": "Poor man, he was very |, and when I came away he kissed my hand and bade God bless me.",
+        "hint": "The man was kind and soft in manner.",
+        "example": "Be gentle with the kitten; she is only two weeks old.",
+        "choices": [
+          "coarse",
+          "frantic",
+          "adverse",
+          "impertinent"
+        ],
+        "ref": {
+          "author": "Bram Stoker",
+          "title": "Dracula",
+          "place": "Chapter 19",
+          "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html#:~:text=Poor%20man%2C%20he%20was%20very%20gentle%2C%20and%20when"
+        }
+      }
+    ]
+  },
+  {
+    "term": "unabridged",
+    "ipa": "ˌʌnəˈbrɪdʒd",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Complete, with nothing cut out.",
+        "line": "The | audiobook lasts sixty hours, while the short version takes six.",
+        "hint": "This version is the full one.",
+        "example": "I read the unabridged edition of “Les Misérables”.",
+        "choices": [
+          "overstated",
+          "obsolete",
+          "ambiguous",
+          "nominal"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "terminally ill",
+    "ipa": "ˌtɝːmɪnəli ˈɪl",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective phrase",
+        "meaning": "Having a disease that cannot be cured and will cause death.",
+        "line": "The hospice cares for | patients in their last months.",
+        "hint": "A hospice looks after these people.",
+        "example": "He was terminally ill but stayed cheerful.",
+        "choices": [
+          "able-bodied",
+          "man of honor",
+          "low-key",
+          "as-prepared"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "weary",
+    "ipa": "ˈwɪri",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very tired, especially after long effort.",
+        "line": "And let us not be | in well doing: for in due season we shall reap, if we faint not.",
+        "hint": "Do not get tired of doing good.",
+        "example": "After fourteen hours on the road, the weary travelers fell straight into bed.",
+        "choices": [
+          "versatile",
+          "intrigued",
+          "nonchalant",
+          "pristine"
+        ],
+        "ref": {
+          "author": "King James Bible",
+          "title": "Galatians",
+          "place": "Chapter 6, verse 9",
+          "url": "https://www.gutenberg.org/cache/epub/10/pg10-images.html#:~:text=And%20let%20us%20not%20be%20weary%20in%20well"
+        }
+      }
+    ]
+  },
+  {
+    "term": "versatile",
+    "ipa": "ˈvɝːsətəl",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Able to do many different things or be used in many ways.",
+        "line": "I would never give way to that; I was always |.",
+        "hint": "The speaker is proud of having many different interests.",
+        "example": "Eggs are versatile: you can boil them, fry them or bake with them.",
+        "choices": [
+          "obsolete",
+          "contingent",
+          "incompatible",
+          "nominal"
+        ],
+        "ref": {
+          "author": "George Eliot",
+          "title": "Middlemarch",
+          "place": "Book 3, chapter 30",
+          "url": "https://www.gutenberg.org/cache/epub/145/pg145-images.html#:~:text=I%20would%20never%20give%20way%20to%20that%3B%20I"
+        }
+      }
+    ]
+  },
+  {
+    "term": "contingent",
+    "ipa": "kənˈtɪndʒənt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Depending on something else that may or may not happen.",
+        "line": "The job offer is | on passing a background check.",
+        "hint": "“On” often follows this adjective.",
+        "example": "Our plans are contingent on the weather.",
+        "choices": [
+          "immutable",
+          "versatile",
+          "prominent",
+          "able-bodied"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "dissuade",
+    "ipa": "dɪˈsweɪd",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To persuade someone not to do something.",
+        "line": "Elizabeth tried hard to | him from such a scheme …",
+        "hint": "She wanted him to drop the idea.",
+        "example": "I tried to dissuade him from quitting school, but he had made up his mind.",
+        "choices": [
+          "facilitate",
+          "interrogate",
+          "endorse",
+          "usher"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 18",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=Elizabeth%20tried%20hard%20to%20dissuade%20him%20from%20such"
+        }
+      }
+    ]
+  },
+  {
+    "term": "wack",
+    "ipa": "wæk",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Slang: very bad or strange.",
+        "line": "That movie was |; I walked out after twenty minutes.",
+        "hint": "It is slang, and it is not praise.",
+        "example": "Making us work on Sunday is wack.",
+        "choices": [
+          "pristine",
+          "auspicious",
+          "optimal",
+          "hilarious"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "lethargic",
+    "ipa": "ləˈθɑːrdʒɪk",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having no energy and not wanting to do anything.",
+        "line": "… the flies, | with the autumn, were beginning to buzz into the room.",
+        "hint": "Flies move slowly when the weather turns cold.",
+        "example": "The heat made everyone lethargic, and nobody wanted to move.",
+        "choices": [
+          "frantic",
+          "attentive",
+          "versatile",
+          "determined"
+        ],
+        "ref": {
+          "author": "Bram Stoker",
+          "title": "Dracula",
+          "place": "Chapter 20",
+          "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html#:~:text=the%20flies%2C%20lethargic%20with%20the%20autumn%2C%20were%20beginning"
+        }
+      }
+    ],
+    "compare": [
+      "sluggish"
+    ]
+  },
+  {
+    "term": "sluggish",
+    "ipa": "ˈslʌɡɪʃ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Moving or working more slowly than normal.",
+        "line": "The pulse of joy that beats in us at twenty becomes |.",
+        "hint": "With age, the pulse slows down.",
+        "example": "My old laptop is so sluggish that opening one file takes a minute.",
+        "choices": [
+          "seamless",
+          "versatile",
+          "pristine",
+          "cumulative"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 2",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=The%20pulse%20of%20joy%20that%20beats%20in%20us"
+        }
+      }
+    ],
+    "compare": [
+      "lethargic"
+    ]
+  },
+  {
+    "term": "undersell",
+    "ipa": "ˌʌndɚˈsel",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To present something as less good or valuable than it really is.",
+        "line": "Don't | yourself in the interview; talk about what you achieved.",
+        "hint": "Many people are too modest in interviews.",
+        "example": "The trailer undersells a truly great film.",
+        "choices": [
+          "amend",
+          "interrogate",
+          "betroth",
+          "await"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "deterrence",
+    "ipa": "dɪˈtɝːəns",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The act of discouraging someone from doing something by making them fear the result.",
+        "line": "Supporters of nuclear weapons say their purpose is |, not attack.",
+        "hint": "Fear of the result prevents the action.",
+        "example": "Visible cameras are a form of deterrence against theft.",
+        "choices": [
+          "compassion",
+          "cohesion",
+          "transliteration",
+          "infatuation"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "interrogate",
+    "ipa": "ɪnˈterəɡeɪt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To ask someone many questions, often in an aggressive way.",
+        "line": "I made inquiries for the lady whom I had come to |.",
+        "hint": "Watson has a list of questions for her.",
+        "example": "Detectives will interrogate the suspect about where he was on the night of the robbery.",
+        "choices": [
+          "corroborate",
+          "incorporate",
+          "usher",
+          "restrain"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 11",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=I%20made%20inquiries%20for%20the%20lady%20whom%20I"
+        }
+      }
+    ]
+  },
+  {
+    "term": "immutable",
+    "ipa": "ɪˈmjuːtəbəl",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Never changing or unable to be changed.",
+        "line": "The actions of men are subject to general | laws expressed in statistics.",
+        "hint": "These laws never change.",
+        "example": "In Python, a string is immutable: once created, it cannot be modified.",
+        "choices": [
+          "contingent",
+          "ambiguous",
+          "intermittent",
+          "versatile"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Second Epilogue, chapter 8 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=The%20actions%20of%20men%20are%20subject%20to%20general"
+        }
+      }
+    ]
+  },
+  {
+    "term": "inadvertently",
+    "ipa": "ˌɪnədˈvɝːtəntli",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "By accident, without meaning to.",
+        "line": "His old dog, Pilot, lay on one side, removed out of the way, and coiled up as if afraid of being | trodden upon.",
+        "hint": "Someone might step on the dog by accident.",
+        "example": "I inadvertently sent the message to the whole company instead of my friend.",
+        "choices": [
+          "explicitly",
+          "notably",
+          "drastically",
+          "seemingly"
+        ],
+        "ref": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre",
+          "place": "Chapter 37",
+          "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html#:~:text=His%20old%20dog%2C%20Pilot%2C%20lay%20on%20one%20side"
+        }
+      }
+    ]
+  },
+  {
+    "term": "cramp",
+    "ipa": "kræmp",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A sudden, painful tightening of a muscle.",
+        "line": "… one of them was seized with | and began drifting downstream.",
+        "hint": "A swimmer's muscle suddenly tightened.",
+        "example": "The swimmer got a cramp in her leg and had to be helped out of the pool.",
+        "choices": [
+          "callus",
+          "remedy",
+          "strand",
+          "quart"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The Time Machine",
+          "place": "Chapter 8",
+          "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html#:~:text=one%20of%20them%20was%20seized%20with%20cramp%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "futile",
+    "ipa": "ˈfjuːtəl",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having no chance of success; pointless.",
+        "line": "Droll thing life is—that mysterious arrangement of merciless logic for a | purpose.",
+        "hint": "The narrator thinks that life leads nowhere.",
+        "example": "It is futile to argue with someone who will not listen.",
+        "choices": [
+          "imperative",
+          "optimal",
+          "auspicious",
+          "receptive"
+        ],
+        "ref": {
+          "author": "Joseph Conrad",
+          "title": "Heart of Darkness",
+          "place": "Part 3",
+          "url": "https://www.gutenberg.org/cache/epub/219/pg219-images.html#:~:text=Droll%20thing%20life%20is%E2%80%94that%20mysterious%20arrangement%20of%20merciless"
+        }
+      }
+    ]
+  },
+  {
+    "term": "prescription",
+    "ipa": "prəˈskrɪpʃən",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A doctor's written order for medicine.",
+        "line": "One day, too, when my wife was ill, he gave me a | which cured her.",
+        "hint": "A doctor gives you this.",
+        "example": "You can't buy this antibiotic without a prescription from a doctor.",
+        "choices": [
+          "premise",
+          "pretext",
+          "compliment",
+          "forecast"
+        ],
+        "ref": {
+          "author": "Alexandre Dumas",
+          "title": "The Count of Monte Cristo",
+          "place": "Volume 1, chapter 19",
+          "url": "https://www.gutenberg.org/cache/epub/1184/pg1184-images.html#:~:text=One%20day%2C%20too%2C%20when%20my%20wife%20was%20ill"
+        }
+      }
+    ]
+  },
+  {
+    "term": "by no means",
+    "ipa": "baɪ ˈnoʊ ˌmiːnz",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Not at all.",
+        "line": "I have | forgotten it, and a light answer does not help me to forget it.",
+        "hint": "He still remembers it very well.",
+        "example": "The exam was by no means easy; half the class failed.",
+        "choices": [
+          "in particular",
+          "right away",
+          "by any measure",
+          "as such"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Tale of Two Cities",
+          "place": "Book 2, chapter 20",
+          "url": "https://www.gutenberg.org/cache/epub/98/pg98-images.html#:~:text=I%20have%20by%20no%20means%20forgotten%20it%2C%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "start out",
+    "ipa": "ˌstɑːrt ˈaʊt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To begin a career, journey or period of life in a particular way.",
+        "line": "Many famous actors | as waiters before they get their big break.",
+        "hint": "It describes the beginning of a career.",
+        "example": "The company started out in a garage.",
+        "choices": [
+          "bail out",
+          "peel off",
+          "pass up",
+          "explain away"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "impart",
+    "ipa": "ɪmˈpɑːrt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To give knowledge, or a quality, to someone or something.",
+        "line": "Sweet lord, if your lordship were at leisure, I should | a thing to you from his Majesty.",
+        "hint": "The messenger has news to pass on.",
+        "example": "A good teacher can impart knowledge and also a love of learning.",
+        "choices": [
+          "retrieve",
+          "revoke",
+          "seize",
+          "restrain"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Hamlet",
+          "place": "Act 5, scene 2 · Osric",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Sweet%20lord%2C%20if%20your%20lordship%20were%20at%20leisure"
+        }
+      }
+    ]
+  },
+  {
+    "term": "peel off",
+    "ipa": "ˌpiːl ˈɔːf",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To remove an outer layer, or to come away from a surface.",
+        "line": "Heat the label with a hair dryer, and it will | easily.",
+        "hint": "The label comes away from the surface.",
+        "example": "The paint is starting to peel off.",
+        "choices": [
+          "bottle up",
+          "land in",
+          "bring about",
+          "start out"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "auspicious",
+    "ipa": "ɔːˈspɪʃəs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Suggesting that something is likely to succeed.",
+        "line": "I find my zenith doth depend upon\nA most | star …",
+        "hint": "Prospero sees that luck is on his side.",
+        "example": "Winning the first three games was an auspicious start to the season.",
+        "choices": [
+          "dire",
+          "futile",
+          "adverse",
+          "sluggish"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "The Tempest",
+          "place": "Act 1, scene 2 · Prospero",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=I%20find%20my%20zenith%20doth%20depend%20upon"
+        }
+      }
+    ]
+  },
+  {
+    "term": "callus",
+    "ipa": "ˈkæləs",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An area of thick, hard skin caused by rubbing.",
+        "line": "Years of guitar playing had left a | on each of his fingertips.",
+        "hint": "Guitar players and weightlifters often have them.",
+        "example": "New boots gave me a callus on my heel.",
+        "choices": [
+          "cramp",
+          "flake",
+          "strand",
+          "ridge"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "determined",
+    "ipa": "dɪˈtɝːmənd",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having made a firm decision and refusing to give up.",
+        "line": "My aunt’s intelligence had given me hope, and I was | at once to know everything.",
+        "hint": "Darcy had made a firm decision.",
+        "example": "She stayed determined and passed the exam on her fourth try.",
+        "choices": [
+          "lethargic",
+          "nonchalant",
+          "ambiguous",
+          "weary"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 60",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=My%20aunt%E2%80%99s%20intelligence%20had%20given%20me%20hope%2C%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "in particular",
+    "ipa": "ɪn pɚˈtɪkjəlɚ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Especially; used to pick out one thing from a group.",
+        "line": "I meant nothing | by this remark, but it was taken up in an unexpected way.",
+        "hint": "The speaker had no special meaning in mind.",
+        "example": "I love Italian food, and pasta in particular.",
+        "choices": [
+          "by no means",
+          "as such",
+          "right away",
+          "if nothing else"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=I%20meant%20nothing%20in%20particular%20by%20this%20remark"
+        }
+      }
+    ]
+  },
+  {
+    "term": "humongous",
+    "ipa": "hjuːˈmʌŋɡəs",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Informal: extremely large.",
+        "line": "They live alone in a | house with twelve bedrooms.",
+        "hint": "It is an informal word about size.",
+        "example": "I made a humongous mistake.",
+        "choices": [
+          "nominal",
+          "gentle",
+          "ample",
+          "coarse"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "loiter",
+    "ipa": "ˈlɔɪtɚ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To stand around in a public place for no clear reason.",
+        "line": "… she remembered that a young girl ought not to | in public places.",
+        "hint": "She has been told not to stand around with no purpose.",
+        "example": "A sign on the shop door told teenagers not to loiter outside.",
+        "choices": [
+          "endeavor",
+          "traverse",
+          "surge",
+          "conform"
+        ],
+        "ref": {
+          "author": "E. M. Forster",
+          "title": "A Room with a View",
+          "place": "Part 1, chapter 2",
+          "url": "https://www.gutenberg.org/cache/epub/2641/pg2641-images.html#:~:text=she%20remembered%20that%20a%20young%20girl%20ought%20not"
+        }
+      }
+    ]
+  },
+  {
+    "term": "quart",
+    "ipa": "kwɔːrt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A unit for measuring liquid, equal to a quarter of a gallon.",
+        "line": "For a | of ale is a dish for a king.",
+        "hint": "It is a measure of drink, two pints.",
+        "example": "The recipe calls for a quart of milk, which is four cups.",
+        "choices": [
+          "chunk",
+          "strand",
+          "flake",
+          "surplus"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "The Winter’s Tale",
+          "place": "Act 4, scene 3 · Autolycus",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=For%20a%20quart%20of%20ale%20is%20a%20dish"
+        }
+      }
+    ]
+  },
+  {
+    "term": "brew",
+    "ipa": "bruː",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make beer, tea or coffee.",
+        "line": "And thereof comes the proverb, “Blessing of your heart, you | good ale.”",
+        "hint": "It is how ale is made.",
+        "example": "I'll brew a fresh pot of coffee while you set the table.",
+        "choices": [
+          "retrieve",
+          "parse",
+          "shed",
+          "graze"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "The Two Gentlemen of Verona",
+          "place": "Act 3, scene 1 · Lance",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=And%20thereof%20comes%20the%20proverb%2C%20%E2%80%9CBlessing%20of%20your"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "If trouble or a storm does this, it is starting to develop.",
+        "line": "Dark clouds showed that a storm was starting to |.",
+        "hint": "The storm had not arrived yet.",
+        "example": "A crisis is brewing in the capital.",
+        "choices": [
+          "conform",
+          "refrain",
+          "retrieve",
+          "revoke"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "man of honor",
+    "ipa": "ˌmæn əv ˈɑːnɚ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "A man who keeps his word and acts on his principles.",
+        "line": "Javert, you are a |, and I esteem you.",
+        "hint": "The speaker respects Javert's principles.",
+        "example": "He is a man of honor; if he promised to pay you, he will.",
+        "choices": [
+          "underdog",
+          "apex predator",
+          "hedonist",
+          "reactionary"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 6 (Javert), chapter 2 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=Javert%2C%20you%20are%20a%20man%20of%20honor%2C%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "exodus",
+    "ipa": "ˈeksədəs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The departure of a large number of people at the same time.",
+        "line": "The start of the holidays brings a mass | from the city.",
+        "hint": "Many people leave at once.",
+        "example": "Low pay led to an exodus of nurses.",
+        "choices": [
+          "stampede",
+          "deployment",
+          "affiliation",
+          "cohesion"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "low-key",
+    "ipa": "ˌloʊ ˈkiː",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Quiet and not designed to attract attention.",
+        "line": "They had a | wedding with only ten guests and no speeches.",
+        "hint": "It was a small and quiet event.",
+        "example": "He keeps a low-key profile online.",
+        "choices": [
+          "humongous",
+          "conspicuous",
+          "futile",
+          "contrived"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "bash",
+    "ipa": "bæʃ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To hit something hard, or to criticize someone strongly.",
+        "line": "Critics love to | the director, but audiences adore his films.",
+        "hint": "The critics say harsh things.",
+        "example": "He bashed his knee against the table.",
+        "choices": [
+          "endorse",
+          "favor",
+          "restrain",
+          "await"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sunk cost fallacy",
+    "ipa": "ˌsʌŋk ˈkɔːst ˌfæləsi",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "The mistake of continuing with something only because you have already spent time or money on it.",
+        "line": "Watching a terrible movie to the end because you paid for the ticket is the |.",
+        "hint": "The money is gone whether you stay or leave.",
+        "example": "The sunk cost fallacy keeps companies investing in failing projects.",
+        "choices": [
+          "selective perception",
+          "affine function",
+          "situational awareness",
+          "buddy system"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "without further ado",
+    "ipa": "wɪˌðaʊt ˌfɝːðɚ əˈduː",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Immediately, with no more talk or delay.",
+        "line": "And now, |, please welcome tonight's speaker!",
+        "hint": "A host says this just before introducing someone.",
+        "example": "Without further ado, let's open the gifts.",
+        "choices": [
+          "by any measure",
+          "by no means",
+          "if nothing else",
+          "as such"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "let alone",
+    "ipa": "ˌlet əˈloʊn",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Used after a negative to say that something else is even less likely.",
+        "line": "Are you cherishing the notion that anybody, | Miss Catherine Linton, would have you for a husband?",
+        "hint": "If nobody would marry him, Catherine is even less likely to.",
+        "example": "I can't afford a bicycle, let alone a car.",
+        "choices": [
+          "as such",
+          "in particular",
+          "right away",
+          "of note"
+        ],
+        "ref": {
+          "author": "Emily Brontë",
+          "title": "Wuthering Heights",
+          "place": "Chapter 27",
+          "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html#:~:text=Are%20you%20cherishing%20the%20notion%20that%20anybody%2C%20let"
+        }
+      }
+    ]
+  },
+  {
+    "term": "shrine",
+    "ipa": "ʃraɪn",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A place that people visit because it is holy or connected with a special person.",
+        "line": "From the four corners of the earth they come\nTo kiss this |, this mortal breathing saint.",
+        "hint": "Portia is compared to a holy place that pilgrims visit.",
+        "example": "Pilgrims lit candles at the shrine of the saint.",
+        "choices": [
+          "campus",
+          "dorm",
+          "ridge",
+          "premise"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "The Merchant of Venice",
+          "place": "Act 2, scene 7 · Prince of Morocco",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=From%20the%20four%20corners%20of%20the%20earth%20they"
+        }
+      }
+    ]
+  },
+  {
+    "term": "deist",
+    "ipa": "ˈdiːɪst",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who believes God created the world but does not intervene in it.",
+        "line": "As a |, he believed God had made the universe and then left it alone.",
+        "hint": "This person's God does not answer prayers.",
+        "example": "Several thinkers of the Enlightenment were deists.",
+        "choices": [
+          "hedonist",
+          "peasant",
+          "reactionary",
+          "usher"
+        ]
+      }
+    ],
+    "compare": [
+      "theist"
+    ]
+  },
+  {
+    "term": "theist",
+    "ipa": "ˈθiːɪst",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who believes in a god, especially one who is active in the world.",
+        "line": "Unlike an atheist, a | believes that God exists.",
+        "hint": "It is the opposite of “atheist”.",
+        "example": "The debate was between a theist and an atheist.",
+        "choices": [
+          "hedonist",
+          "reactionary",
+          "usher",
+          "peasant"
+        ]
+      }
+    ],
+    "compare": [
+      "deist"
+    ]
+  },
+  {
+    "term": "surge",
+    "ipa": "sɝːdʒ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To increase or move forward suddenly and strongly.",
+        "line": "Prices | every time there is a shortage of oil.",
+        "hint": "The rise is sudden.",
+        "example": "The crowd surged toward the stage.",
+        "choices": [
+          "loiter",
+          "refrain",
+          "conform",
+          "concede"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "on behalf of",
+    "ipa": "ɑːn bɪˈhæf əv",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "As the representative of someone, or in their place.",
+        "line": "| the whole family I beg you to come, mon cher!",
+        "hint": "One person is inviting for everyone.",
+        "example": "The lawyer signed the contract on behalf of her client.",
+        "choices": [
+          "by any measure",
+          "do away with",
+          "in particular",
+          "have to do with"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 1, chapter 10 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=On%20behalf%20of%20the%20whole%20family%20I%20beg"
+        }
+      }
+    ]
+  },
+  {
+    "term": "groove",
+    "ipa": "ɡruːv",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A long, narrow cut in a surface.",
+        "line": "I found a | ripped in it, about midway between the pedestal of the sphinx and the marks of my feet …",
+        "hint": "The machine had cut a long line in the grass.",
+        "example": "The needle follows the groove on a vinyl record.",
+        "choices": [
+          "ridge",
+          "flake",
+          "chunk",
+          "strand"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The Time Machine",
+          "place": "Chapter 7",
+          "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html#:~:text=I%20found%20a%20groove%20ripped%20in%20it%2C%20about"
+        }
+      }
+    ]
+  },
+  {
+    "term": "peculiar",
+    "ipa": "pəˈkjuːljɚ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Strange or unusual, often in an unpleasant way.",
+        "line": "All the strange and | circumstances of the crime were taken into consideration.",
+        "hint": "This word has nearly the same meaning as “strange”.",
+        "example": "The milk had a peculiar smell, so I poured it away.",
+        "choices": [
+          "pristine",
+          "nominal",
+          "optimal",
+          "seamless"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "Crime and Punishment",
+          "place": "Epilogue, chapter 1 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html#:~:text=All%20the%20strange%20and%20peculiar%20circumstances%20of%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "mix up",
+    "ipa": "ˌmɪks ˈʌp",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To confuse two people or things.",
+        "line": "The result is, they | towns, rivers, palaces in one inextricable whirl.",
+        "hint": "Tourists who hurry cannot remember which place is which.",
+        "example": "The twins look so alike that even their teachers mix up their names.",
+        "choices": [
+          "bring about",
+          "pass up",
+          "bottle up",
+          "peel off"
+        ],
+        "ref": {
+          "author": "E. M. Forster",
+          "title": "A Room with a View",
+          "place": "Part 1, chapter 6",
+          "url": "https://www.gutenberg.org/cache/epub/2641/pg2641-images.html#:~:text=The%20result%20is%2C%20they%20mix%20up%20towns%2C%20rivers"
+        }
+      }
+    ]
+  },
+  {
+    "term": "lure",
+    "ipa": "lʊr",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To persuade a person or animal to go somewhere by offering something attractive.",
+        "line": "Never fear that I wish to | you into error …",
+        "hint": "Rochester says that he is not trying to tempt Jane.",
+        "example": "Shops use big discounts to lure customers inside.",
+        "choices": [
+          "preclude",
+          "restrain",
+          "interrogate",
+          "purge"
+        ],
+        "ref": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre",
+          "place": "Chapter 27",
+          "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html#:~:text=Never%20fear%20that%20I%20wish%20to%20lure%20you"
+        }
+      }
+    ]
+  },
+  {
+    "term": "receptive",
+    "ipa": "rɪˈseptɪv",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Willing to listen to new ideas.",
+        "line": "What was passing in that | childlike soul that so eagerly caught and assimilated all the diverse impressions of life?",
+        "hint": "Her soul is open to everything around her.",
+        "example": "My boss was receptive to the idea and asked me to write a plan.",
+        "choices": [
+          "incompatible",
+          "impertinent",
+          "futile",
+          "obsolete"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 7, chapter 7 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=What%20was%20passing%20in%20that%20receptive%20childlike%20soul"
+        }
+      }
+    ]
+  },
+  {
+    "term": "remedy",
+    "ipa": "ˈremədi",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Something that cures an illness or solves a problem.",
+        "line": "I have found a better | for my grief than either a bullet or a knife.",
+        "hint": "He is looking for a cure for grief.",
+        "example": "Honey and lemon is an old remedy for a sore throat.",
+        "choices": [
+          "pretext",
+          "cramp",
+          "grudge",
+          "deficiency"
+        ],
+        "ref": {
+          "author": "Alexandre Dumas",
+          "title": "The Count of Monte Cristo",
+          "place": "Volume 5, chapter 105",
+          "url": "https://www.gutenberg.org/cache/epub/1184/pg1184-images.html#:~:text=I%20have%20found%20a%20better%20remedy%20for%20my"
+        }
+      }
+    ]
+  },
+  {
+    "term": "unambiguous",
+    "ipa": "ˌʌnæmˈbɪɡjəwəs",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having only one possible meaning; completely clear.",
+        "line": "The word ‘conception’ is |.",
+        "hint": "James means that it can be understood in only one way.",
+        "example": "The instructions were unambiguous: do not open this door.",
+        "choices": [
+          "contrived",
+          "ambiguous",
+          "peculiar",
+          "contingent"
+        ],
+        "ref": {
+          "author": "William James",
+          "title": "The Principles of Psychology",
+          "place": "Volume I · Conception",
+          "url": "https://www.gutenberg.org/cache/epub/57628/pg57628-images.html#:~:text=The%20word%20%27conception%27%20is%20unambiguous"
+        }
+      }
+    ],
+    "compare": [
+      "ambiguous"
+    ]
+  },
+  {
+    "term": "impertinent",
+    "ipa": "ɪmˈpɝːtənənt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Rude and not showing respect, especially to someone older or more important.",
+        "line": "I think it was very | of him to write to you at all, and very hypocritical.",
+        "hint": "Mrs. Bennet thinks that Mr. Collins was rude to write.",
+        "example": "It was impertinent of the student to ask the teacher how much she earned.",
+        "choices": [
+          "attentive",
+          "gentle",
+          "auspicious",
+          "rational"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 13",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=I%20think%20it%20was%20very%20impertinent%20of%20him"
+        }
+      }
+    ]
+  },
+  {
+    "term": "inadequate",
+    "ipa": "ɪnˈædəkwət",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not enough, or not good enough.",
+        "line": "All that I should express would be | and feeble.",
+        "hint": "Words are not enough.",
+        "example": "The heating is inadequate, so we wear coats indoors.",
+        "choices": [
+          "ample",
+          "optimal",
+          "seamless",
+          "unambiguous"
+        ],
+        "ref": {
+          "author": "Mary Shelley",
+          "title": "Frankenstein",
+          "place": "Chapter 24",
+          "url": "https://www.gutenberg.org/cache/epub/84/pg84-images.html#:~:text=All%20that%20I%20should%20express%20would%20be%20inadequate"
+        }
+      }
+    ]
+  },
+  {
+    "term": "demarcation",
+    "ipa": "ˌdiːmɑːrˈkeɪʃən",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The marking of a border or a clear separation between two things.",
+        "line": "The river serves as the line of | between the two countries.",
+        "hint": "It shows where one area ends and the next begins.",
+        "example": "There is no clear demarcation between work and home anymore.",
+        "choices": [
+          "cohesion",
+          "deployment",
+          "transliteration",
+          "concealment"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "conspicuous",
+    "ipa": "kənˈspɪkjuəs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very easy to notice.",
+        "line": "Profound silence; silence so deep that even their breathings were | in the hush.",
+        "hint": "In the silence you could not miss the sound.",
+        "example": "In his bright orange suit, he was conspicuous among the guests in black.",
+        "choices": [
+          "low-key",
+          "obsolete",
+          "nominal",
+          "weary"
+        ],
+        "ref": {
+          "author": "Mark Twain",
+          "title": "The Adventures of Tom Sawyer",
+          "place": "Chapter 31",
+          "url": "https://www.gutenberg.org/cache/epub/74/pg74-images.html#:~:text=Profound%20silence%3B%20silence%20so%20deep%20that%20even%20their"
+        }
+      }
+    ]
+  },
+  {
+    "term": "specular reflection",
+    "ipa": "ˌspekjəlɚ rɪˈflekʃən",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "Reflection of light in one direction, as from a mirror.",
+        "line": "A calm lake shows a clear image of the mountains because of |.",
+        "hint": "Smooth surfaces reflect light in this way.",
+        "example": "Rough paper gives diffuse reflection, while a mirror gives specular reflection.",
+        "choices": [
+          "selective perception",
+          "affine function",
+          "apex predator",
+          "situational awareness"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "designator",
+    "ipa": "ˈdezɪɡneɪtɚ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A letter, number or name that identifies something.",
+        "line": "On a circuit diagram, R1 is the | of the first resistor.",
+        "hint": "It is a label.",
+        "example": "Each runway has a two-digit designator based on its direction.",
+        "choices": [
+          "inference",
+          "remedy",
+          "adherent",
+          "premise"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "for the time being",
+    "ipa": "fɚ ðə ˌtaɪm ˈbiːɪŋ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "For now, until something changes.",
+        "line": "As lint was lacking, the doctor, |, arrested the bleeding with layers of wadding.",
+        "hint": "It is a temporary solution.",
+        "example": "You can stay with us for the time being, until you find an apartment.",
+        "choices": [
+          "by any measure",
+          "without further ado",
+          "by no means",
+          "in particular"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 3 (Mud But the Soul), chapter 12 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=As%20lint%20was%20lacking%2C%20the%20doctor%2C%20for%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "complement",
+    "ipa": "ˈkɑːmpləment",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To go well with something and make it better or complete.",
+        "line": "The white wine will | the fish perfectly.",
+        "hint": "The two things improve each other. Think of “complete”.",
+        "example": "Their skills complement each other.",
+        "choices": [
+          "compliment",
+          "revoke",
+          "preclude",
+          "interrogate"
+        ]
+      }
+    ],
+    "compare": [
+      "compliment"
+    ]
+  },
+  {
+    "term": "compliment",
+    "ipa": "ˈkɑːmpləmənt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A remark that expresses praise or admiration.",
+        "line": "You must give me leave to judge for myself, and pay me the | of believing what I say.",
+        "hint": "You “pay” this to someone you respect.",
+        "example": "She blushed when he paid her a compliment on her speech.",
+        "choices": [
+          "complement",
+          "grudge",
+          "pretext",
+          "misdemeanor"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 19",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=You%20must%20give%20me%20leave%20to%20judge%20for"
+        }
+      }
+    ],
+    "compare": [
+      "complement"
+    ]
+  },
+  {
+    "term": "as-prepared",
+    "ipa": "ˌæz prɪˈperd",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "In science: in the state it had just after being made, before further treatment.",
+        "line": "The | sample was compared with one that had been heated to 500 °C.",
+        "hint": "The sample had not been treated yet.",
+        "example": "X-ray images of the as-prepared powder showed small crystals.",
+        "choices": [
+          "able-bodied",
+          "low-key",
+          "obsolete",
+          "terminally ill"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "meritocracy",
+    "ipa": "ˌmerɪˈtɑːkrəsi",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A system in which people succeed because of ability, not family or wealth.",
+        "line": "In a true |, the best person gets the job, whoever their parents are.",
+        "hint": "Ability matters more than family.",
+        "example": "Critics say that meritocracy ignores luck.",
+        "choices": [
+          "hypocrisy",
+          "infatuation",
+          "exodus",
+          "satire"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "flake",
+    "ipa": "fleɪk",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small, thin, flat piece of something.",
+        "line": "But I know that as I worked at it, every | and film of colour seemed to me to reveal my secret.",
+        "hint": "It is a small, thin piece, here of paint.",
+        "example": "A single flake of snow landed on her glove.",
+        "choices": [
+          "quart",
+          "groove",
+          "chunk",
+          "ridge"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 9",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=But%20I%20know%20that%20as%20I%20worked%20at"
+        }
+      }
+    ]
+  },
+  {
+    "term": "exfoliate",
+    "ipa": "eksˈfoʊlieɪt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To remove dead skin cells, or to separate a material into thin layers.",
+        "line": "Use a gentle scrub to | your skin once a week.",
+        "hint": "It makes the skin smoother.",
+        "example": "Graphite can be exfoliated into sheets of graphene.",
+        "choices": [
+          "interrogate",
+          "autoclave",
+          "parse",
+          "brew"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ad nauseam",
+    "ipa": "ˌæd ˈnɔːziəm",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "So many times that it becomes boring or annoying.",
+        "line": "We have discussed this topic |; let's move on.",
+        "hint": "Everyone is tired of the topic.",
+        "example": "He repeats the same story ad nauseam.",
+        "choices": [
+          "as such",
+          "right away",
+          "of note",
+          "by no means"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "deficiency",
+    "ipa": "dɪˈfɪʃənsi",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A lack of something that is needed.",
+        "line": "Because fifteen pounds is not enough for board and teaching, and the | is supplied by subscription.",
+        "hint": "It is the amount that is missing.",
+        "example": "A vitamin D deficiency can make your bones weak.",
+        "choices": [
+          "surplus",
+          "remedy",
+          "bearing",
+          "cohesion"
+        ],
+        "ref": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre",
+          "place": "Chapter 5",
+          "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html#:~:text=Because%20fifteen%20pounds%20is%20not%20enough%20for%20board"
+        }
+      }
+    ]
+  },
+  {
+    "term": "narcissistic",
+    "ipa": "ˌnɑːrsɪˈsɪstɪk",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Too interested in yourself and expecting admiration from others.",
+        "line": "His | boss took the credit for everyone else's work.",
+        "hint": "The word comes from a Greek myth about a man who loved his own reflection.",
+        "example": "Posting fifty selfies a day seems a little narcissistic.",
+        "choices": [
+          "attentive",
+          "stoic",
+          "receptive",
+          "weary"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "contrived",
+    "ipa": "kənˈtraɪvd",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Seeming false or forced instead of natural.",
+        "line": "The happy ending felt |, as if the writer had run out of ideas.",
+        "hint": "The ending did not seem natural.",
+        "example": "Her contrived smile fooled nobody.",
+        "choices": [
+          "seamless",
+          "pristine",
+          "coherent",
+          "rational"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ample",
+    "ipa": "ˈæmpəl",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Enough, or more than enough.",
+        "line": "If I had had | time for consideration, I believe I should still have gone.",
+        "hint": "Pip did not have enough time to think.",
+        "example": "There is no hurry; we have ample time before the train leaves.",
+        "choices": [
+          "inadequate",
+          "nominal",
+          "futile",
+          "adverse"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "place": "Chapter 52",
+          "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html#:~:text=If%20I%20had%20had%20ample%20time%20for%20consideration"
+        }
+      }
+    ]
+  },
+  {
+    "term": "overwhelmed",
+    "ipa": "ˌoʊvɚˈwelmd",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having too much to deal with, or feeling an emotion too strongly.",
+        "line": "A little |, I began the generalized evasions which that question deserves.",
+        "hint": "The question was almost too much for him.",
+        "example": "With three deadlines on the same day, I felt completely overwhelmed.",
+        "choices": [
+          "nonchalant",
+          "versatile",
+          "receptive",
+          "auspicious"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 4",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=A%20little%20overwhelmed%2C%20I%20began%20the%20generalized%20evasions"
+        }
+      }
+    ]
+  },
+  {
+    "term": "graze",
+    "ipa": "ɡreɪz",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To eat grass in a field, as cows and sheep do.",
+        "line": "About the sixth hour, when beasts most |, birds best peck, and men sit down to that nourishment which is called supper.",
+        "hint": "This is how cattle eat.",
+        "example": "Sheep graze on the hills from spring until autumn.",
+        "choices": [
+          "brew",
+          "loiter",
+          "stampede",
+          "shed"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Love’s Labour’s Lost",
+          "place": "Act 1, scene 1 · From Armado’s letter",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=About%20the%20sixth%20hour%2C%20when%20beasts%20most%20graze"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "To touch something lightly while passing it.",
+        "line": "The bullet did not enter his arm; it seemed only to | the skin.",
+        "hint": "The contact was very light.",
+        "example": "The ball grazed the top of the net.",
+        "choices": [
+          "seize",
+          "impart",
+          "interrogate",
+          "purge"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "pristine",
+    "ipa": "ˈprɪstiːn",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Perfectly clean, fresh or untouched.",
+        "line": "We were the first to walk on the | snow that morning.",
+        "hint": "Nobody had touched it.",
+        "example": "The car is ten years old but in pristine condition.",
+        "choices": [
+          "frayed",
+          "coarse",
+          "obsolete",
+          "permeable"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "obsolete",
+    "ipa": "ˈɑːbsəˌliːt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "No longer used because something newer exists.",
+        "line": "But this custom has now become | …",
+        "hint": "Nobody follows the custom anymore.",
+        "example": "Smartphones have made pocket cameras almost obsolete.",
+        "choices": [
+          "versatile",
+          "incipient",
+          "optimal",
+          "imperative"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 35",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=But%20this%20custom%20has%20now%20become%20obsolete"
+        }
+      }
+    ]
+  },
+  {
+    "term": "hitherto",
+    "ipa": "ˌhɪðɚˈtuː",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Until now, or until a particular time.",
+        "line": "| I have hated to be helped—to be led: henceforth, I feel I shall hate it no more.",
+        "hint": "It means “until now”, the opposite of “henceforth”.",
+        "example": "The telescope revealed stars that were hitherto unknown.",
+        "choices": [
+          "inadvertently",
+          "explicitly",
+          "drastically",
+          "seemingly"
+        ],
+        "ref": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre",
+          "place": "Chapter 37",
+          "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html#:~:text=Hitherto%20I%20have%20hated%20to%20be%20helped%E2%80%94to%20be"
+        }
+      }
+    ]
+  },
+  {
+    "term": "intrigued",
+    "ipa": "ɪnˈtriːɡd",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very interested and wanting to know more.",
+        "line": "I was | by the title, so I opened the book.",
+        "hint": "Curiosity made the speaker act.",
+        "example": "Intrigued by the noise, the cat went to look.",
+        "choices": [
+          "nonchalant",
+          "lethargic",
+          "overstated",
+          "weary"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "incur",
+    "ipa": "ɪnˈkɝː",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To have to pay a cost, or to experience something bad because of your own actions.",
+        "line": "It costs me less in every sense to | the penalty of disobedience to the State, than it would to obey.",
+        "hint": "The penalty is the result of disobeying.",
+        "example": "If you pay late, you will incur a fee.",
+        "choices": [
+          "retrieve",
+          "disseminate",
+          "relinquish",
+          "revoke"
+        ],
+        "ref": {
+          "author": "Henry David Thoreau",
+          "title": "On the Duty of Civil Disobedience",
+          "place": "Essay, 1849",
+          "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html#:~:text=It%20costs%20me%20less%20in%20every%20sense%20to"
+        }
+      }
+    ]
+  },
+  {
+    "term": "barley",
+    "ipa": "ˈbɑːrli",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A grain used for making beer, soup and animal feed.",
+        "line": "There is a lad here, which hath five | loaves, and two small fishes …",
+        "hint": "These loaves were the bread of poor people.",
+        "example": "Beer is usually made from barley, water, hops and yeast.",
+        "choices": [
+          "wheat",
+          "coltan",
+          "callus",
+          "quart"
+        ],
+        "ref": {
+          "author": "King James Bible",
+          "title": "John",
+          "place": "Chapter 6, verse 9",
+          "url": "https://www.gutenberg.org/cache/epub/10/pg10-images.html#:~:text=There%20is%20a%20lad%20here%2C%20which%20hath%20five"
+        }
+      }
+    ],
+    "compare": [
+      "wheat"
+    ]
+  },
+  {
+    "term": "wheat",
+    "ipa": "wiːt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A grain that is ground into flour for bread.",
+        "line": "Except a corn of | fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit.",
+        "hint": "It is the grain most bread is made from.",
+        "example": "Most bread is made from wheat flour.",
+        "choices": [
+          "barley",
+          "coltan",
+          "cortisol",
+          "flake"
+        ],
+        "ref": {
+          "author": "King James Bible",
+          "title": "John",
+          "place": "Chapter 12, verse 24",
+          "url": "https://www.gutenberg.org/cache/epub/10/pg10-images.html#:~:text=Except%20a%20corn%20of%20wheat%20fall%20into%20the"
+        }
+      }
+    ],
+    "compare": [
+      "barley"
+    ]
+  },
+  {
+    "term": "infatuation",
+    "ipa": "ɪnˌfætʃuˈeɪʃən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A strong but usually short-lived romantic feeling.",
+        "line": "He assured me that his passion for you was a passing |, now he has no feeling for you.",
+        "hint": "The feeling was strong but did not last.",
+        "example": "It wasn't love, only a teenage infatuation that was over by September.",
+        "choices": [
+          "compassion",
+          "determination",
+          "affiliation",
+          "deterrence"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "Crime and Punishment",
+          "place": "Part 4, chapter 3 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html#:~:text=He%20assured%20me%20that%20his%20passion%20for%20you"
+        }
+      }
+    ],
+    "compare": [
+      "limerence"
+    ]
+  },
+  {
+    "term": "limerence",
+    "ipa": "ˈlɪmərəns",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An intense, involuntary romantic obsession with someone.",
+        "line": "Psychologists use the word | for the state of thinking about someone all day and longing for them to love you back.",
+        "hint": "Dorothy Tennov introduced this term in the 1970s.",
+        "example": "Unlike lasting love, limerence usually fades with time.",
+        "choices": [
+          "meritocracy",
+          "deterrence",
+          "hypocrisy",
+          "cohesion"
+        ]
+      }
+    ],
+    "compare": [
+      "infatuation"
+    ]
+  },
+  {
+    "term": "buddy system",
+    "ipa": "ˈbʌdi ˌsɪstəm",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "An arrangement in which two people stay together and look after each other.",
+        "line": "Divers use the |: nobody goes underwater alone.",
+        "hint": "People work in pairs for safety.",
+        "example": "New employees learn quickly thanks to the buddy system.",
+        "choices": [
+          "sunk cost fallacy",
+          "apex predator",
+          "man of honor",
+          "specular reflection"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "able-bodied",
+    "ipa": "ˌeɪbəl ˈbɑːdid",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Physically strong and healthy.",
+        "line": "And we form a band—|, clean-minded men.",
+        "hint": "The band needs people who are strong and healthy.",
+        "example": "Every able-bodied man in the village helped to build the wall.",
+        "choices": [
+          "terminally ill",
+          "low-key",
+          "as-prepared",
+          "lethargic"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The War of the Worlds",
+          "place": "Book 2, chapter 7",
+          "url": "https://www.gutenberg.org/cache/epub/36/pg36-images.html#:~:text=And%20we%20form%20a%20band%E2%80%94able%2Dbodied%2C%20clean%2Dminded%20men"
+        }
+      }
+    ]
+  },
+  {
+    "term": "frayed",
+    "ipa": "freɪd",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Worn at the edges, with loose threads; also used of nerves or tempers.",
+        "line": "A | top-hat and a faded brown overcoat with a wrinkled velvet collar lay upon a chair beside him.",
+        "hint": "The hat was old and worn at the edges.",
+        "example": "The collar of his old shirt was frayed, with threads hanging loose.",
+        "choices": [
+          "pristine",
+          "seamless",
+          "gibbous",
+          "permeable"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "The Red-Headed League",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=A%20frayed%20top%2Dhat%20and%20a%20faded%20brown%20overcoat"
+        }
+      }
+    ]
+  },
+  {
+    "term": "autoclave",
+    "ipa": "ˈɔːtəkleɪv",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A machine that sterilizes equipment with steam under high pressure.",
+        "line": "Surgical tools are sterilized in an | before each operation.",
+        "hint": "It uses hot steam to kill germs.",
+        "example": "Leave the glassware in the autoclave for twenty minutes.",
+        "choices": [
+          "prescription",
+          "exodus",
+          "adherent",
+          "groove"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "incompatible",
+    "ipa": "ˌɪnkəmˈpætəbəl",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Unable to exist, work or be used together.",
+        "line": "It would be | with what she owed to her father, and with what she felt for him.",
+        "hint": "Emma feels that the two things cannot go together.",
+        "example": "The new software is incompatible with my old phone.",
+        "choices": [
+          "intermittent",
+          "attentive",
+          "receptive",
+          "contingent"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Emma",
+          "place": "Volume 3, chapter 12",
+          "url": "https://www.gutenberg.org/cache/epub/158/pg158-images.html#:~:text=It%20would%20be%20incompatible%20with%20what%20she%20owed"
+        }
+      }
+    ]
+  },
+  {
+    "term": "cumulative",
+    "ipa": "ˈkjuːmjələtɪv",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Increasing step by step as more is added.",
+        "line": "The force of character is |.",
+        "hint": "Every good action adds to the ones before.",
+        "example": "One late night does little harm, but the cumulative effect of many can make you ill.",
+        "choices": [
+          "incipient",
+          "nominal",
+          "intermittent",
+          "contrived"
+        ],
+        "ref": {
+          "author": "Ralph Waldo Emerson",
+          "title": "Essays",
+          "place": "Essay: Self-Reliance",
+          "url": "https://www.gutenberg.org/cache/epub/16643/pg16643-images.html#:~:text=The%20force%20of%20character%20is%20cumulative"
+        }
+      }
+    ]
+  },
+  {
+    "term": "emanate",
+    "ipa": "ˈeməˌneɪt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To come out from a source.",
+        "line": "What appears to you to | from a celestial source, seems to me to proceed from one far less pure.",
+        "hint": "“Proceed from” in the second half means nearly the same.",
+        "example": "Delicious smells emanate from the bakery every morning.",
+        "choices": [
+          "refrain",
+          "retrieve",
+          "restrain",
+          "dissuade"
+        ],
+        "ref": {
+          "author": "Alexandre Dumas",
+          "title": "The Count of Monte Cristo",
+          "place": "Volume 4, chapter 87",
+          "url": "https://www.gutenberg.org/cache/epub/1184/pg1184-images.html#:~:text=What%20appears%20to%20you%20to%20emanate%20from%20a"
+        }
+      }
+    ]
+  },
+  {
+    "term": "nutation",
+    "ipa": "nuːˈteɪʃən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small wobble in the axis of a spinning object, such as the Earth or a top.",
+        "line": "Besides its slow precession, the Earth's axis shows a slight nodding motion called |.",
+        "hint": "The word comes from the Latin for “nod”.",
+        "example": "The nutation of the Earth's axis has a main period of 18.6 years.",
+        "choices": [
+          "transliteration",
+          "inference",
+          "demarcation",
+          "imputation"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "preclude",
+    "ipa": "prɪˈkluːd",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make something impossible or prevent it from happening.",
+        "line": "It proscribes singularity, but it does not | change, provided all change together.",
+        "hint": "Change is still possible.",
+        "example": "His knee injury will preclude him from playing in the final.",
+        "choices": [
+          "facilitate",
+          "necessitate",
+          "corroborate",
+          "impart"
+        ],
+        "ref": {
+          "author": "John Stuart Mill",
+          "title": "On Liberty",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/34901/pg34901-images.html#:~:text=It%20proscribes%20singularity%2C%20but%20it%20does%20not%20preclude"
+        }
+      }
+    ],
+    "compare": [
+      "necessitate"
+    ]
+  },
+  {
+    "term": "posterior",
+    "ipa": "pɑːˈstɪriɚ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "At or near the back of something, especially of the body.",
+        "line": "The calf muscles are on the | side of the leg.",
+        "hint": "In anatomy it is the opposite of “anterior”.",
+        "example": "The surgeon examined the posterior wall of the heart.",
+        "choices": [
+          "ocular",
+          "incipient",
+          "nominal",
+          "adverse"
+        ]
+      },
+      {
+        "pos": "noun",
+        "meaning": "In statistics: the probability of something after new evidence is taken into account.",
+        "line": "Bayes' theorem combines the prior with the data to give the |.",
+        "hint": "It is the opposite of the “prior”.",
+        "example": "With more data, the posterior becomes narrower.",
+        "choices": [
+          "premise",
+          "surplus",
+          "affine function",
+          "remedy"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "adverse",
+    "ipa": "ædˈvɝːs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Harmful or unfavorable.",
+        "line": "All’s well that ends well yet,\nThough time seem so | and means unfit.",
+        "hint": "Things look unfavorable now but may end well.",
+        "example": "The patient had an adverse reaction to the drug and developed a rash.",
+        "choices": [
+          "auspicious",
+          "ample",
+          "optimal",
+          "receptive"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "All’s Well That Ends Well",
+          "place": "Act 5, scene 1 · Helena",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=All%E2%80%99s%20well%20that%20ends%20well%20yet"
+        }
+      }
+    ]
+  },
+  {
+    "term": "ocular",
+    "ipa": "ˈɑːkjəlɚ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Connected with the eyes.",
+        "line": "Give me the | proof …",
+        "hint": "Othello wants to see it with his own eyes.",
+        "example": "An ocular exam can reveal early signs of diabetes.",
+        "choices": [
+          "posterior",
+          "gibbous",
+          "permeable",
+          "coarse"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Othello",
+          "place": "Act 3, scene 3 · Othello",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Give%20me%20the%20ocular%20proof"
+        }
+      }
+    ]
+  },
+  {
+    "term": "enact",
+    "ipa": "ɪˈnækt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make a proposal into a law.",
+        "line": "Then let us | this law also for our guardians …",
+        "hint": "The verb goes with “law”.",
+        "example": "Congress must enact the bill before it can take effect.",
+        "choices": [
+          "revoke",
+          "interrogate",
+          "retrieve",
+          "betroth"
+        ],
+        "ref": {
+          "author": "Plato",
+          "title": "The Republic",
+          "place": "Book 5 · Translated by Benjamin Jowett",
+          "url": "https://www.gutenberg.org/cache/epub/1497/pg1497-images.html#:~:text=Then%20let%20us%20enact%20this%20law%20also%20for"
+        }
+      }
+    ]
+  },
+  {
+    "term": "seemingly",
+    "ipa": "ˈsiːmɪŋli",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Appearing to be true, though it may not be.",
+        "line": "Each new step we take in thought reconciles twenty | discordant facts, as expressions of one law.",
+        "hint": "The facts only appear to disagree.",
+        "example": "A seemingly simple question kept the scientists busy for ten years.",
+        "choices": [
+          "explicitly",
+          "inadvertently",
+          "drastically",
+          "hitherto"
+        ],
+        "ref": {
+          "author": "Ralph Waldo Emerson",
+          "title": "Essays",
+          "place": "Essay: Circles",
+          "url": "https://www.gutenberg.org/cache/epub/16643/pg16643-images.html#:~:text=Each%20new%20step%20we%20take%20in%20thought%20reconciles"
+        }
+      }
+    ]
+  },
+  {
+    "term": "adversity",
+    "ipa": "ədˈvɝːsəti",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A difficult or unlucky situation.",
+        "line": "Sweet are the uses of |,\nWhich, like the toad, ugly and venomous,\nWears yet a precious jewel in his head …",
+        "hint": "The Duke has lost everything, but he finds something good in his bad luck.",
+        "example": "She showed great strength in the face of adversity.",
+        "choices": [
+          "demarcation",
+          "cohesion",
+          "affiliation",
+          "surplus"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "As You Like It",
+          "place": "Act 2, scene 1 · Duke Senior",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Sweet%20are%20the%20uses%20of%20adversity"
+        }
+      }
+    ]
+  },
+  {
+    "term": "furthest",
+    "ipa": "ˈfɝːθəst",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "At or to the greatest distance; superlative of “far”.",
+        "line": "Of all the runners, Maria lives | from the track.",
+        "hint": "Nobody lives at a greater distance.",
+        "example": "Which planet is furthest from the sun?",
+        "choices": [
+          "seemingly",
+          "explicitly",
+          "notably",
+          "hitherto"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "affiliation",
+    "ipa": "əˌfɪliˈeɪʃən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A connection with an organization, such as a university or political party.",
+        "line": "Please write your name and your university | under the title of the paper.",
+        "hint": "It shows which organization you belong to.",
+        "example": "He has no political affiliation.",
+        "choices": [
+          "demarcation",
+          "inference",
+          "deficiency",
+          "transliteration"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "nominal",
+    "ipa": "ˈnɑːmənəl",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very small compared with the real value; or in name only.",
+        "line": "It was no | meal that we were going to make, but a vigorous reality.",
+        "hint": "It would be a real meal, not one in name only.",
+        "example": "Members pay a nominal fee of one dollar a year.",
+        "choices": [
+          "ample",
+          "humongous",
+          "cumulative",
+          "adverse"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "place": "Chapter 37",
+          "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html#:~:text=It%20was%20no%20nominal%20meal%20that%20we%20were"
+        }
+      }
+    ]
+  },
+  {
+    "term": "compromise",
+    "ipa": "ˈkɑːmprəˌmaɪz",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An agreement in which each side gives up part of what it wanted.",
+        "line": "The result was a | which was inevitable: a small detachment was sent …",
+        "hint": "Neither side got exactly what it wanted.",
+        "example": "He wanted the beach and she wanted the mountains, so a lake was a good compromise.",
+        "choices": [
+          "grudge",
+          "pretext",
+          "upheaval",
+          "premise"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 13, chapter 15 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=The%20result%20was%20a%20compromise%20which%20was%20inevitable"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "To weaken or put something at risk.",
+        "line": "Sharing your password could | the security of the whole network.",
+        "hint": "The network would no longer be safe.",
+        "example": "The data was compromised in the attack.",
+        "choices": [
+          "endorse",
+          "facilitate",
+          "corroborate",
+          "await"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hilarious",
+    "ipa": "hɪˈleriəs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely funny.",
+        "line": "The joke was so | that I cried with laughter.",
+        "hint": "It made people laugh a lot.",
+        "example": "My grandfather tells hilarious stories about his school days.",
+        "choices": [
+          "mundane",
+          "dire",
+          "weary",
+          "stoic"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "explicitly",
+    "ipa": "ɪkˈsplɪsətli",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Clearly and directly, leaving no doubt.",
+        "line": "Send back your answer as soon as you can, and be careful to write |.",
+        "hint": "The writer wants a clear and direct answer.",
+        "example": "The contract explicitly states that pets are not allowed.",
+        "choices": [
+          "seemingly",
+          "inadvertently",
+          "hitherto",
+          "drastically"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 49",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=Send%20back%20your%20answer%20as%20soon%20as%20you"
+        }
+      }
+    ]
+  },
+  {
+    "term": "deployment",
+    "ipa": "dɪˈplɔɪmənt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The act of moving soldiers or equipment into position, or of putting software into use.",
+        "line": "The | of 5,000 troops to the border took a week.",
+        "hint": "Soldiers were sent to where they were needed.",
+        "example": "The deployment of the new app is planned for Monday.",
+        "choices": [
+          "inference",
+          "obsession",
+          "infatuation",
+          "compassion"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "assess",
+    "ipa": "əˈses",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To judge the amount, value, quality or importance of something.",
+        "line": "Engineers arrived to | the damage after the earthquake.",
+        "hint": "They wanted to know how bad it was.",
+        "example": "The test assesses your reading skills.",
+        "choices": [
+          "incur",
+          "conform",
+          "betroth",
+          "emanate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "attain",
+    "ipa": "əˈteɪn",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To succeed in reaching a goal, level or state.",
+        "line": "I have a single wish, and my whole being and faculties are yearning to | it.",
+        "hint": "Heathcliff wants to reach his goal.",
+        "example": "It takes years of practice to attain fluency in a language.",
+        "choices": [
+          "revoke",
+          "relinquish",
+          "refrain",
+          "preclude"
+        ],
+        "ref": {
+          "author": "Emily Brontë",
+          "title": "Wuthering Heights",
+          "place": "Chapter 33",
+          "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html#:~:text=I%20have%20a%20single%20wish%2C%20and%20my%20whole"
+        }
+      }
+    ]
+  },
+  {
+    "term": "as such",
+    "ipa": "əz ˈsʌtʃ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "In the exact meaning of the word; or, for that reason.",
+        "line": "I was Isa Whitney’s medical adviser, and | I had influence over him.",
+        "hint": "It means “because I was his medical adviser”.",
+        "example": "It wasn't a vacation as such, but I did get some rest.",
+        "choices": [
+          "let alone",
+          "right away",
+          "of note",
+          "on behalf of"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "The Man With the Twisted Lip",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=I%20was%20Isa%20Whitney%E2%80%99s%20medical%20adviser%2C%20and%20as"
+        }
+      }
+    ]
+  },
+  {
+    "term": "traverse",
+    "ipa": "ˈtrævɚs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To cross an area of land or water.",
+        "line": "I have but a field or two to |, and then I shall cross the road and reach the gates.",
+        "hint": "Jane has to walk across the fields.",
+        "example": "The explorers needed three months to traverse the desert on foot.",
+        "choices": [
+          "emanate",
+          "loiter",
+          "disseminate",
+          "impart"
+        ],
+        "ref": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre",
+          "place": "Chapter 22",
+          "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html#:~:text=I%20have%20but%20a%20field%20or%20two%20to"
+        }
+      }
+    ]
+  },
+  {
+    "term": "of note",
+    "ipa": "əv ˈnoʊt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Important or worth mentioning.",
+        "line": "This morning, like the spirit of a youth\nThat means to be |, begins betimes.",
+        "hint": "The young man wants to be important.",
+        "example": "Nothing of note happened while you were away.",
+        "choices": [
+          "as such",
+          "right away",
+          "let alone",
+          "by no means"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Antony and Cleopatra",
+          "place": "Act 4, scene 4 · Antony",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=This%20morning%2C%20like%20the%20spirit%20of%20a%20youth"
+        }
+      }
+    ]
+  },
+  {
+    "term": "scribble",
+    "ipa": "ˈskrɪbəl",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To write something quickly and carelessly.",
+        "line": "Then I saw him | on a piece of paper, and I knew that he was writing me a note.",
+        "hint": "He was writing quickly.",
+        "example": "I had only a second to scribble her number on a napkin.",
+        "choices": [
+          "traverse",
+          "seize",
+          "emanate",
+          "purge"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "The Adventure of the Noble Bachelor",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=Then%20I%20saw%20him%20scribble%20on%20a%20piece"
+        }
+      }
+    ]
+  },
+  {
+    "term": "conform",
+    "ipa": "kənˈfɔːrm",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To follow rules or behave like everyone else.",
+        "line": "Because the passions of men will not | to the dictates of reason and justice, without constraint.",
+        "hint": "People do not naturally follow these rules.",
+        "example": "All toys must conform to strict safety standards.",
+        "choices": [
+          "emanate",
+          "refrain",
+          "loiter",
+          "impart"
+        ],
+        "ref": {
+          "author": "Alexander Hamilton",
+          "title": "The Federalist Papers",
+          "place": "No. 15",
+          "url": "https://www.gutenberg.org/cache/epub/1404/pg1404-images.html#:~:text=Because%20the%20passions%20of%20men%20will%20not%20conform"
+        }
+      }
+    ]
+  },
+  {
+    "term": "corroborate",
+    "ipa": "kəˈrɑːbəreɪt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To support a statement or theory with more evidence.",
+        "line": "He looked at me anxiously, as if he hoped I’d | this.",
+        "hint": "Gatsby wants the narrator to support his story.",
+        "example": "Two witnesses were able to corroborate her story, so the police believed her.",
+        "choices": [
+          "preclude",
+          "revoke",
+          "amend",
+          "purge"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 8",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=He%20looked%20at%20me%20anxiously%2C%20as%20if%20he"
+        }
+      }
+    ]
+  },
+  {
+    "term": "do away with",
+    "ipa": "ˌduː əˈweɪ wɪð",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To get rid of something.",
+        "line": "Prohibit the taking of omens, and | superstitious doubts.",
+        "hint": "Sun Tzu wants to get rid of the doubts.",
+        "example": "Many schools want to do away with homework completely.",
+        "choices": [
+          "give rise to",
+          "believe in",
+          "have to do with",
+          "make use of"
+        ],
+        "ref": {
+          "author": "Sun Tzu",
+          "title": "The Art of War",
+          "place": "Chapter 11 · Translated by Lionel Giles",
+          "url": "https://www.gutenberg.org/cache/epub/132/pg132-images.html#:~:text=Prohibit%20the%20taking%20of%20omens%2C%20and%20do%20away"
+        }
+      }
+    ]
+  },
+  {
+    "term": "await",
+    "ipa": "əˈweɪt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To wait for something; it takes an object without “for”.",
+        "line": "At the Borgo Pass my carriage will | you and will bring you to me.",
+        "hint": "The carriage will already be there.",
+        "example": "The two men are in prison, where they await trial.",
+        "choices": [
+          "refrain",
+          "revoke",
+          "loiter",
+          "assess"
+        ],
+        "ref": {
+          "author": "Bram Stoker",
+          "title": "Dracula",
+          "place": "Chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html#:~:text=At%20the%20Borgo%20Pass%20my%20carriage%20will%20await"
+        }
+      }
+    ]
+  },
+  {
+    "term": "retrieve",
+    "ipa": "rɪˈtriːv",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To find and bring something back.",
+        "line": "The dog jumped into the lake to | the ball.",
+        "hint": "The dog brings it back.",
+        "example": "The software retrieved my deleted files.",
+        "choices": [
+          "shed",
+          "relinquish",
+          "graze",
+          "await"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ambiguous",
+    "ipa": "æmˈbɪɡjuəs",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having more than one possible meaning.",
+        "line": "In those still | words he kept eagerly looking for something more definite and conclusive.",
+        "hint": "The words did not have one clear meaning.",
+        "example": "“I saw her duck” is an ambiguous sentence: is it a bird or a movement?",
+        "choices": [
+          "pristine",
+          "unambiguous",
+          "immutable",
+          "imperative"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "Crime and Punishment",
+          "place": "Part 6, chapter 2 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html#:~:text=In%20those%20still%20ambiguous%20words%20he%20kept%20eagerly"
+        }
+      }
+    ],
+    "compare": [
+      "unambiguous"
+    ]
+  },
+  {
+    "term": "augmented",
+    "ipa": "ɔːɡˈmentɪd",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Made greater by adding something.",
+        "line": "My sufferings were | also by the oppressive sense of the injustice and ingratitude of their infliction.",
+        "hint": "The sense of injustice made the suffering greater.",
+        "example": "With augmented reality, your phone shows digital objects in the room around you.",
+        "choices": [
+          "unabridged",
+          "obsolete",
+          "frayed",
+          "intrigued"
+        ],
+        "ref": {
+          "author": "Mary Shelley",
+          "title": "Frankenstein",
+          "place": "Chapter 16",
+          "url": "https://www.gutenberg.org/cache/epub/84/pg84-images.html#:~:text=My%20sufferings%20were%20augmented%20also%20by%20the%20oppressive"
+        }
+      }
+    ]
+  },
+  {
+    "term": "land in",
+    "ipa": "ˈlænd ɪn",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To get someone into a difficult situation.",
+        "line": "That big mouth of yours will | you in trouble one day.",
+        "hint": "“Trouble”, “jail” and “court” often come after this expression.",
+        "example": "His lies landed him in court.",
+        "choices": [
+          "bail out",
+          "peel off",
+          "pass up",
+          "start out"
+        ],
+        "form": "land"
+      }
+    ]
+  },
+  {
+    "term": "lust",
+    "ipa": "lʌst",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A very strong desire, especially for sex, power or money.",
+        "line": "His wicked | for gold kindled at the news, and he bent her to his will.",
+        "hint": "It is a very strong desire.",
+        "example": "His lust for power cost him all his friends.",
+        "choices": [
+          "compassion",
+          "remedy",
+          "refrain",
+          "consent"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "The Adventure of the Beryl Coronet",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=His%20wicked%20lust%20for%20gold%20kindled%20at%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "chunk",
+    "ipa": "tʃʌŋk",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A thick, solid piece of something, or a large part of it.",
+        "line": "They saw in the dim light the headless figure facing them, with a gnawed crust of bread in one gloved hand and a | of cheese in the other.",
+        "hint": "It is a thick piece of cheese.",
+        "example": "Rent takes a big chunk of my salary every month.",
+        "choices": [
+          "flake",
+          "strand",
+          "quart",
+          "groove"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The Invisible Man",
+          "place": "Chapter 7",
+          "url": "https://www.gutenberg.org/cache/epub/5230/pg5230-images.html#:~:text=They%20saw%20in%20the%20dim%20light%20the%20headless"
+        }
+      }
+    ]
+  },
+  {
+    "term": "ascertain",
+    "ipa": "ˌæsɚˈteɪn",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To find out the true facts about something.",
+        "line": "We had best | if he is really there, or if by any possibility he might be in London.",
+        "hint": "Holmes wants to find out for certain.",
+        "example": "Police are trying to ascertain the cause of the fire.",
+        "choices": [
+          "disseminate",
+          "preclude",
+          "relinquish",
+          "endorse"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 5",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=We%20had%20best%20ascertain%20if%20he%20is%20really"
+        }
+      }
+    ]
+  },
+  {
+    "term": "amend",
+    "ipa": "əˈmend",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To change a text or law, usually to improve it.",
+        "line": "Why not | it and make it perfect before it is irrevocably established?",
+        "hint": "The question is about improving a constitution.",
+        "example": "Parliament voted to amend the law to protect renters.",
+        "choices": [
+          "await",
+          "ascertain",
+          "incur",
+          "behold"
+        ],
+        "ref": {
+          "author": "Alexander Hamilton",
+          "title": "The Federalist Papers",
+          "place": "No. 85",
+          "url": "https://www.gutenberg.org/cache/epub/1404/pg1404-images.html#:~:text=Why%20not%20amend%20it%20and%20make%20it%20perfect"
+        }
+      }
+    ]
+  },
+  {
+    "term": "revoke",
+    "ipa": "rɪˈvoʊk",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To officially cancel a permission, license or decision.",
+        "line": "Thus I might proclaim myself a madman, but not | the sentence passed upon my wretched victim.",
+        "hint": "The sentence cannot be cancelled.",
+        "example": "The court can revoke your license if you drive drunk.",
+        "choices": [
+          "enact",
+          "behold",
+          "attain",
+          "await"
+        ],
+        "ref": {
+          "author": "Mary Shelley",
+          "title": "Frankenstein",
+          "place": "Chapter 8",
+          "url": "https://www.gutenberg.org/cache/epub/84/pg84-images.html#:~:text=Thus%20I%20might%20proclaim%20myself%20a%20madman%2C%20but"
+        }
+      }
+    ]
+  },
+  {
+    "term": "breakthrough",
+    "ipa": "ˈbreɪkˌθruː",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An important discovery or sudden progress after much effort.",
+        "line": "The discovery of penicillin was a major | in medicine.",
+        "hint": "It moved medicine forward.",
+        "example": "After months of talks, there was finally a breakthrough.",
+        "choices": [
+          "upheaval",
+          "deficiency",
+          "pretext",
+          "compromise"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "coarse",
+    "ipa": "kɔːrs",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Rough, or made of large pieces; also rude.",
+        "line": "I fancied, as I looked at her, that I slipped hopelessly back into the | and common boy again.",
+        "hint": "Beside Estella, Pip feels rough and unrefined.",
+        "example": "Use coarse salt, not fine salt, on the pretzels.",
+        "choices": [
+          "gentle",
+          "pristine",
+          "seamless",
+          "gibbous"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "place": "Chapter 29",
+          "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html#:~:text=I%20fancied%2C%20as%20I%20looked%20at%20her%2C%20that"
+        }
+      }
+    ]
+  },
+  {
+    "term": "parse",
+    "ipa": "pɑːrs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To study a sentence or data part by part to work out its structure or meaning.",
+        "line": "The program can't | the file because a bracket is missing.",
+        "hint": "Computers do this with code and text.",
+        "example": "It took me a minute to parse what she had said.",
+        "choices": [
+          "shed",
+          "lure",
+          "brew",
+          "emanate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "seize",
+    "ipa": "siːz",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To take hold of something suddenly, or to take it by force.",
+        "line": "The remarkable point about it was, that the police were not able to | a single one.",
+        "hint": "The cartridges had been handed out, and the police wanted to take them.",
+        "example": "Customs officers may seize any goods that are brought in illegally.",
+        "choices": [
+          "relinquish",
+          "shed",
+          "await",
+          "impart"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 1 (A Few Pages of History), chapter 5 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=The%20remarkable%20point%20about%20it%20was%2C%20that%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "run the risk of",
+    "ipa": "ˌrʌn ðə ˈrɪsk əv",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb phrase",
+        "meaning": "To do something that may have a bad result.",
+        "line": "You had better neglect your relations than | offending your patroness.",
+        "hint": "Offending her would be a dangerous result.",
+        "example": "If you don't back up your files, you run the risk of losing everything.",
+        "choices": [
+          "do away with",
+          "give rise to",
+          "make use of",
+          "believe in"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 22",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=You%20had%20better%20neglect%20your%20relations%20than%20run"
+        }
+      }
+    ]
+  },
+  {
+    "term": "believe in",
+    "ipa": "bɪˈliːv ɪn",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To be sure that something exists, or to trust that it is right or good.",
+        "line": "… every time a child says, ‘I don’t | fairies,’ there is a fairy somewhere that falls down dead.",
+        "hint": "The child says that fairies are not real.",
+        "example": "Do you believe in ghosts?",
+        "choices": [
+          "do away with",
+          "land in",
+          "pass up",
+          "give rise to"
+        ],
+        "ref": {
+          "author": "J. M. Barrie",
+          "title": "Peter Pan",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/16/pg16-images.html#:~:text=every%20time%20a%20child%20says%2C%20%E2%80%98I%20don%E2%80%99t%20believe"
+        }
+      }
+    ]
+  },
+  {
+    "term": "usher",
+    "ipa": "ˈʌʃɚ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To show someone where to go, or to lead them there.",
+        "line": "The valet de chambre had received orders to | him in at once.",
+        "hint": "A servant leads the visitor into the room.",
+        "example": "Staff will usher guests to their seats before the show.",
+        "choices": [
+          "interrogate",
+          "seize",
+          "strand",
+          "revoke"
+        ],
+        "ref": {
+          "author": "Alexandre Dumas",
+          "title": "The Count of Monte Cristo",
+          "place": "Volume 4, chapter 86",
+          "url": "https://www.gutenberg.org/cache/epub/1184/pg1184-images.html#:~:text=The%20valet%20de%20chambre%20had%20received%20orders%20to"
+        }
+      }
+    ]
+  },
+  {
+    "term": "pretext",
+    "ipa": "ˈpriːˌtekst",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A false reason given to hide the real one.",
+        "line": "Seizing the first |, she got up, and with her light, resolute step went for her album.",
+        "hint": "Anna needed an excuse to leave the room.",
+        "example": "He called on the pretext of asking about homework, but he really wanted to hear her voice.",
+        "choices": [
+          "remedy",
+          "compromise",
+          "consent",
+          "prescription"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "Anna Karenina",
+          "place": "Part 1, chapter 21 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html#:~:text=Seizing%20the%20first%20pretext%2C%20she%20got%20up%2C%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "rift",
+    "ipa": "rɪft",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A serious disagreement that separates people, or a deep crack.",
+        "line": "The argument over the will caused a | in the family that never healed.",
+        "hint": "The family is no longer close.",
+        "example": "The volcano lies along a rift in the Earth's crust.",
+        "choices": [
+          "cohesion",
+          "compliment",
+          "consent",
+          "surplus"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "name after",
+    "ipa": "ˈneɪm ˌæftɚ",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To give someone or something the same name as another person or thing.",
+        "line": "They decided to | the baby after her grandmother.",
+        "hint": "The baby and the grandmother share it.",
+        "example": "The city was named after its founder.",
+        "choices": [
+          "do away with",
+          "mix up",
+          "explain away",
+          "pass up"
+        ],
+        "form": "name"
+      }
+    ]
+  },
+  {
+    "term": "frantic",
+    "ipa": "ˈfræntɪk",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely worried, or done in a great hurry.",
+        "line": "I was perfectly |,—a reckless witness under the torture,—and would have told them anything.",
+        "hint": "Pip was too upset to think clearly.",
+        "example": "Her parents were frantic when she didn't come home by midnight.",
+        "choices": [
+          "nonchalant",
+          "lethargic",
+          "rational",
+          "gentle"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "place": "Chapter 9",
+          "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html#:~:text=I%20was%20perfectly%20frantic%2C%E2%80%94a%20reckless%20witness%20under%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "mundane",
+    "ipa": "mʌnˈdeɪn",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Ordinary and not interesting.",
+        "line": "Only looking up at the sky did Pierre cease to feel how sordid and humiliating were all | things …",
+        "hint": "These are ordinary, earthly things, unlike the sky.",
+        "example": "A robot now does mundane jobs such as washing the floor.",
+        "choices": [
+          "hilarious",
+          "peculiar",
+          "auspicious",
+          "prophylactic"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 8, chapter 22 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=Only%20looking%20up%20at%20the%20sky%20did%20Pierre"
+        }
+      }
+    ]
+  },
+  {
+    "term": "contemplate",
+    "ipa": "ˈkɑːntəmˌpleɪt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To think about something deeply or for a long time.",
+        "line": "All change is a miracle to |; but it is a miracle which is taking place every instant.",
+        "hint": "Thoreau is inviting you to think deeply.",
+        "example": "He sat by the lake to contemplate his future.",
+        "choices": [
+          "disseminate",
+          "scribble",
+          "revoke",
+          "seize"
+        ],
+        "ref": {
+          "author": "Henry David Thoreau",
+          "title": "Walden",
+          "place": "Economy",
+          "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html#:~:text=All%20change%20is%20a%20miracle%20to%20contemplate%3B%20but"
+        }
+      }
+    ]
+  },
+  {
+    "term": "premise",
+    "ipa": "ˈpremɪs",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An idea that an argument, theory or story is based on.",
+        "line": "The argument fails because its first | is false.",
+        "hint": "A conclusion depends on it.",
+        "example": "The premise of the film is that dogs can talk.",
+        "choices": [
+          "remedy",
+          "surplus",
+          "exodus",
+          "grudge"
+        ]
+      }
+    ],
+    "compare": [
+      "inference"
+    ]
+  },
+  {
+    "term": "youth",
+    "ipa": "juːθ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The time when a person is young, or young people in general.",
+        "line": "| is the smile of the future in the presence of an unknown quantity, which is itself.",
+        "hint": "It is the time of life when most of the future is still ahead.",
+        "example": "In his youth, my grandfather was a boxer.",
+        "choices": [
+          "adversity",
+          "exodus",
+          "upheaval",
+          "surplus"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 1 (The War Between Four Walls), chapter 10 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=Youth%20is%20the%20smile%20of%20the%20future%20in"
+        }
+      }
+    ]
+  },
+  {
+    "term": "drastically",
+    "ipa": "ˈdræstɪkli",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a very big and sudden way.",
+        "line": "We had to cut costs | to save the company.",
+        "hint": "The change was extreme.",
+        "example": "Prices have fallen drastically since January.",
+        "choices": [
+          "seemingly",
+          "inadvertently",
+          "hitherto",
+          "explicitly"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "refrain",
+    "ipa": "rɪˈfreɪn",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To stop yourself from doing something.",
+        "line": "You’ll neither see nor hear anything to frighten you, if you | from prying.",
+        "hint": "You will be safe if you do not pry.",
+        "example": "Please refrain from smoking in the building.",
+        "choices": [
+          "emanate",
+          "conform",
+          "loiter",
+          "wallow"
+        ],
+        "ref": {
+          "author": "Emily Brontë",
+          "title": "Wuthering Heights",
+          "place": "Chapter 34",
+          "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html#:~:text=You%E2%80%99ll%20neither%20see%20nor%20hear%20anything%20to%20frighten"
+        }
+      }
+    ]
+  },
+  {
+    "term": "dire",
+    "ipa": "daɪr",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely serious or terrible.",
+        "line": "I foresee that we may yet involve your master in some | catastrophe.",
+        "hint": "The catastrophe would be terrible.",
+        "example": "The refugees are in dire need of food and water.",
+        "choices": [
+          "nominal",
+          "auspicious",
+          "mundane",
+          "ample"
+        ],
+        "ref": {
+          "author": "Robert Louis Stevenson",
+          "title": "Strange Case of Dr Jekyll and Mr Hyde",
+          "place": "The Last Night",
+          "url": "https://www.gutenberg.org/cache/epub/43/pg43-images.html#:~:text=I%20foresee%20that%20we%20may%20yet%20involve%20your"
+        }
+      }
+    ]
+  },
+  {
+    "term": "facilitate",
+    "ipa": "fəˈsɪləˌteɪt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make something easier.",
+        "line": "Manners aim to | life, to get rid of impediments …",
+        "hint": "Good manners make life easier.",
+        "example": "The new bridge will facilitate trade between the two cities.",
+        "choices": [
+          "preclude",
+          "restrain",
+          "dissuade",
+          "revoke"
+        ],
+        "ref": {
+          "author": "Ralph Waldo Emerson",
+          "title": "Essays",
+          "place": "Essay: Manners",
+          "url": "https://www.gutenberg.org/cache/epub/16643/pg16643-images.html#:~:text=Manners%20aim%20to%20facilitate%20life%2C%20to%20get%20rid"
+        }
+      }
+    ]
+  },
+  {
+    "term": "inference",
+    "ipa": "ˈɪnfɚəns",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A conclusion you reach from evidence, not from being told directly.",
+        "line": "I only quote this as a trivial example of observation and |.",
+        "hint": "First Holmes observes, then he draws a conclusion.",
+        "example": "Her coat was gone, so the inference was that she had already left.",
+        "choices": [
+          "pretext",
+          "remedy",
+          "compliment",
+          "forecast"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "The Boscombe Valley Mystery",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=I%20only%20quote%20this%20as%20a%20trivial%20example"
+        }
+      }
+    ],
+    "compare": [
+      "premise"
+    ]
+  },
+  {
+    "term": "forecast",
+    "ipa": "ˈfɔːrˌkæst",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To say what is likely to happen, using information you have now.",
+        "line": "Economists | slow growth for next year.",
+        "hint": "Weather experts do this too.",
+        "example": "They forecast rain for the weekend.",
+        "choices": [
+          "revoke",
+          "amend",
+          "seize",
+          "parse"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "affine function",
+    "ipa": "əˈfaɪn ˌfʌŋkʃən",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "In mathematics: a linear function plus a constant, such as f(x) = 2x + 3.",
+        "line": "f(x) = 2x + 3 is an |: a linear part plus a constant.",
+        "hint": "Its graph is a straight line that need not pass through the origin.",
+        "example": "An affine function with zero constant term is linear.",
+        "choices": [
+          "specular reflection",
+          "sunk cost fallacy",
+          "apex predator",
+          "buddy system"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "purge",
+    "ipa": "pɝːdʒ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To get rid of people or things that are not wanted.",
+        "line": "We would | the land of these drones, that rob the bee of her honey.",
+        "hint": "The speaker wants to get rid of the drones.",
+        "example": "The dictator tried to purge the army of anyone who disagreed with him.",
+        "choices": [
+          "endorse",
+          "lure",
+          "await",
+          "compliment"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Pericles",
+          "place": "Act 2, scene 1 · A fisherman",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=We%20would%20purge%20the%20land%20of%20these%20drones"
+        }
+      }
+    ]
+  },
+  {
+    "term": "disseminate",
+    "ipa": "dɪˈsemɪneɪt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To spread information or ideas to many people.",
+        "line": "The health ministry used radio to | advice about the virus.",
+        "hint": "Many people received the advice.",
+        "example": "The results were disseminated in a free online journal.",
+        "choices": [
+          "retrieve",
+          "preclude",
+          "revoke",
+          "ascertain"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "restrain",
+    "ipa": "rɪˈstreɪn",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To hold someone back or keep something under control.",
+        "line": "Merciful powers,\n| in me the cursed thoughts that nature\nGives way to in repose!",
+        "hint": "Banquo wants to hold back his dark thoughts.",
+        "example": "It took three officers to restrain the angry man.",
+        "choices": [
+          "amend",
+          "endorse",
+          "await",
+          "parse"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Macbeth",
+          "place": "Act 2, scene 1 · Banquo",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Merciful%20powers"
+        }
+      }
+    ]
+  },
+  {
+    "term": "adherent",
+    "ipa": "ədˈhɪrənt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who supports a particular idea, leader or religion.",
+        "line": "The gentleman with the gray whiskers was obviously an inveterate | of serfdom …",
+        "hint": "He supports the old system.",
+        "example": "Buddhism has about half a billion adherents; each adherent follows its teachings in their own way.",
+        "choices": [
+          "misdemeanor",
+          "affiliation",
+          "peasant",
+          "underdog"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "Anna Karenina",
+          "place": "Part 3, chapter 26 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html#:~:text=The%20gentleman%20with%20the%20gray%20whiskers%20was%20obviously"
+        }
+      }
+    ]
+  },
+  {
+    "term": "favor",
+    "ipa": "ˈfeɪvɚ",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Something helpful that you do for someone.",
+        "line": "Could you do me a | and hold the door?",
+        "hint": "You “do” someone one of these.",
+        "example": "I owe you a favor. (The British spelling is “favour”.)",
+        "choices": [
+          "grudge",
+          "consent",
+          "pretext",
+          "premise"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "intermittent",
+    "ipa": "ˌɪntɚˈmɪtənt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Stopping and starting again, not continuous.",
+        "line": "Outside and very near was an |, metallic rattle.",
+        "hint": "The noise kept stopping and starting.",
+        "example": "Expect intermittent rain today, with dry spells in between.",
+        "choices": [
+          "immutable",
+          "cumulative",
+          "seamless",
+          "incipient"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The War of the Worlds",
+          "place": "Book 2, chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/36/pg36-images.html#:~:text=Outside%20and%20very%20near%20was%20an%20intermittent%2C%20metallic"
+        }
+      }
+    ]
+  },
+  {
+    "term": "bearing",
+    "ipa": "ˈberɪŋ",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Relevance or influence, in the expression “have a ___ on”.",
+        "line": "What you wear has no | on your grade.",
+        "hint": "It does not affect the grade.",
+        "example": "The new evidence has a direct bearing on the case.",
+        "choices": [
+          "premise",
+          "affiliation",
+          "remedy",
+          "surplus"
+        ]
+      },
+      {
+        "pos": "noun",
+        "meaning": "The way a person stands, moves and behaves.",
+        "line": "Even in old age, the general had a proud, upright |.",
+        "hint": "It describes how he stood and moved.",
+        "example": "Her calm bearing impressed everyone.",
+        "choices": [
+          "favor",
+          "grudge",
+          "groove",
+          "premise"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "worldview",
+    "ipa": "ˈwɝːldˌvjuː",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person's general way of understanding life and the world.",
+        "line": "Living abroad for five years completely changed her |.",
+        "hint": "It is how you see life.",
+        "example": "Science and religion both shape our worldview.",
+        "choices": [
+          "prescription",
+          "surplus",
+          "bearing",
+          "misdemeanor"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "upheaval",
+    "ipa": "ʌpˈhiːvəl",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A big change that causes confusion and trouble.",
+        "line": "Jean Valjean at that very moment was the prey of a terrible |.",
+        "hint": "Everything inside him was in confusion.",
+        "example": "Moving to a new country with three children was a huge upheaval.",
+        "choices": [
+          "cohesion",
+          "compliment",
+          "remedy",
+          "inference"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 15 (The Rue de l’Homme Armé), chapter 1 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=Jean%20Valjean%20at%20that%20very%20moment%20was%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "concessive",
+    "ipa": "kənˈsesɪv",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "In grammar: expressing a contrast that does not stop the main point, as “although” does.",
+        "line": "“Although it was raining, we went out” begins with a | clause.",
+        "hint": "“Although” and “even though” introduce this type of clause.",
+        "example": "“Despite” is a concessive preposition.",
+        "choices": [
+          "rational",
+          "cumulative",
+          "imperative",
+          "posterior"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "conjunction",
+    "ipa": "kənˈdʒʌŋkʃən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A combination, in the expression “in ___ with”.",
+        "line": "These things, in | with the wild work we have in hand, help to unnerve a man.",
+        "hint": "Together, the two things upset him.",
+        "example": "The app is meant to be used in conjunction with the textbook.",
+        "choices": [
+          "compromise",
+          "deployment",
+          "favor",
+          "bearing"
+        ],
+        "ref": {
+          "author": "Bram Stoker",
+          "title": "Dracula",
+          "place": "Chapter 19",
+          "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html#:~:text=These%20things%2C%20in%20conjunction%20with%20the%20wild%20work"
+        }
+      },
+      {
+        "pos": "noun",
+        "meaning": "A word such as “and”, “but” or “because” that joins parts of a sentence.",
+        "line": "In “tired but happy”, the word “but” is a |.",
+        "hint": "It joins words or clauses.",
+        "example": "Start the second clause with a conjunction.",
+        "choices": [
+          "inference",
+          "premise",
+          "designator",
+          "transliteration"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "shed",
+    "ipa": "ʃed",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To lose or drop something naturally, or to get rid of it.",
+        "line": "If you have tears, prepare to | them now.",
+        "hint": "Mark Antony expects the crowd to cry.",
+        "example": "Many trees shed their leaves in autumn.",
+        "choices": [
+          "retrieve",
+          "brew",
+          "seize",
+          "incur"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Julius Caesar",
+          "place": "Act 3, scene 2 · Mark Antony",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=If%20you%20have%20tears%2C%20prepare%20to%20shed%20them"
+        }
+      }
+    ]
+  },
+  {
+    "term": "surplus",
+    "ipa": "ˈsɝːpləs",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An amount that is more than what is needed.",
+        "line": "“If they would rather die,” said Scrooge, “they had better do it, and decrease the | population.”",
+        "hint": "Scrooge coldly says that there are too many people.",
+        "example": "The farm grew more corn than it could use and sold the surplus.",
+        "choices": [
+          "deficiency",
+          "remedy",
+          "exodus",
+          "bargain"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Christmas Carol",
+          "place": "Stave 1",
+          "url": "https://www.gutenberg.org/cache/epub/46/pg46-images.html#:~:text=%E2%80%9CIf%20they%20would%20rather%20die%2C%E2%80%9D%20said%20Scrooge%2C%20%E2%80%9Cthey"
+        }
+      }
+    ]
+  },
+  {
+    "term": "stampede",
+    "ipa": "stæmˈpiːd",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A sudden rush of frightened animals or people.",
+        "line": "Of course there was a general |; and for several minutes everybody seemed to lose their wits …",
+        "hint": "Everyone ran at the same time.",
+        "example": "When someone shouted “Fire!”, there was a stampede toward the exits.",
+        "choices": [
+          "compromise",
+          "demarcation",
+          "affiliation",
+          "skit"
+        ],
+        "ref": {
+          "author": "Louisa May Alcott",
+          "title": "Little Women",
+          "place": "Chapter 22",
+          "url": "https://www.gutenberg.org/cache/epub/37106/pg37106-images.html#:~:text=Of%20course%20there%20was%20a%20general%20stampede%3B%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "incorporate",
+    "ipa": "ɪnˈkɔːrpəreɪt",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To include something as part of something larger.",
+        "line": "No possible way for him to digest that jack-knife, and fully | it into his general bodily system.",
+        "hint": "The knife cannot become part of his body.",
+        "example": "The designer will incorporate your suggestions into the final plan.",
+        "choices": [
+          "preclude",
+          "purge",
+          "relinquish",
+          "refrain"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 100",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=No%20possible%20way%20for%20him%20to%20digest%20that"
+        }
+      }
+    ]
+  },
+  {
+    "term": "seamless",
+    "ipa": "ˈsiːmləs",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "So smooth that you do not notice any breaks or problems.",
+        "line": "… so that fact and fancy, half-way meeting, interpenetrate, and form one | whole.",
+        "hint": "You cannot see where fact ends and fancy begins.",
+        "example": "The move to the new system was seamless; no customer noticed a thing.",
+        "choices": [
+          "frayed",
+          "intermittent",
+          "contrived",
+          "sluggish"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 114",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=so%20that%20fact%20and%20fancy%2C%20half%2Dway%20meeting%2C%20interpenetrate"
+        }
+      }
+    ]
+  },
+  {
+    "term": "imperative",
+    "ipa": "ɪmˈperətɪv",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely important or urgent.",
+        "line": "It became | to lance the flying whale, or be content to lose him.",
+        "hint": "They had to act at once.",
+        "example": "It is imperative that you take this medicine every day.",
+        "choices": [
+          "futile",
+          "nominal",
+          "contingent",
+          "mundane"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 84",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=It%20became%20imperative%20to%20lance%20the%20flying%20whale"
+        }
+      }
+    ]
+  },
+  {
+    "term": "rational",
+    "ipa": "ˈræʃənəl",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Based on clear thinking and reason, not on emotion.",
+        "line": "Surely there must be some | explanation of all these mysterious things.",
+        "hint": "The speaker wants an explanation based on reason.",
+        "example": "Fear makes it hard to reach a rational decision.",
+        "choices": [
+          "frantic",
+          "peculiar",
+          "contrived",
+          "ambiguous"
+        ],
+        "ref": {
+          "author": "Bram Stoker",
+          "title": "Dracula",
+          "place": "Chapter 15",
+          "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html#:~:text=Surely%20there%20must%20be%20some%20rational%20explanation%20of"
+        }
+      }
+    ]
+  },
+  {
+    "term": "bring about",
+    "ipa": "ˌbrɪŋ əˈbaʊt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To make something happen.",
+        "line": "… if you have been endeavouring for the last four years to | this marriage.",
+        "hint": "Emma claims that she made the marriage happen.",
+        "example": "Only new laws will bring about real change.",
+        "choices": [
+          "pass up",
+          "bottle up",
+          "peel off",
+          "explain away"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Emma",
+          "place": "Volume 1, chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/158/pg158-images.html#:~:text=if%20you%20have%20been%20endeavouring%20for%20the%20last"
+        }
+      }
+    ]
+  },
+  {
+    "term": "cohesion",
+    "ipa": "koʊˈhiːʒən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The state of sticking together or being united; in writing, the links between sentences.",
+        "line": "Eating meals together improves the | of a team.",
+        "hint": "The team becomes more united.",
+        "example": "Linking words such as “however” give a text cohesion.",
+        "choices": [
+          "rift",
+          "concealment",
+          "demarcation",
+          "upheaval"
+        ]
+      }
+    ],
+    "compare": [
+      "coherence"
+    ]
+  },
+  {
+    "term": "coherence",
+    "ipa": "koʊˈhɪrəns",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The quality of being logical, clear and easy to follow.",
+        "line": "The murmur trembled on the verge of |, sank down, mounted excitedly, and then ceased altogether.",
+        "hint": "The words were almost clear enough to understand.",
+        "example": "The essay lacks coherence: the paragraphs don't connect into one argument.",
+        "choices": [
+          "concealment",
+          "deterrence",
+          "adversity",
+          "compassion"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=The%20murmur%20trembled%20on%20the%20verge%20of%20coherence"
+        }
+      }
+    ],
+    "compare": [
+      "cohesion"
+    ]
+  },
+  {
+    "term": "call into question",
+    "ipa": "ˌkɔːl ˌɪntə ˈkwestʃən",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb phrase",
+        "meaning": "To make people doubt something.",
+        "line": "The new evidence may | the results of the earlier study.",
+        "hint": "People are less sure than before.",
+        "example": "The scandal called his honesty into question.",
+        "choices": [
+          "do away with",
+          "give rise to",
+          "run the risk of",
+          "believe in"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "necessitate",
+    "ipa": "nəˈsesəˌteɪt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make something necessary.",
+        "line": "Joe threw his eye over them, and pronounced that the job would | the lighting of his forge fire …",
+        "hint": "Without the fire, the job could not be done.",
+        "example": "A broken water pipe may necessitate closing the road for repairs.",
+        "choices": [
+          "preclude",
+          "refrain",
+          "dissuade",
+          "contemplate"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "place": "Chapter 5",
+          "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html#:~:text=Joe%20threw%20his%20eye%20over%20them%2C%20and%20pronounced"
+        }
+      }
+    ],
+    "compare": [
+      "preclude"
+    ]
+  },
+  {
+    "term": "have to do with",
+    "ipa": "ˌhæv tə ˈduː wɪð",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb phrase",
+        "meaning": "To be connected with something.",
+        "line": "I really don’t know what you | the matter.",
+        "hint": "The speaker sees no connection.",
+        "example": "Your headaches may have to do with a lack of sleep.",
+        "choices": [
+          "do away with",
+          "run the risk of",
+          "give rise to",
+          "call into question"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Tale of Two Cities",
+          "place": "Book 2, chapter 4",
+          "url": "https://www.gutenberg.org/cache/epub/98/pg98-images.html#:~:text=I%20really%20don%E2%80%99t%20know%20what%20you%20have%20to"
+        }
+      }
+    ]
+  },
+  {
+    "term": "optimal",
+    "ipa": "ˈɑːptəməl",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "The best or most suitable possible.",
+        "line": "The | temperature for growing tomatoes is about 25 °C.",
+        "hint": "Nothing else works better.",
+        "example": "We need to find the optimal balance between speed and cost.",
+        "choices": [
+          "adverse",
+          "inadequate",
+          "obsolete",
+          "futile"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "prominent",
+    "ipa": "ˈprɑːmənənt",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Important and well known, or easy to see.",
+        "line": "In this group Hélène, as soon as she had settled in Petersburg with her husband, took a very | place.",
+        "hint": "Everyone in the group knew her.",
+        "example": "She became a prominent lawyer who often appeared on television.",
+        "choices": [
+          "low-key",
+          "incipient",
+          "mundane",
+          "obsolete"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 6, chapter 9 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=In%20this%20group%20H%C3%A9l%C3%A8ne%2C%20as%20soon%20as%20she"
+        }
+      }
+    ]
+  },
+  {
+    "term": "incentivize",
+    "ipa": "ɪnˈsentɪvaɪz",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To encourage someone to do something by offering a reward.",
+        "line": "Cities | people to cycle by offering cheap bike rentals.",
+        "hint": "The reward makes people act.",
+        "example": "The bonus is meant to incentivize the sales team.",
+        "choices": [
+          "restrain",
+          "interrogate",
+          "dissuade",
+          "preclude"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "attentive",
+    "ipa": "əˈtentɪv",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Listening or watching carefully, or taking good care of someone.",
+        "line": "Leaning over in his hammock, Queequeg long regarded the coffin with an | eye.",
+        "hint": "He studied it carefully.",
+        "example": "An attentive waiter noticed my empty glass right away.",
+        "choices": [
+          "nonchalant",
+          "narcissistic",
+          "lethargic",
+          "churlish"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 110",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=Leaning%20over%20in%20his%20hammock%2C%20Queequeg%20long%20regarded"
+        }
+      }
+    ],
+    "compare": [
+      "attentiveness"
+    ]
+  },
+  {
+    "term": "attentiveness",
+    "ipa": "əˈtentɪvnəs",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The quality of paying close attention.",
+        "line": "The hotel is famous for the | of its staff.",
+        "hint": "The staff notice what guests need.",
+        "example": "Reading aloud improves children's attentiveness.",
+        "choices": [
+          "hypocrisy",
+          "concealment",
+          "infatuation",
+          "deterrence"
+        ]
+      }
+    ],
+    "compare": [
+      "attentive"
+    ]
+  },
+  {
+    "term": "lose",
+    "ipa": "luːz",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To no longer have something, or to fail to win.",
+        "line": "Our doubts are traitors,\nAnd make us | the good we oft might win\nBy fearing to attempt.",
+        "hint": "It is the opposite of “win”.",
+        "example": "Write it down so you don't lose my address.",
+        "choices": [
+          "loose",
+          "shed",
+          "relinquish",
+          "retrieve"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Measure for Measure",
+          "place": "Act 1, scene 4 · Lucio",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Our%20doubts%20are%20traitors"
+        }
+      }
+    ],
+    "compare": [
+      "loose"
+    ]
+  },
+  {
+    "term": "loose",
+    "ipa": "luːs",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not tight or not firmly fixed.",
+        "line": "My appearance, with my arm bandaged and my coat | over my shoulders, favoured my object.",
+        "hint": "The coat was not fastened.",
+        "example": "My shoelace came loose, and I almost tripped.",
+        "choices": [
+          "lose",
+          "coarse",
+          "frayed",
+          "permeable"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "Great Expectations",
+          "place": "Chapter 51",
+          "url": "https://www.gutenberg.org/cache/epub/1400/pg1400-images.html#:~:text=My%20appearance%2C%20with%20my%20arm%20bandaged%20and%20my"
+        }
+      }
+    ],
+    "compare": [
+      "lose"
+    ]
+  },
+  {
+    "term": "notably",
+    "ipa": "ˈnoʊtəbli",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Especially; used to introduce an important example.",
+        "line": "Certain minor facts were added to the Iping story, | the cutting of the village telegraph-wire.",
+        "hint": "It introduces the most important example.",
+        "example": "Several countries, notably Norway and Iceland, rely on clean energy.",
+        "choices": [
+          "inadvertently",
+          "seemingly",
+          "hitherto",
+          "drastically"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The Invisible Man",
+          "place": "Chapter 18",
+          "url": "https://www.gutenberg.org/cache/epub/5230/pg5230-images.html#:~:text=Certain%20minor%20facts%20were%20added%20to%20the%20Iping"
+        }
+      }
+    ]
+  },
+  {
+    "term": "endorse",
+    "ipa": "enˈdɔːrs",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To say publicly that you support a person, idea or product.",
+        "line": "We not only grant that claim, but we welcome it and strongly | it.",
+        "hint": "The speaker supports the claim in public.",
+        "example": "The newspaper decided to endorse the mayor in the election.",
+        "choices": [
+          "dissuade",
+          "purge",
+          "interrogate",
+          "await"
+        ],
+        "ref": {
+          "author": "Mark Twain",
+          "title": "Pudd’nhead Wilson",
+          "place": "Chapter 21",
+          "url": "https://www.gutenberg.org/cache/epub/102/pg102-images.html#:~:text=We%20not%20only%20grant%20that%20claim%2C%20but%20we"
+        }
+      }
+    ]
+  },
+  {
+    "term": "take effect",
+    "ipa": "ˌteɪk ɪˈfekt",
+    "art": "meadow",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "verb phrase",
+        "meaning": "To start to work or to be applied.",
+        "line": "The rapidity with which such a poison would | would also, from his point of view, be an advantage.",
+        "hint": "The poison would start to work quickly.",
+        "example": "The new law will take effect on January 1.",
+        "choices": [
+          "call into question",
+          "bring about",
+          "pass up",
+          "run the risk of"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "The Adventure of the Speckled Band",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=The%20rapidity%20with%20which%20such%20a%20poison%20would"
+        }
+      }
+    ]
+  },
+  {
+    "term": "transliteration",
+    "ipa": "trænzˌlɪtəˈreɪʃən",
+    "art": "petersburg",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Writing the words of one language in the letters of another alphabet.",
+        "line": "“Moskva” is a | of the Russian name “Москва” into Latin letters.",
+        "hint": "The letters change, not the language.",
+        "example": "The song book gives a transliteration for singers who can't read Hebrew.",
+        "choices": [
+          "conjunction",
+          "inference",
+          "demarcation",
+          "forecast"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "reactionary",
+    "ipa": "riˈækʃəˌneri",
+    "art": "observatory",
+    "batch": 2,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Strongly opposed to social or political change.",
+        "line": "The | party wanted to bring back the laws of the last century.",
+        "hint": "They want to return to the past.",
+        "example": "His reactionary views shocked the younger voters.",
+        "choices": [
+          "receptive",
+          "versatile",
+          "contingent",
+          "ambiguous"
+        ]
+      }
+    ]
   }
 ]
