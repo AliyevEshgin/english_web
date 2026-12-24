@@ -1,7 +1,7 @@
 // Optional login. Progress is always saved in this browser first, then copied
 // to one Firestore document that only the signed-in account can read.
 const accountKey='folio.account.v1',baseKey='folio.synced.v1';
-let account=null,shared={},syncing=false,syncAgain=false,syncTimer,token=null,syncStatus='idle',syncedAt=null;
+let account=null,shared={},syncing=false,syncAgain=false,syncTimer,token=null,syncStatus='idle',syncedAt=null,syncProblem=null;
 class SyncError extends Error{constructor(code){super(code);this.code=code}}
 
 function loadAccount(){
@@ -31,7 +31,7 @@ const authUrl=action=>`https://identitytoolkit.googleapis.com/v1/accounts:${acti
 async function logIn(email,password){
   const r=await post(authUrl('signInWithPassword'),{email,password,returnSecureToken:true});
   if(!r.ok)throw new SyncError(r.code);
-  if(account?.uid!==r.body.localId)shared={};
+  if(account?.uid!==r.body.localId){shared={};forgetQuestions()}
   account={email:r.body.email,uid:r.body.localId,refresh:r.body.refreshToken};
   token={value:r.body.idToken,until:Date.now()+(Number(r.body.expiresIn)-120)*1000};
   syncStatus='idle';storeAccount();
@@ -45,7 +45,7 @@ async function freshToken(){
   return token.value;
 }
 function logOut(){
-  account=null;token=null;shared={};syncStatus='idle';syncedAt=null;clearTimeout(syncTimer);storeAccount();
+  account=null;token=null;shared={};syncStatus='idle';syncedAt=null;clearTimeout(syncTimer);storeAccount();forgetQuestions();
 }
 
 const firestore='https://firestore.googleapis.com/v1/';
@@ -127,10 +127,11 @@ async function syncNow(){
   }catch(e){
     if(!current())return;
     console.warn('Folio sync:',e.code||e.message);
+    syncProblem=e.code;
     if(e.code==='EXPIRED'){account.refresh=null;token=null;storeAccount();syncStatus='expired'}
     else{syncStatus=e.code==='OFFLINE'?'offline':'failed';syncAgain=false;queueSync(60000)}
   }finally{
-    syncing=false;showSync();
+    syncing=false;showSync();checkQuestions();
     if(syncAgain)queueSync();
   }
 }
@@ -139,7 +140,7 @@ function refreshView(){
   if(field==='search')updateList();
   else if(field==='findTest')updateTests();
   else{
-    if(testView.id&&!getRun(testIndex.get(testView.id)))testView.id=null;
+    if(testView.id&&!(testIndex.has(testView.id)&&getRun(testIndex.get(testView.id))))testView.id=null;
     render(false);
   }
 }
@@ -153,12 +154,14 @@ function showSync(){
 }
 const syncDetail=()=>syncStatus==='saved'?'Last saved at '+syncedAt.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+'.':
   syncStatus==='offline'?'You are offline. New answers are kept in this browser and sync when you reconnect.':
+  syncStatus==='failed'&&syncProblem==='PERMISSION_DENIED'?'Your Firebase rules do not allow Folio to save yet. Publish the text in firestore.rules. New answers are kept in this browser.':
   syncStatus==='failed'?'Your account could not be reached. New answers are kept in this browser, and Folio will try again.':syncText();
 const whereSaved=()=>account?.refresh?'Your progress is saved to your account and in this browser.':'Your progress is stored in this browser.';
 function accountDialog(){
   if(account?.refresh){
     pop('Your account',`<div class="prose"><p>Logged in as <b>${esc(account.email)}</b>.</p><p id="syncDetail" role="status">${esc(syncDetail())}</p>
-      <p class="small muted">Logging out keeps a copy of your progress in this browser.</p>
+      ${questionsDetail()?`<p id="questionsDetail">${esc(questionsDetail())}</p>`:''}
+      <p class="small muted">${syncStatus==='saved'?'Logging out keeps a copy of your progress in this browser.':'Some answers may not be in your account yet. Wait for “Saved to your account” before you log out.'}</p>
       <div class="actions"><button class="outline" data-do="logout">Log out</button></div></div>`);
     return;
   }
@@ -205,6 +208,8 @@ window.addEventListener('online',()=>queueSync(0));
 window.addEventListener('storage',e=>{
   if(!cloud||e.key!==accountKey)return;
   const next=JSON.parse(e.newValue);
-  if(next?.uid!==account?.uid)shared={};
-  account=next;token=null;syncStatus=account&&!account.refresh?'expired':'idle';showSync();queueSync(0);
+  const switched=next?.uid!==account?.uid;
+  account=next;
+  if(switched){shared={};forgetQuestions();render(false)}
+  token=null;syncStatus=account&&!account.refresh?'expired':'idle';showSync();queueSync(0);
 });
