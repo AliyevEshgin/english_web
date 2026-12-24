@@ -22,11 +22,24 @@ Use the letter keys for the choices shown, or number keys 1–9 and 0 for the te
 | Private question bank and file inventory | [private/imported.json](private/imported.json) |
 | Original folder used for PDF links | [private/pdf-folder.txt](private/pdf-folder.txt) |
 | Standalone web edition | [Web/index.html](../Web/index.html) |
-| Personal additions, bookmarks, answers and progress | Browser storage on the device where you study |
+| Login settings and access rules | [data/account.json](data/account.json), [firestore.rules](firestore.rules) |
+| Personal additions, bookmarks, answers and progress | Browser storage on the device where you study, and your account when you are logged in |
 
-The local file and the website have separate storage. Each visitor starts with their own study history. There is no account or automatic synchronization. Local file storage can depend on the browser and the full file path. Open the same file in the same browser to continue.
+The local file and the website have separate storage. Each visitor starts with their own study history. Logging in to the same account in both keeps them in step. Local file storage can depend on the browser and the full file path. Open the same file in the same browser to continue.
 
 **Back up your work** through **Progress → Back up data → Export backup**. Save the downloaded JSON somewhere private. Use **Restore backup** in the same menu to transfer your words and scores. Restoring replaces the current progress. Tests absent from the destination edition are skipped, so keep your original laptop backup.
+
+## Login and saved progress
+
+Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers and scores. It never stores the test questions.
+
+The login uses a free Firebase project. To set it up:
+
+1. In the Firebase console, enable **Email/Password** under **Authentication** and add yourself under **Users**. Folio has no sign-up form.
+2. Create a Firestore database in production mode and publish [firestore.rules](firestore.rules) as its rules.
+3. Register a web app under **Project settings**, copy its `apiKey` and `projectId` into [data/account.json](data/account.json), and rebuild. These values identify the project and are not secrets. Never put a password in this folder.
+
+With empty values in `data/account.json`, the login is hidden and progress stays in the browser.
 
 ## Personal PDF library
 

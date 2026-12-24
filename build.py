@@ -19,6 +19,15 @@ def js(value):
 def asset(name):
     return b64encode((root/'assets'/name).read_bytes()).decode('ascii')
 
+def account_settings():
+    # These two values identify the Firebase project and are not secrets.
+    # Access is controlled by the password and firestore.rules.
+    s=load('data/account.json')
+    if not s['apiKey'] and not s['projectId']:
+        return None
+    assert re.fullmatch(r'[\w-]+',s['apiKey']) and re.fullmatch(r'[a-z][a-z0-9-]+',s['projectId']), 'Check data/account.json'
+    return {'apiKey':s['apiKey'],'projectId':s['projectId']}
+
 def title(s):
     s=re.sub(r' - Quiz \(Online Exercise With Answers\)| - ESL Vocabulary Exercises| - Online Exercises','',s,flags=re.I)
     s=re.sub(r'Test Exercises - Multiple Choice Questions With Answers - Advanced Level','· Advanced',s,flags=re.I)
@@ -57,8 +66,8 @@ def make(public):
     for w in bank:
         for s in w['senses']:
             assert s['line'].count('|')==1 and len(set([w['term']]+s['choices']))==5
-    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\n'
-    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','quiz','library','test-runner','events'])
+    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst cloud='+js(account_settings())+';\n'
+    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','quiz','library','test-runner','merge','account','events'])
     css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests'])
     page=read('app/page.html').replace('/*style*/',css).replace('/*app*/',app)
     page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt')]))

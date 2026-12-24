@@ -51,7 +51,7 @@ function testPage(t){
         <div class="row choiceActions"><span class="muted small">${q.choices.length} choices</span><button class="textBtn" data-testdo="skip">Skip question</button></div>
       </section>`}
     </div>
-    <p class="small muted testHint">${answered?'Press Enter to continue':'Press A–'+abcs[q.choices.length-1]+' to answer'} · Progress saves in this browser.</p>`;
+    <p class="small muted testHint">${answered?'Press Enter to continue':'Press A–'+abcs[q.choices.length-1]+' to answer'} · ${whereSaved()}</p>`;
 }
 function testResults(t,r){
   const good=score(t,r),wrong=t.questions.length-good;
