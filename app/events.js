@@ -101,13 +101,14 @@ function about(){
     <p>Phrasal verbs are grouped by their main verb, such as get, take and look. The answer choices show the basic form, so “take over” can appear as “took over” in the sentence.</p>
     <p>New and missed words come up more often. After a correct answer, words with more than one meaning rotate to the next one. Many words also have several sentences, and practice moves to another one each time. Missed and skipped meanings stay in review.</p>
     <h3>Quick replies</h3><p>Someone asks an everyday question and you answer in one natural sentence. Folio checks the length and a few common slips, then shows two other replies. It cannot judge meaning, so it gives no mark.</p>
+    <h3>Meanings of the answers</h3><p>Right-click an answer to see its meaning under it, or press and hold it on a phone. Do the same again to close it. Looking up a meaning does not choose the answer or change your score, but it can give the answer away. Meanings come from Folio’s word lists and, for other words, from the WordNet dictionary, which may show a different sense from the one in the question. For verb forms, you see the tense and the main verb.</p>
     <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
     <p>Published passages link to their sources after you answer and in the word bank. Ellipses show omissions. Line breaks and quotation marks may vary by edition. Other practice sentences are labeled as examples.</p>
     <h3>Test library</h3><p>${localEdition?'The imported tests are for personal study. They use the printed answer keys from English Tests Online. Open an original PDF to check a question.':'Folio tests include explanations. '+(hasImported()?'The tests under My PDFs are your private copy. Only your account can open them.':'External test links open English Tests Online, where their own terms apply.')}</p>
     <h3>Your data</h3><p>${cloud?'Personal words and scores stay in this browser. Log in to also save them to your account and continue on another device.':'Personal words and scores stay in this browser. There is no account or automatic syncing between devices.'} Use Progress to export a backup before switching browsers or clearing site data.</p>
     <details><summary>Illustration credits</summary><p>Made with the built-in ImageGen tool. The following prompts produced the three illustrations.</p>${prompts.map(p=>`<p class="small">${esc(p)}</p>`).join('')}</details>
-    <details><summary>Font and pronunciation licenses</summary>${licenses.map(l=>`<pre>${esc(l)}</pre>`).join('')}</details>
+    <details><summary>Font, pronunciation and dictionary licenses</summary>${licenses.map(l=>`<pre>${esc(l)}</pre>`).join('')}</details>
   </div>`);
 }
 function backup(){
@@ -226,7 +227,7 @@ document.addEventListener('click',e=>{
       break;
     case 'add':addForm();return;
     case 'about':about();return;
-    case 'keys':pop('Keyboard shortcuts','<div class="prose"><p><b>A–E or 1–5</b> &nbsp; Choose an answer</p><p><b>H</b> &nbsp; Show or hide a hint</p><p><b>Enter</b> &nbsp; Continue after answering</p><p><b>Esc</b> &nbsp; Close this window</p></div>');return;
+    case 'keys':pop('Keyboard shortcuts','<div class="prose"><p><b>A–E or 1–5</b> &nbsp; Choose an answer</p><p><b>H</b> &nbsp; Show or hide a hint</p><p><b>Right-click</b>, or <b>Shift+F10</b> on a selected answer &nbsp; Show or hide its meaning</p><p><b>Enter</b> &nbsp; Continue after answering</p><p><b>Esc</b> &nbsp; Close this window</p></div>');return;
     case 'backup':backup();return;
     case 'download':download();return;
     case 'import':$('#upload').click();return;

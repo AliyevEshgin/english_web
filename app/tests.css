@@ -123,3 +123,16 @@
 .copyBar p{flex:1 1 260px;margin:0;font-size:15px;color:#52665b}
 
 .mineMark{display:inline-block;margin-right:7px;color:#b34e27;vertical-align:-2px}
+
+/* Meaning of an answer, opened with a right-click or a long press */
+.defineTip{margin:-12px 0 14px;font-size:14px;color:var(--muted)}
+.forTouch{display:none}
+@media(hover:none){.forMouse{display:none}.forTouch{display:inline}.option{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}}
+.option.defined{border-color:#679a85}
+.meaningBox{grid-column:1/-1;margin-top:-4px;padding:12px 16px;border-radius:12px;background:#f7eedb;color:#4f3d22;font-size:15px;line-height:1.42;overflow-wrap:anywhere;max-height:250px;overflow-y:auto;scrollbar-width:thin}
+.meaningBox p+p{margin-top:5px}
+.meaningBox i{color:#8a5a2b}
+.meaningBox b{display:block;font-weight:680}
+.meaningBox small{display:block;font-size:14px;color:#75603f}
+.meaningEntry+.meaningEntry{margin-top:10px;padding-top:10px;border-top:1px solid #e6d6b4}
+@media(max-width:800px),(max-height:780px){.defineTip{margin:-8px 0 9px;font-size:13px}}

@@ -30,7 +30,8 @@ function choices(q){
   const s=sentence(byTerm(q.term).senses[q.si],q.li),ctx=state.mode==='context';
   return `<section class="question" aria-labelledby="choose">
     <h2 id="choose">${ctx?'Choose the missing word':'Which word fits this definition?'}</h2>
-    <div class="answers">${q.choices.map((term,i)=>`<button class="option" data-choice="${i}" aria-keyshortcuts="${letters[i]}"><span class="key">${letters[i]}</span>${esc(term)}<span class="arrow">${icon('arrow')}</span></button>`).join('')}</div>
+    ${defineTip}
+    <div class="answers">${q.choices.map((term,i)=>`<button class="option" data-choice="${i}" data-define="${esc(term)}" aria-keyshortcuts="${letters[i]}"><span class="key">${letters[i]}</span>${esc(term)}<span class="arrow">${icon('arrow')}</span></button>`).join('')}</div>
     <div class="row choiceActions">
       <button class="textBtn hintBtn" data-do="hint" aria-expanded="${q.hint}">${icon('light',19)}${q.hint?'Hide hint':'Show hint'}</button>
       <button class="textBtn" data-do="skip" title="Reveal the answer and add this word to review">Skip ${icon('arrow',18)}</button>
