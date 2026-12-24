@@ -33,7 +33,7 @@ The local file and the website have separate storage. Each visitor starts with t
 
 **Back up your work** through **Progress → Back up data → Export backup**. Save the downloaded JSON somewhere private. Use **Restore backup** in the same menu to transfer your words and scores. Restoring replaces the current progress. Tests absent from the destination edition are skipped, so keep your original laptop backup.
 
-**Progress → Over time** graphs the questions you have answered and your accuracy from your first visit until now. It counts practice and the test library, including skips. Accuracy covers the latest 20 answers at each moment, so 20 correct in a row reaches 100%. Change `accuracyWindow` in `app/history.js` to use another number. Answers from before the graph was added have no saved times and are left out.
+**Progress → Over time** graphs the questions you have answered and your accuracy from your first visit until now. It counts practice and the test library, including skips. Accuracy covers the latest 20 answers at each moment, so 20 correct in a row reaches 100%. The question count has a normal and a logarithmic scale. Change `accuracyWindow` in `app/history.js` to use another number. Answers from before the graph was added have no saved times and are left out.
 
 ## Login and saved progress
 

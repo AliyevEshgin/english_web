@@ -57,6 +57,10 @@ function answerTimeline(h){
 const dateText=(t,options)=>new Date(t).toLocaleString('en-GB',options);
 const dayOnly={day:'numeric',month:'short'},timeOnly={hour:'2-digit',minute:'2-digit'};
 const percent=x=>Math.round(x*100)+'%';
+// The scale of the question count is a display choice, kept in this browser.
+const scaleKey='folio.scale';
+let logScale=false;
+try{logScale=localStorage.getItem(scaleKey)==='log'}catch{/* Storage is blocked, so start with the normal scale. */}
 function historyPanel(){
   const h=state.history,points=answerTimeline(h),days=[];
   let nextDay=0;
@@ -69,7 +73,9 @@ function historyPanel(){
   }
   const rows=days.reverse().map(d=>`<tr><th scope="row">${d.name}</th><td>${fmt(d.seen)}</td><td>${fmt(d.correct)}</td><td>${percent(d.correct/d.seen)}</td></tr>`).join('');
   return `<h2 class="sectionTitle">Over time</h2><section class="panel history">
-    ${points.length?`<div id="historyChart"></div>
+    ${points.length?`<div class="row scaleBar"><span class="muted small">Scale for questions answered</span><div class="modes" role="group" aria-label="Scale for questions answered">
+      <button data-scale="linear" aria-pressed="${!logScale}">Normal</button><button data-scale="log" aria-pressed="${logScale}" title="Each step up multiplies the count, so early growth is easier to see">Logarithmic</button></div></div>
+    <div id="historyChart"></div>
     <details><summary>Daily totals</summary><div class="dayTable"><table><thead><tr><th scope="col">Day</th><th scope="col">Answered</th><th scope="col">Correct</th><th scope="col">Accuracy that day</th></tr></thead><tbody>${rows}</tbody></table></div></details>`:
     '<div class="empty"><h3>Your graph starts with your next answer</h3><p>It will show how many questions you have answered and your recent accuracy.</p></div>'}
     </section>
@@ -84,9 +90,13 @@ function drawHistory(){
   const now=Math.max(Date.now(),last.t),start=Math.min(state.history.start,now-minuteMs),span=now-start;
   const W=Math.max(260,box.clientWidth),left=48,right=W-10,tall=150,tops=[44,254],H=436;
   const x=t=>left+(t-start)/span*(right-left);
-  const step=[1,2,5].flatMap(n=>Array.from({length:7},(_,k)=>n*10**k)).sort((a,b)=>a-b).find(n=>last.total/n<=4);
-  const most=Math.ceil(last.total/step)*step;
-  const y=[v=>tops[0]+tall*(1-v/most),v=>tops[1]+tall*(1-v)];
+  const round=Array.from({length:7},(_,k)=>[1,2,5].map(n=>n*10**k)).flat();
+  const step=round.find(n=>last.total/n<=4);
+  // A logarithmic scale has no zero, so it starts at 1, the first answer.
+  const most=logScale?round.find(n=>n>=Math.max(10,last.total)):Math.ceil(last.total/step)*step;
+  const marks=logScale?round.filter(n=>n<=most&&(most<=100||Number.isInteger(Math.log10(n)))):Array.from({length:most/step+1},(_,i)=>i*step);
+  const height=v=>logScale?Math.log(v)/Math.log(most):v/most;
+  const y=[v=>tops[0]+tall*(1-height(v)),v=>tops[1]+tall*(1-v)];
   // Values hold until the next answer. Answers that share a pixel become one
   // stroke from the lowest to the highest, so no peak is lost.
   const line=(key,scale,from)=>{
@@ -100,7 +110,7 @@ function drawHistory(){
     flush();
     return d+`H${right}`;
   };
-  const totals=line('total',y[0],`M${left} ${y[0](0)}`),dense=points.length>W*2;
+  const totals=line('total',y[0],logScale?'':`M${left} ${y[0](0)}`),dense=points.length>W*2;
   // With thousands of answers, average each few pixels and shade the range.
   let accuracy='',range='';
   if(dense){
@@ -124,9 +134,9 @@ function drawHistory(){
   const title=(i,name,value)=>`<text class="chartName" x="0" y="${tops[i]-23}">${name}</text><text class="chartValue" x="${right}" y="${tops[i]-21}" text-anchor="end">${value}</text>`;
   const recentName=points.length<accuracyWindow?'Accuracy so far':`Accuracy, latest ${accuracyWindow} answers`;
   box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" tabindex="0" aria-label="${fmt(last.total)} questions answered since ${dateText(start,{...dayOnly,...timeOnly})}. ${recentName} is now ${percent(last.accuracy)}. Use the arrow keys to read each answer.">
-    ${title(0,'Questions answered',fmt(last.total))}${title(1,recentName,percent(last.accuracy))}
-    ${grid(0,Array.from({length:most/step+1},(_,i)=>i*step),fmt)}${grid(1,[0,.5,1],percent)}${ticks}
-    <path class="wash" d="${totals}V${y[0](0)}H${left}Z"/><path class="line totalLine" d="${totals}"/><path class="range" d="${range}"/><path class="line accuracyLine" d="${accuracy}"/>
+    ${title(0,logScale?'Questions answered (log)':'Questions answered',fmt(last.total))}${title(1,recentName,percent(last.accuracy))}
+    ${grid(0,marks,fmt)}${grid(1,[0,.5,1],percent)}${ticks}
+    ${logScale?'':`<path class="wash" d="${totals}V${y[0](0)}H${left}Z"/>`}<path class="line totalLine" d="${totals}"/><path class="range" d="${range}"/><path class="line accuracyLine" d="${accuracy}"/>
     <g class="cursor" visibility="hidden"><line y1="${tops[0]}" y2="${tops[1]+tall}"/><circle class="totalDot" r="5"/><circle class="accuracyDot" r="5"/></g>
     </svg>${dense?'<p class="small muted">The accuracy line is an average, and the shaded area is the full range.</p>':''}<div class="chartTip" role="status" hidden></div>`;
   const svg=$('#historyChart svg'),cursor=svg.querySelector('.cursor'),tip=box.querySelector('.chartTip');
@@ -162,3 +172,11 @@ function drawHistory(){
   });
 }
 window.addEventListener('resize',drawHistory);
+document.addEventListener('click',e=>{
+  const scale=e.target.closest('button')?.dataset.scale;
+  if(!scale)return;
+  logScale=scale==='log';
+  try{localStorage.setItem(scaleKey,scale)}catch{/* The choice lasts until the page closes. */}
+  document.querySelectorAll('[data-scale]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.scale===scale));
+  drawHistory();
+});

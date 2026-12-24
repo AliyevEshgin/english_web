@@ -287,6 +287,7 @@ pre{white-space:pre-wrap;font:13px/1.5 var(--sans)}
 /* Progress graph */
 .history{padding:26px 28px 14px;overflow:visible}
 .history .empty{padding:24px 0 34px}
+.scaleBar{margin-bottom:20px;flex-wrap:wrap}
 #historyChart{position:relative}
 #historyChart svg{display:block;touch-action:pan-y;overflow:visible}
 #historyChart text{font:500 13px/1 var(--sans);fill:var(--muted);font-variant-numeric:tabular-nums}
