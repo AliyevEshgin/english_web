@@ -57,10 +57,12 @@ function answerTimeline(h){
 const dateText=(t,options)=>new Date(t).toLocaleString('en-GB',options);
 const dayOnly={day:'numeric',month:'short'},timeOnly={hour:'2-digit',minute:'2-digit'};
 const percent=x=>Math.round(x*100)+'%';
-// The scale of the question count is a display choice, kept in this browser.
-const scaleKey='folio.scale';
-let logScale=false;
-try{logScale=localStorage.getItem(scaleKey)==='log'}catch{/* Storage is blocked, so start with the normal scale. */}
+// Each axis can be logarithmic, on both charts. The choice is kept in this browser.
+const scaleKeys={y:'folio.scale',x:'folio.scale.x'},logAxis={y:false,x:false};
+try{for(const axis in scaleKeys)logAxis[axis]=localStorage.getItem(scaleKeys[axis])==='log'}catch{/* Storage is blocked, so start with normal scales. */}
+const scaleHelp={y:'Equal steps up multiply the value',x:'Gives recent answers more room and older ones less'};
+const scaleSwitch=axis=>`<div class="scaleSwitch"><span class="muted small">${axis.toUpperCase()} axis</span><div class="modes" role="group" aria-label="Scale of the ${axis} axis">
+  ${[['linear','Normal'],['log','Log']].map(([scale,name])=>`<button data-axis="${axis}" data-scale="${scale}" aria-pressed="${logAxis[axis]===(scale==='log')}"${scale==='log'?` title="${scaleHelp[axis]}"`:''}>${name}</button>`).join('')}</div></div>`;
 function historyPanel(){
   const h=state.history,points=answerTimeline(h),days=[];
   let nextDay=0;
@@ -73,8 +75,7 @@ function historyPanel(){
   }
   const rows=days.reverse().map(d=>`<tr><th scope="row">${d.name}</th><td>${fmt(d.seen)}</td><td>${fmt(d.correct)}</td><td>${percent(d.correct/d.seen)}</td></tr>`).join('');
   return `<h2 class="sectionTitle">Over time</h2><section class="panel history">
-    ${points.length?`<div class="row scaleBar"><span class="muted small">Scale for questions answered</span><div class="modes" role="group" aria-label="Scale for questions answered">
-      <button data-scale="linear" aria-pressed="${!logScale}">Normal</button><button data-scale="log" aria-pressed="${logScale}" title="Each step up multiplies the count, so early growth is easier to see">Logarithmic</button></div></div>
+    ${points.length?`<div class="scaleBar">${scaleSwitch('y')}${scaleSwitch('x')}</div>
     <div id="historyChart"></div>
     <details><summary>Daily totals</summary><div class="dayTable"><table><thead><tr><th scope="col">Day</th><th scope="col">Answered</th><th scope="col">Correct</th><th scope="col">Accuracy that day</th></tr></thead><tbody>${rows}</tbody></table></div></details>`:
     '<div class="empty"><h3>Your graph starts with your next answer</h3><p>It will show how many questions you have answered and your recent accuracy.</p></div>'}
@@ -89,14 +90,25 @@ function drawHistory(){
   const points=answerTimeline(state.history),last=points.at(-1);
   const now=Math.max(Date.now(),last.t),start=Math.min(state.history.start,now-minuteMs),span=now-start;
   const W=Math.max(260,box.clientWidth),left=48,right=W-10,tall=150,tops=[44,254],H=436;
-  const x=t=>left+(t-start)/span*(right-left);
+  // The logarithmic time axis measures back from now, so recent answers get the
+  // most room. Its unit is the time since the last answer, or a minute, so a
+  // long break does not fill the axis with empty space.
+  const unit=Math.min(span,Math.max(minuteMs,now-last.t));
+  const back=age=>Math.log1p(age/unit)/Math.log1p(span/unit);
+  const x=t=>logAxis.x?right-back(now-t)*(right-left):left+(t-start)/span*(right-left);
   const round=Array.from({length:7},(_,k)=>[1,2,5].map(n=>n*10**k)).flat();
   const step=round.find(n=>last.total/n<=4);
   // A logarithmic scale has no zero, so it starts at 1, the first answer.
-  const most=logScale?round.find(n=>n>=Math.max(10,last.total)):Math.ceil(last.total/step)*step;
-  const marks=logScale?round.filter(n=>n<=most&&(most<=100||Number.isInteger(Math.log10(n)))):Array.from({length:most/step+1},(_,i)=>i*step);
-  const height=v=>logScale?Math.log(v)/Math.log(most):v/most;
-  const y=[v=>tops[0]+tall*(1-height(v)),v=>tops[1]+tall*(1-v)];
+  const most=logAxis.y?round.find(n=>n>=Math.max(10,last.total)):Math.ceil(last.total/step)*step;
+  const marks=logAxis.y?round.filter(n=>n<=most&&(most<=100||Number.isInteger(Math.log10(n)))):Array.from({length:most/step+1},(_,i)=>i*step);
+  const height=v=>logAxis.y?Math.log(v)/Math.log(most):v/most;
+  // Logarithmic accuracy starts just below the lowest value so far. Zero has no
+  // place on that scale, so once it occurs it gets its own line at the bottom.
+  const lowest=points.reduce((n,p)=>Math.min(n,p.accuracy||1),1),zero=points.some(p=>!p.accuracy);
+  const floor=[.5,.2,.1].find(n=>n<=lowest)||1/accuracyWindow,lift=zero?.16:0;
+  const levels=!logAxis.y?[0,.5,1]:[...(zero?[0]:[]),floor,...(floor===.5?[.6,.7,.8,.9,1]:[.1,.2,.5,1]).filter(n=>n>floor)];
+  const share=v=>!logAxis.y?v:v?lift+(1-lift)*(1-Math.log(v)/Math.log(floor)):0;
+  const y=[v=>tops[0]+tall*(1-height(v)),v=>tops[1]+tall*(1-share(v))];
   // Values hold until the next answer. Answers that share a pixel become one
   // stroke from the lowest to the highest, so no peak is lost.
   const line=(key,scale,from)=>{
@@ -110,7 +122,7 @@ function drawHistory(){
     flush();
     return d+`H${right}`;
   };
-  const totals=line('total',y[0],logScale?'':`M${left} ${y[0](0)}`),dense=points.length>W*2;
+  const totals=line('total',y[0],logAxis.y?'':`M${left} ${y[0](0)}`),dense=points.length>W*2;
   // With thousands of answers, average each few pixels and shade the range.
   let accuracy='',range='';
   if(dense){
@@ -120,23 +132,33 @@ function drawHistory(){
       g.lo=Math.min(g.lo,p.accuracy);g.hi=Math.max(g.hi,p.accuracy);g.sum+=p.accuracy;g.n++;groups.set(px,g);
     }
     const all=[...groups],path=value=>all.map(([px,g])=>px+' '+y[1](value(g)).toFixed(1));
-    accuracy='M'+path(g=>g.sum/g.n).join('L');
+    accuracy='M'+path(g=>g.sum/g.n).join('L')+'H'+right;
     range='M'+[...path(g=>g.hi),...path(g=>g.lo).reverse()].join('L')+'Z';
   }else accuracy=line('accuracy',y[1],'');
   const grid=(i,values,label)=>values.map(v=>`<line class="grid" x1="${left}" x2="${right}" y1="${y[i](v)}" y2="${y[i](v)}"/><text x="${left-9}" y="${y[i](v)+4}" text-anchor="end">${label(v)}</text>`).join('');
   const day=1440*minuteMs,long=span>=6*day;
   const tick=span<day?timeOnly:!long?{...dayOnly,...timeOnly}:span<330*day?dayOnly:{month:'short',year:'numeric'};
-  const parts=Math.max(1,Math.min(W<560?2:4,Math.floor(span/minuteMs)));
-  const ticks=Array.from({length:parts+1},(_,i)=>{
-    const t=start+span*i/parts,label=i===parts?'Now':dateText(t,i?tick:long?tick:{...dayOnly,...timeOnly});
-    return `<line class="grid" x1="${x(t)}" x2="${x(t)}" y1="${tops[1]+tall}" y2="${tops[1]+tall+5}"/><text x="${i?x(t):left}" y="${tops[1]+tall+22}" text-anchor="${!i?'start':i===parts?'end':'middle'}">${label}</text>`;
-  }).join('');
+  const startLabel=dateText(start,long?tick:{...dayOnly,...timeOnly});
+  let labels;
+  if(logAxis.x){
+    const ages=[[1,'1 min'],[5,'5 min'],[15,'15 min'],[60,'1 hour'],[180,'3 hours'],[720,'12 hours'],[1440,'1 day'],[4320,'3 days'],[10080,'1 week'],[43200,'1 month'],[129600,'3 months'],[525600,'1 year'],[1576800,'3 years']];
+    labels=[[right,'Now']];
+    for(const [minutes,name] of ages){
+      const at=x(now-minutes*minuteMs);
+      if(minutes*minuteMs<span&&labels.at(-1)[0]-at>=(labels.length>1?96:72)&&at-left>=145)labels.push([at,name+' ago']);
+    }
+    labels.push([left,startLabel]);
+  }else{
+    const parts=Math.max(1,Math.min(W<560?2:4,Math.floor(span/minuteMs)));
+    labels=Array.from({length:parts+1},(_,i)=>[left+(right-left)*i/parts,i===parts?'Now':i?dateText(start+span*i/parts,tick):startLabel]);
+  }
+  const ticks=labels.map(([at,label])=>`<line class="grid" x1="${at}" x2="${at}" y1="${tops[1]+tall}" y2="${tops[1]+tall+5}"/><text x="${at}" y="${tops[1]+tall+22}" text-anchor="${at===left?'start':at===right?'end':'middle'}">${label}</text>`).join('');
   const title=(i,name,value)=>`<text class="chartName" x="0" y="${tops[i]-23}">${name}</text><text class="chartValue" x="${right}" y="${tops[i]-21}" text-anchor="end">${value}</text>`;
   const recentName=points.length<accuracyWindow?'Accuracy so far':`Accuracy, latest ${accuracyWindow} answers`;
   box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" tabindex="0" aria-label="${fmt(last.total)} questions answered since ${dateText(start,{...dayOnly,...timeOnly})}. ${recentName} is now ${percent(last.accuracy)}. Use the arrow keys to read each answer.">
-    ${title(0,logScale?'Questions answered (log)':'Questions answered',fmt(last.total))}${title(1,recentName,percent(last.accuracy))}
-    ${grid(0,marks,fmt)}${grid(1,[0,.5,1],percent)}${ticks}
-    ${logScale?'':`<path class="wash" d="${totals}V${y[0](0)}H${left}Z"/>`}<path class="line totalLine" d="${totals}"/><path class="range" d="${range}"/><path class="line accuracyLine" d="${accuracy}"/>
+    ${title(0,'Questions answered',fmt(last.total))}${title(1,recentName,percent(last.accuracy))}
+    ${grid(0,marks,fmt)}${grid(1,levels,percent)}${ticks}
+    ${logAxis.y?'':`<path class="wash" d="${totals}V${y[0](0)}H${left}Z"/>`}<path class="line totalLine" d="${totals}"/><path class="range" d="${range}"/><path class="line accuracyLine" d="${accuracy}"/>
     <g class="cursor" visibility="hidden"><line y1="${tops[0]}" y2="${tops[1]+tall}"/><circle class="totalDot" r="5"/><circle class="accuracyDot" r="5"/></g>
     </svg>${dense?'<p class="small muted">The accuracy line is an average, and the shaded area is the full range.</p>':''}<div class="chartTip" role="status" hidden></div>`;
   const svg=$('#historyChart svg'),cursor=svg.querySelector('.cursor'),tip=box.querySelector('.chartTip');
@@ -155,10 +177,10 @@ function drawHistory(){
   };
   const hide=()=>{cursor.setAttribute('visibility','hidden');tip.hidden=true;index=points.length};
   const point=e=>{
-    const t=start+(e.clientX-svg.getBoundingClientRect().left-left)/(right-left)*span;
+    const px=e.clientX-svg.getBoundingClientRect().left;
     let a=0,b=points.length-1;
-    while(a<b){const m=(a+b)>>1;if(points[m].t<t)a=m+1;else b=m}
-    if(a&&t-points[a-1].t<points[a].t-t)a--;
+    while(a<b){const m=(a+b)>>1;if(x(points[m].t)<px)a=m+1;else b=m}
+    if(a&&px-x(points[a-1].t)<x(points[a].t)-px)a--;
     // Show the last of several answers given in the same minute.
     while(a<points.length-1&&points[a+1].t===points[a].t)a++;
     show(a);
@@ -173,10 +195,10 @@ function drawHistory(){
 }
 window.addEventListener('resize',drawHistory);
 document.addEventListener('click',e=>{
-  const scale=e.target.closest('button')?.dataset.scale;
+  const {axis,scale}=e.target.closest('button')?.dataset||{};
   if(!scale)return;
-  logScale=scale==='log';
-  try{localStorage.setItem(scaleKey,scale)}catch{/* The choice lasts until the page closes. */}
-  document.querySelectorAll('[data-scale]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.scale===scale));
+  logAxis[axis]=scale==='log';
+  try{localStorage.setItem(scaleKeys[axis],scale)}catch{/* The choice lasts until the page closes. */}
+  document.querySelectorAll(`[data-axis="${axis}"]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.scale===scale));
   drawHistory();
 });
