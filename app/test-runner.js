@@ -35,7 +35,7 @@ function testPage(t){
     <span class="muted small">${imported(t)?'English Tests Online':'Folio'} · ${esc(t.id.toUpperCase())}</span></div>`;
   if(r.done)return head+testResults(t,r);
   const right=r.order.filter(i=>r.a[i]===t.questions[i].answer).length;
-  const options=q.choices.map((c,i)=>`<button class="option" data-pick="${i}" aria-keyshortcuts="${abcs[i]}"><span class="key">${abcs[i]}</span><span>${esc(c)}</span></button>`).join('');
+  const options=q.choices.map((c,i)=>`<button class="option" data-pick="${i}" data-define="${esc(c)}" aria-keyshortcuts="${abcs[i]}"><span class="key">${abcs[i]}</span><span>${esc(c)}</span></button>`).join('');
   const caption=q.gap?'Fill gap '+q.gap:q.underline?'Choose an answer':q.text.includes('___')?'Complete the sentence':'Choose an answer';
   const long=q.text.length>260;
   return head+`<h1 class="examTitle">${esc(t.title)}</h1>
@@ -48,7 +48,7 @@ function testPage(t){
       ${imported(t)?`<div class="sourceLinks">${t.file?`<a href="${esc(t.uri)}#page=${q.page}" target="_blank" rel="noopener">PDF · Page ${q.page}</a>`:''}
       ${t.url?`<a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Publisher’s test</a>`:''}</div>`:''}
       </div><div class="art ${['meadow','petersburg','observatory'][idx%3]}" aria-hidden="true"></div></article>
-      ${answered?testFeedback(q,r,t):`<section class="question"><h2>${caption}</h2><div class="answers ${q.choices.length>6?'many':''}">${options}</div>
+      ${answered?testFeedback(q,r,t):`<section class="question"><h2>${caption}</h2>${defineTip}<div class="answers ${q.choices.length>6?'many':''}">${options}</div>
         <div class="row choiceActions"><span class="muted small">${q.choices.length} choices</span><button class="textBtn" data-testdo="skip">Skip question</button></div>
       </section>`}
     </div>

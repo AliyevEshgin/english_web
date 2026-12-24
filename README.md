@@ -16,6 +16,7 @@ Use the letter keys for the choices shown, or number keys 1–9 and 0 for the te
 | Vocabulary list, definitions, examples and passages | [data/words.json](data/words.json) |
 | Phrasal verbs, in the same format | [data/phrasal-verbs.json](data/phrasal-verbs.json) |
 | American pronunciations for about 85,000 words | [data/pronunciations.txt](data/pronunciations.txt) |
+| Meanings of about 39,000 words, shown for answer choices | [data/definitions.txt](data/definitions.txt) |
 | Everyday questions for quick replies, each with two possible replies | [data/replies.json](data/replies.json) |
 | Original grammar and vocabulary tests | [data/original.json](data/original.json) |
 | Extra public examples | [data/original-lines.json](data/original-lines.json) |
@@ -71,6 +72,14 @@ Both editions use the same test IDs, so a test started in one continues in the o
 After you answer, and in each word's details, the speaker button reads the word aloud and the phonetic spelling (IPA) appears beside it. Both are American. The voice comes from the browser or device; some browser voices send the word to the browser's own speech service and need the internet, and Folio falls back to an installed voice.
 
 Built-in words use the `ipa` field in `data/words.json`. Any other word, including your own, is looked up in `data/pronunciations.txt`, which `tools/make_pronunciations.py` generates from the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict). A word missing from that list still has the speaker button.
+
+## Meanings of the answers
+
+Right-click an answer in practice or in a test to see its meaning in a small area under it. On a phone or tablet, press and hold the answer. Do the same again, or press Esc, to close it. This does not choose the answer or change the score.
+
+`app/define.js` looks for a meaning in this order: Folio's own word lists and `app/gloss.js`, its notes for grammar words such as “although”, and then `data/definitions.txt`. A verb form such as “had been going” shows its tense and the main verb. A longer answer shows the main words in it. Everything works offline, and no answer is sent anywhere.
+
+`tools/make_definitions.py` generates `data/definitions.txt` from [WordNet 3.1](https://wordnet.princeton.edu/), whose license is in `assets/wordnet.txt`. The list of words comes from general word lists, never from the private tests or notes.
 
 ## Personal PDF library
 
