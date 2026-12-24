@@ -1,0 +1,827 @@
+{
+  "tests": [
+    {
+      "id": "f01",
+      "title": "A matter of time",
+      "topic": "Verb tenses",
+      "questions": [
+        {
+          "n": 1,
+          "text": "I ___ my first paper in 2021, two years before I moved here.",
+          "choices": [
+            "have published",
+            "publish",
+            "published",
+            "am publishing",
+            "will publish"
+          ],
+          "answer": 2,
+          "why": "The date fixes the event in a finished period of the past. Use the simple past."
+        },
+        {
+          "n": 2,
+          "text": "We ___ the same telescope since 2018, and we still use it every week.",
+          "choices": [
+            "have used",
+            "used",
+            "use",
+            "had used",
+            "will use"
+          ],
+          "answer": 0,
+          "why": "The telescope is still in use. The present perfect links the starting point in 2018 to the present."
+        },
+        {
+          "n": 3,
+          "text": "Right now, the musicians ___ the final movement. Please wait outside until they finish.",
+          "choices": [
+            "rehearsed",
+            "had rehearsed",
+            "have rehearsed",
+            "will have rehearsed",
+            "are rehearsing"
+          ],
+          "answer": 4,
+          "why": "An activity in progress at the moment of speaking takes the present continuous."
+        },
+        {
+          "n": 4,
+          "text": "By the time the rescue boat reached the island, the tide ___ and the beach was underwater.",
+          "choices": [
+            "has risen",
+            "had risen",
+            "will rise",
+            "rises",
+            "is rising"
+          ],
+          "answer": 1,
+          "why": "The water rose before the boat arrived. The past perfect places one event before another past event."
+        },
+        {
+          "n": 5,
+          "text": "At this exact moment yesterday, I ___ over the ocean on my way home.",
+          "choices": [
+            "am flying",
+            "have flown",
+            "will fly",
+            "was flying",
+            "fly"
+          ],
+          "answer": 3,
+          "why": "The past continuous describes an activity in progress at a specific moment in the past."
+        },
+        {
+          "n": 6,
+          "text": "If all goes to plan, by this time next year we ___ all twelve chapters.",
+          "choices": [
+            "had edited",
+            "have edited",
+            "were editing",
+            "will have edited",
+            "edit"
+          ],
+          "answer": 3,
+          "why": "The future perfect looks back from a future deadline at work that will be complete by then."
+        },
+        {
+          "n": 7,
+          "text": "Every winter, when the lake freezes, my neighbor ___ to work on skates.",
+          "choices": [
+            "is go",
+            "goes",
+            "going",
+            "go",
+            "have gone"
+          ],
+          "answer": 1,
+          "why": "A regular routine takes the simple present. The singular subject “my neighbor” requires “goes.”"
+        },
+        {
+          "n": 8,
+          "text": "I was halfway through a sentence when the microphone suddenly ___ working.",
+          "choices": [
+            "has stopped",
+            "stops",
+            "will stop",
+            "is stopping",
+            "stopped"
+          ],
+          "answer": 4,
+          "why": "A short event interrupted an activity in progress. The interruption takes the simple past."
+        },
+        {
+          "n": 9,
+          "text": "The bus has been at the stop for five minutes. How long ___ there?",
+          "choices": [
+            "does it wait",
+            "did it wait",
+            "has it been waiting",
+            "is it waiting",
+            "had it waited"
+          ],
+          "answer": 2,
+          "why": "The wait began earlier and is still going on. The present perfect continuous emphasizes its duration."
+        },
+        {
+          "n": 10,
+          "text": "I’ll send you the results as soon as the last sample ___.",
+          "choices": [
+            "arrives",
+            "will arrive",
+            "would arrive",
+            "arrive",
+            "arriving"
+          ],
+          "answer": 0,
+          "why": "A time clause beginning with “as soon as” normally uses the simple present to refer to the future."
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "title": "What if things changed?",
+      "topic": "Conditionals",
+      "questions": [
+        {
+          "n": 1,
+          "text": "If I ___ a key, I could let you in. Unfortunately, I left mine at work.",
+          "choices": [
+            "have",
+            "had",
+            "will have",
+            "would have",
+            "am having"
+          ],
+          "answer": 1,
+          "why": "A past form after “if” expresses an unreal situation in the present. Here the speaker lacks a key."
+        },
+        {
+          "n": 2,
+          "text": "If we had checked the address last night, we ___ to the wrong building this morning.",
+          "choices": [
+            "will not go",
+            "do not go",
+            "would not going",
+            "would not have gone",
+            "have not gone"
+          ],
+          "answer": 3,
+          "why": "Both events are in the past. The result of an unreal past condition takes “would have” and a past participle."
+        },
+        {
+          "n": 3,
+          "text": "If the forecast ___ correct tomorrow, we’ll move the picnic indoors.",
+          "choices": [
+            "would be",
+            "will have been",
+            "is",
+            "be",
+            "being"
+          ],
+          "answer": 2,
+          "why": "Use the present simple in the condition when the result is a real possibility in the future."
+        },
+        {
+          "n": 4,
+          "text": "___ I known about the delay, I would have taken the train.",
+          "choices": [
+            "Had",
+            "If",
+            "Were",
+            "Should",
+            "Would"
+          ],
+          "answer": 0,
+          "why": "Putting “had” before the subject creates the formal equivalent of “If I had known.”"
+        },
+        {
+          "n": 5,
+          "text": "We won’t be able to read the inscription ___ someone brings a lamp. The room is completely dark.",
+          "choices": [
+            "as long as",
+            "if",
+            "whenever",
+            "provided that",
+            "unless"
+          ],
+          "answer": 4,
+          "why": "“Unless someone brings a lamp” means “if no one brings a lamp.” The light is necessary to read in the dark."
+        },
+        {
+          "n": 6,
+          "text": "If Mina had accepted that job three years ago, she ___ in Lisbon now.",
+          "choices": [
+            "will live",
+            "had lived",
+            "would be living",
+            "has been",
+            "will have lived"
+          ],
+          "answer": 2,
+          "why": "A past decision has an imagined present result. The word “now” points to “would be living.”"
+        },
+        {
+          "n": 7,
+          "text": "I wish I ___ the number before I threw away the envelope. Now I can’t call him.",
+          "choices": [
+            "write down",
+            "will write down",
+            "would write down",
+            "have written down",
+            "had written down"
+          ],
+          "answer": 4,
+          "why": "Use “wish” with the past perfect to express regret about an earlier action."
+        },
+        {
+          "n": 8,
+          "text": "___ you need a quieter place to work, you’re welcome to use my office.",
+          "choices": [
+            "Should",
+            "Were",
+            "Had",
+            "Did",
+            "Would"
+          ],
+          "answer": 0,
+          "why": "“Should you need” is a polite way to say “if you need.” The verb after “should” takes its base form."
+        },
+        {
+          "n": 9,
+          "text": "If the museum were closer, we ___ it more often. As it is, the journey takes four hours.",
+          "choices": [
+            "had visited",
+            "would visit",
+            "will visit",
+            "have visited",
+            "would visited"
+          ],
+          "answer": 1,
+          "why": "The imagined condition concerns the present. Form the result with “would” and the base verb."
+        },
+        {
+          "n": 10,
+          "text": "If the driver ___ the icy patch in time, the car would have slid off the road.",
+          "choices": [
+            "does not see",
+            "will not see",
+            "has not seen",
+            "had not seen",
+            "would not see"
+          ],
+          "answer": 3,
+          "why": "The result imagines a different ending to a past event. Use the past perfect in the “if” clause."
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "title": "How much is enough?",
+      "topic": "Articles and quantifiers",
+      "questions": [
+        {
+          "n": 1,
+          "text": "The seminar lasted exactly ___ hour, from noon to one.",
+          "choices": [
+            "a",
+            "some",
+            "many",
+            "each",
+            "an"
+          ],
+          "answer": 4,
+          "why": "The “h” in “hour” is silent. Use “an” before the vowel sound at the start of the word."
+        },
+        {
+          "n": 2,
+          "text": "We need ___ USB cable for this camera. Any standard one will do.",
+          "choices": [
+            "an",
+            "a",
+            "any of",
+            "every",
+            "many"
+          ],
+          "answer": 1,
+          "why": "The first sound in “USB” is the consonant sound at the start of “yes.” A single unspecified cable takes “a.”"
+        },
+        {
+          "n": 3,
+          "text": "I borrowed a blue folder and a red folder. Could you pass me ___ blue one I borrowed?",
+          "choices": [
+            "the",
+            "an",
+            "many",
+            "each",
+            "both"
+          ],
+          "answer": 0,
+          "why": "There is one specific blue folder, and the listener already knows which one the speaker means."
+        },
+        {
+          "n": 4,
+          "text": "There are too ___ chairs for the people here. Six guests are still standing.",
+          "choices": [
+            "little",
+            "much",
+            "few",
+            "many",
+            "a few"
+          ],
+          "answer": 2,
+          "why": "Chairs are countable. “Too few” means there are fewer chairs than the group needs."
+        },
+        {
+          "n": 5,
+          "text": "We have very ___ time left, so please keep your questions short.",
+          "choices": [
+            "few",
+            "a few",
+            "many",
+            "little",
+            "several"
+          ],
+          "answer": 3,
+          "why": "“Time” describes an amount here. Use “very little” with an uncountable noun to emphasize a shortage."
+        },
+        {
+          "n": 6,
+          "text": "I need to ask ___ more questions before I can finish the survey. Two should be enough.",
+          "choices": [
+            "a little",
+            "much",
+            "a few",
+            "each",
+            "another"
+          ],
+          "answer": 2,
+          "why": "“A few” describes a small number of countable things. The noun “questions” is plural."
+        },
+        {
+          "n": 7,
+          "text": "Of the two answers, ___ is correct. The actual answer is 63, and the choices are 61 and 65.",
+          "choices": [
+            "neither",
+            "either",
+            "both",
+            "every",
+            "all"
+          ],
+          "answer": 0,
+          "why": "“Neither” rules out both members of a pair. It takes the singular verb “is” here."
+        },
+        {
+          "n": 8,
+          "text": "I used the last sheet yesterday. There isn’t ___ paper left in the printer.",
+          "choices": [
+            "many",
+            "a few",
+            "several",
+            "any",
+            "each"
+          ],
+          "answer": 3,
+          "why": "“Paper” means the material here. “Any” works with an uncountable noun in a negative sentence."
+        },
+        {
+          "n": 9,
+          "text": "There were twenty volunteers. ___ volunteer received a different code.",
+          "choices": [
+            "Both",
+            "Each",
+            "A few",
+            "Many",
+            "Several"
+          ],
+          "answer": 1,
+          "why": "“Each” singles out the members of a group one at a time and takes a singular noun."
+        },
+        {
+          "n": 10,
+          "text": "I’ve read the first three chapters. I still have ___ two chapters to go, so the book has five in all.",
+          "choices": [
+            "an",
+            "a little",
+            "each",
+            "much",
+            "another"
+          ],
+          "answer": 4,
+          "why": "“Another” can come before a number and a plural noun to mean that many more."
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "title": "Words that go together",
+      "topic": "Prepositions and collocations",
+      "questions": [
+        {
+          "n": 1,
+          "text": "Your final score depends ___ the accuracy of your measurements.",
+          "choices": [
+            "for",
+            "at",
+            "by",
+            "on",
+            "to"
+          ],
+          "answer": 3,
+          "why": "Use “depend on” when one thing is affected or determined by another."
+        },
+        {
+          "n": 2,
+          "text": "The committee reached a decision after a discussion that lasted ___ nearly three hours.",
+          "choices": [
+            "since",
+            "until",
+            "for",
+            "by",
+            "from"
+          ],
+          "answer": 2,
+          "why": "“For” gives the length of the discussion. “Since” would introduce a starting point."
+        },
+        {
+          "n": 3,
+          "text": "The noise prevented us ___ hearing the final announcement.",
+          "choices": [
+            "of",
+            "from",
+            "to",
+            "for",
+            "with"
+          ],
+          "answer": 1,
+          "why": "Use the pattern “prevent someone from doing something.” The verb after “from” ends in “-ing.”"
+        },
+        {
+          "n": 4,
+          "text": "Could you ___ me a favor and water the plants while I’m away?",
+          "choices": [
+            "do",
+            "make",
+            "take",
+            "set",
+            "hold"
+          ],
+          "answer": 0,
+          "why": "The usual English expression for helping someone in this way is “do someone a favor.”"
+        },
+        {
+          "n": 5,
+          "text": "The safety officer is responsible ___ checking the exits before each event.",
+          "choices": [
+            "for",
+            "about",
+            "of",
+            "at",
+            "with"
+          ],
+          "answer": 0,
+          "why": "“Responsible for” introduces a duty. A verb that follows this preposition takes the “-ing” form."
+        },
+        {
+          "n": 6,
+          "text": "The researchers divided the sample ___ four equal groups.",
+          "choices": [
+            "along",
+            "onto",
+            "through",
+            "under",
+            "into"
+          ],
+          "answer": 4,
+          "why": "“Divide something into groups” describes how a whole is separated into its parts."
+        },
+        {
+          "n": 7,
+          "text": "Please ___ close attention to the minus sign in the second equation.",
+          "choices": [
+            "offer",
+            "pay",
+            "spend",
+            "charge",
+            "bring"
+          ],
+          "answer": 1,
+          "why": "“Pay attention to” means to focus carefully on something. “Close” adds emphasis."
+        },
+        {
+          "n": 8,
+          "text": "Maya thanked the librarian ___ helping her track down the original edition.",
+          "choices": [
+            "of",
+            "to",
+            "from",
+            "by",
+            "for"
+          ],
+          "answer": 4,
+          "why": "The pattern is “thank someone for something.” Here the reason is an action, so use “helping.”"
+        },
+        {
+          "n": 9,
+          "text": "We had to ___ a choice between an earlier train and a cheaper ticket.",
+          "choices": [
+            "do",
+            "draw",
+            "put",
+            "make",
+            "build"
+          ],
+          "answer": 3,
+          "why": "The standard expression is “make a choice.” Use “between” to introduce the alternatives."
+        },
+        {
+          "n": 10,
+          "text": "The archive is open ___ 9 a.m. to 5 p.m. on weekdays.",
+          "choices": [
+            "since",
+            "by",
+            "from",
+            "between",
+            "during"
+          ],
+          "answer": 2,
+          "why": "“From” pairs with “to” to mark the start and end of a period. “Between” would pair with “and.”"
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "title": "Connecting ideas",
+      "topic": "Relative and adverbial clauses",
+      "questions": [
+        {
+          "n": 1,
+          "text": "The scientist ___ notebook we found has already left the building.",
+          "choices": [
+            "who",
+            "whom",
+            "whose",
+            "which",
+            "that"
+          ],
+          "answer": 2,
+          "why": "The notebook belongs to the scientist. “Whose” marks possession before a noun."
+        },
+        {
+          "n": 2,
+          "text": "The telescope, ___ was built in 1912, still works perfectly.",
+          "choices": [
+            "that",
+            "what",
+            "whom",
+            "where",
+            "which"
+          ],
+          "answer": 4,
+          "why": "The commas introduce extra information about a thing. Use “which” to introduce this kind of relative clause."
+        },
+        {
+          "n": 3,
+          "text": "This is the room ___ we held our first meeting.",
+          "choices": [
+            "which",
+            "what",
+            "whose",
+            "where",
+            "that"
+          ],
+          "answer": 3,
+          "why": "“Where” supplies the meaning “in which.” The verb already has its object, “our first meeting.”"
+        },
+        {
+          "n": 4,
+          "text": "___ the rain was heavy, the outdoor concert continued as planned.",
+          "choices": [
+            "Although",
+            "Despite",
+            "Because of",
+            "In spite of",
+            "During"
+          ],
+          "answer": 0,
+          "why": "“Although” introduces a complete clause with a subject and verb. The concert continued against expectations."
+        },
+        {
+          "n": 5,
+          "text": "We arrived late ___ a signal failure on the railway line.",
+          "choices": [
+            "because",
+            "because of",
+            "although",
+            "even though",
+            "while"
+          ],
+          "answer": 1,
+          "why": "“A signal failure” is a noun phrase. Use “because of” before the phrase that gives the reason."
+        },
+        {
+          "n": 6,
+          "text": "I left my bag on the train. Can you tell me ___?",
+          "choices": [
+            "where is the train now",
+            "where the train is now",
+            "where the train now",
+            "the train is where now",
+            "is where the train now"
+          ],
+          "answer": 1,
+          "why": "An indirect question uses statement word order. Put the subject “the train” before “is.”"
+        },
+        {
+          "n": 7,
+          "text": "The first train had already left ___ we reached the platform.",
+          "choices": [
+            "despite",
+            "because of",
+            "during",
+            "by the time",
+            "until"
+          ],
+          "answer": 3,
+          "why": "“By the time” gives a point in the past. The earlier departure takes the past perfect, “had left.”"
+        },
+        {
+          "n": 8,
+          "text": "The text was ___ faint that we needed a magnifying glass to read it.",
+          "choices": [
+            "such",
+            "enough",
+            "so",
+            "too",
+            "very"
+          ],
+          "answer": 2,
+          "why": "The pattern “so + adjective + that” links the degree of a quality to its result."
+        },
+        {
+          "n": 9,
+          "text": "The guide spoke slowly ___ everyone could follow the instructions.",
+          "choices": [
+            "in order to",
+            "despite",
+            "because of",
+            "during",
+            "so that"
+          ],
+          "answer": 4,
+          "why": "“So that” introduces a purpose clause with its own subject and verb, here “everyone could follow.”"
+        },
+        {
+          "n": 10,
+          "text": "The colleague to ___ I sent the draft replied within an hour.",
+          "choices": [
+            "whom",
+            "who",
+            "whose",
+            "which",
+            "that"
+          ],
+          "answer": 0,
+          "why": "In formal writing, use “whom” for a person immediately after a preposition such as “to.”"
+        }
+      ]
+    },
+    {
+      "id": "f06",
+      "title": "Reading a research paper",
+      "topic": "Academic vocabulary",
+      "questions": [
+        {
+          "n": 1,
+          "text": "Two teams reached opposite conclusions from the same data. The authors devote a section to explaining this ___.",
+          "choices": [
+            "discrepancy",
+            "consensus",
+            "procedure",
+            "prediction",
+            "repetition"
+          ],
+          "answer": 0,
+          "why": "A discrepancy is a difference between things you would expect to agree, such as two analyses of the same data."
+        },
+        {
+          "n": 2,
+          "text": "The wording was ___, so half the participants thought “bank” meant a financial institution and the others pictured a riverbank.",
+          "choices": [
+            "precise",
+            "unanimous",
+            "ambiguous",
+            "numerical",
+            "chronological"
+          ],
+          "answer": 2,
+          "why": "Ambiguous wording allows more than one interpretation. Here one word can refer to two different places."
+        },
+        {
+          "n": 3,
+          "text": "To see whether the finding would hold up, an independent team tried to ___ the experiment using exactly the same procedure.",
+          "choices": [
+            "abandon",
+            "contradict",
+            "postpone",
+            "replicate",
+            "simplify"
+          ],
+          "answer": 3,
+          "why": "To replicate an experiment is to repeat it to see whether the results can be obtained again."
+        },
+        {
+          "n": 4,
+          "text": "The authors call their estimate ___ because it is based only on the first week of a yearlong study and will be revised.",
+          "choices": [
+            "definitive",
+            "preliminary",
+            "permanent",
+            "exhaustive",
+            "unrelated"
+          ],
+          "answer": 1,
+          "why": "A preliminary estimate comes early in a process and can change as more information becomes available."
+        },
+        {
+          "n": 5,
+          "text": "The report presents the results in ___ order, starting with the oldest record and ending with the most recent.",
+          "choices": [
+            "alphabetical",
+            "random",
+            "geographical",
+            "thematic",
+            "chronological"
+          ],
+          "answer": 4,
+          "why": "Chronological order follows the sequence of events in time. The dates determine the order here."
+        },
+        {
+          "n": 6,
+          "text": "As the room grew quieter, the small difference between the two tones became easier to ___.",
+          "choices": [
+            "erase",
+            "discern",
+            "conceal",
+            "create",
+            "prevent"
+          ],
+          "answer": 1,
+          "why": "To discern a difference is to notice it, especially when it is slight. The quieter room makes that easier."
+        },
+        {
+          "n": 7,
+          "text": "To ___ the effect of temperature, the team changed only the temperature and kept everything else constant.",
+          "choices": [
+            "conceal",
+            "exaggerate",
+            "eliminate",
+            "reverse",
+            "isolate"
+          ],
+          "answer": 4,
+          "why": "To isolate an effect means to separate it from other influences so it can be studied on its own."
+        },
+        {
+          "n": 8,
+          "text": "Participation was entirely ___. People could decline without giving a reason or losing any benefits.",
+          "choices": [
+            "compulsory",
+            "coerced",
+            "unavoidable",
+            "voluntary",
+            "automatic"
+          ],
+          "answer": 3,
+          "why": "Voluntary participation is a matter of personal choice. The freedom to decline is the key clue."
+        },
+        {
+          "n": 9,
+          "text": "For the entire project, the extra cost of one sheet of paper was ___, less than a millionth of the budget.",
+          "choices": [
+            "negligible",
+            "substantial",
+            "unpredictable",
+            "unlimited",
+            "dominant"
+          ],
+          "answer": 0,
+          "why": "A negligible amount is so small that it has little or no practical effect."
+        },
+        {
+          "n": 10,
+          "text": "The first two chapters examine individual studies. The final chapter brings their findings together into a single ___.",
+          "choices": [
+            "measurement",
+            "exception",
+            "synthesis",
+            "objection",
+            "variable"
+          ],
+          "answer": 2,
+          "why": "A synthesis combines several ideas or findings into a coherent account."
+        }
+      ]
+    }
+  ],
+  "files": []
+}

@@ -1,0 +1,83 @@
+"""Build two self-contained Folio editions using Python 3, offline.
+
+The public build uses an explicit list of files. Never serve this source
+directory or the private build. Only the generated Web folder is public.
+"""
+from base64 import b64encode
+from pathlib import Path
+from urllib.parse import urlparse
+import json, re, sys
+
+root = Path(__file__).resolve().parent
+output = root.parent
+def read(name):
+    return (root/name).read_text(encoding='utf-8-sig')
+def load(name):
+    return json.loads(read(name))
+def js(value):
+    return json.dumps(value,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+def asset(name):
+    return b64encode((root/'assets'/name).read_bytes()).decode('ascii')
+
+def title(s):
+    s=re.sub(r' - Quiz \(Online Exercise With Answers\)| - ESL Vocabulary Exercises| - Online Exercises','',s,flags=re.I)
+    s=re.sub(r'Test Exercises - Multiple Choice Questions With Answers - Advanced Level','· Advanced',s,flags=re.I)
+    s=re.sub(r'Advanced Level MCQs? Test With Answers','· Advanced practice',s,flags=re.I)
+    s=re.sub(r'Advanced Level Test','· Advanced',s,flags=re.I)
+    s=re.sub(r' MCQs? Test With Answers| With Answers','',s,flags=re.I)
+    return re.sub(r'\s+',' ',s).strip()
+
+def make(public):
+    bank=load('data/words.json')
+    tests=load('data/original.json')['tests']
+    links=load('data/links.json') if public else []
+    for link in links:
+        assert set(link)=={'id','url','topic','title'}
+        assert urlparse(link['url']).scheme=='https' and urlparse(link['url']).hostname in ('www.englishtestsonline.com','englishtestsonline.com')
+    if public:
+        alternatives=load('data/original-lines.json')
+        for w in bank:
+            if w['term'] in {'make use of','excerpt','literature survey','voltage surge','compressor','outsource'}:
+                s=w['senses'][0]
+                s['line']=alternatives[w['term']]
+                s['hint']=s['meaning']
+                s.pop('ref',None)
+    else:
+        source=Path(read('private/pdf-folder.txt').strip())
+        for t in load('private/imported.json')['tests']:
+            t['uri']=(source/t['file']).as_uri()
+            t['title']=title(t['title'])
+            tests.append(t)
+    assert len(tests)==len({t['id'] for t in tests})
+    for t in tests:
+        assert isinstance(t['id'],str) and t['questions']
+        for i,q in enumerate(t['questions']):
+            assert i+1==q['n'] and q['text'].strip() and 2<=len(q['choices'])<=10
+            assert 0<=q['answer']<len(q['choices']) and all(c.strip() for c in q['choices'])
+    for w in bank:
+        for s in w['senses']:
+            assert s['line'].count('|')==1 and len(set([w['term']]+s['choices']))==5
+    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\n'
+    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','quiz','library','test-runner','events'])
+    css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests'])
+    page=read('app/page.html').replace('/*style*/',css).replace('/*app*/',app)
+    page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt')]))
+    for f in ('DMSans','Newsreader','NewsreaderI'):
+        page=page.replace('FONT_'+f+'!',asset(f+'.woff2'))
+    for f in ('petersburg','meadow','observatory'):
+        page=page.replace('ART_'+f+'!',asset(f+'.webp'))
+    page=page.replace('/*deck*/',data)
+    if public:
+        assert all(s not in page.lower() for s in ['file:///','onedrive','c:\\users','"keypage":','"printedanswer":','"uri":','"file":','"files":'])
+        target=output/'Web'/'index.html'
+    else:
+        target=output/'Folio.html'
+    target.parent.mkdir(exist_ok=True)
+    target.write_text(page,encoding='utf-8')
+    print(target, len(tests),'built-in tests,',sum(len(t['questions']) for t in tests),'items,',len(links),'links')
+
+if __name__=='__main__':
+    if '--web-only' not in sys.argv:
+        make(False)
+    make(True)
+

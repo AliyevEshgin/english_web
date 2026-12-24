@@ -1,0 +1,634 @@
+[
+  {
+    "term": "make up",
+    "art": "petersburg",
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To become friendly again after an argument.",
+        "line": "And how sweet it is to | after quarrels, to own herself in the wrong or to forgive him!",
+        "hint": "Think of two people putting a disagreement behind them.",
+        "example": "We argued about the rent, but we managed to make up over coffee.",
+        "choices": [
+          "fall out",
+          "give up",
+          "show off",
+          "hold back"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "Notes from the Underground",
+          "place": "Part II, VI · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/600/pg600-images.html#chap17:~:text=And%20how%20sweet%20it%20is%20to%20make%20up%20after%20quarrels"
+        }
+      },
+      {
+        "pos": "phrasal verb",
+        "meaning": "To form part or all of a whole.",
+        "line": "Women | just over half of the research team.",
+        "hint": "The sentence describes the composition of the team.",
+        "example": "Three short essays make up the final section of the book.",
+        "choices": [
+          "leave out",
+          "take over",
+          "concede",
+          "put off"
+        ]
+      },
+      {
+        "pos": "phrasal verb",
+        "meaning": "To invent something, such as a story or an excuse.",
+        "line": "With no book at hand, I had to | a bedtime story about a flying fish.",
+        "hint": "The story did not exist yet.",
+        "example": "If you cannot remember the figures, never make up new ones.",
+        "choices": [
+          "put off",
+          "intervene",
+          "dampen",
+          "cross out"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "protracted",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Lasting a long time, especially longer than expected or wanted.",
+        "line": "Again, if the campaign is |, the resources of the State will not be equal to the strain.",
+        "hint": "Consider how long the supplies would have to last.",
+        "example": "After protracted negotiations, both sides finally signed the agreement.",
+        "choices": [
+          "brief",
+          "decisive",
+          "inexpensive",
+          "postponed"
+        ],
+        "ref": {
+          "author": "Sun Tzu",
+          "title": "The Art of War",
+          "place": "Chapter II, §3 · Translated by Lionel Giles",
+          "url": "https://www.gutenberg.org/cache/epub/132/pg132-images.html#chap10:~:text=if%20the%20campaign%20is%20protracted"
+        }
+      }
+    ]
+  },
+  {
+    "term": "compressor",
+    "art": "observatory",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A machine or component that raises the pressure of a gas.",
+        "line": "All turbine engines have a | to increase the pressure of the incoming air before it enters the combustor.",
+        "hint": "Picture air being squeezed into a smaller volume.",
+        "example": "The refrigerator’s compressor raises the pressure of the refrigerant vapor.",
+        "choices": [
+          "condenser",
+          "filter",
+          "sensor",
+          "nozzle"
+        ],
+        "ref": {
+          "author": "NASA",
+          "title": "Compressors",
+          "place": "Beginner’s Guide to Aeronautics",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/compressors/#:~:text=All%20turbine%20engines%20have%20a%20compressor",
+          "shortTitle": "Beginner’s Guide to Aeronautics"
+        }
+      }
+    ]
+  },
+  {
+    "term": "myriad",
+    "art": "petersburg",
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very many, often so many that counting them would be difficult.",
+        "line": "There was the trampling of | feet and the low buzz of voices.",
+        "hint": "Picture the size of the crowd that could make that sound.",
+        "example": "A single cell carries out myriad chemical reactions.",
+        "choices": [
+          "scarce",
+          "solitary",
+          "protracted",
+          "motionless"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 18",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#chap18:~:text=There%20was%20the%20trampling%20of%20myriad%20feet"
+        }
+      },
+      {
+        "pos": "noun",
+        "meaning": "An extremely large number of things.",
+        "line": "A | of stars appeared as soon as we left the city lights behind.",
+        "hint": "The sky was crowded with points of light.",
+        "example": "The experiment raised a myriad of new questions.",
+        "choices": [
+          "shortage",
+          "drought",
+          "fragment",
+          "trace"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "concede",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To grant someone a right or power, often reluctantly.",
+        "line": "It can have no pure right over my person and property but what I | to it.",
+        "hint": "Thoreau is asking how much authority he is willing to give the state.",
+        "example": "The council refused to concede any more territory to its neighbor.",
+        "choices": [
+          "allege",
+          "dampen",
+          "withhold",
+          "deny"
+        ],
+        "ref": {
+          "author": "Henry David Thoreau",
+          "title": "On the Duty of Civil Disobedience",
+          "place": "Closing paragraphs",
+          "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html#chap20:~:text=It%20can%20have%20no%20pure%20right%20over%20my%20person"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "To admit that something is true, even though you would prefer to disagree.",
+        "line": "When both calculations confirmed her result, I finally had to | that my colleague was right.",
+        "hint": "The evidence changed the speaker’s mind.",
+        "example": "The authors concede that their sample was small.",
+        "choices": [
+          "deny",
+          "intervene",
+          "dampen",
+          "outsource"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "voltage surge",
+    "art": "observatory",
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "A brief, sudden rise in voltage above its normal level.",
+        "line": "Insulation can also be damaged by a | such as a nearby lightning strike …",
+        "hint": "Think of a short electrical spike during a storm.",
+        "example": "The oscilloscope recorded a voltage surge just as the motor switched off.",
+        "choices": [
+          "voltage drop",
+          "steady current",
+          "phase shift",
+          "frequency divider"
+        ],
+        "ref": {
+          "author": "U.S. Bureau of Reclamation",
+          "title": "Transformer Maintenance",
+          "place": "FIST 3-30 · PDF page 52",
+          "url": "https://www.usbr.gov/power/data/fist/fist3_30/fist3_30.pdf#page=52"
+        }
+      }
+    ]
+  },
+  {
+    "term": "wrangling",
+    "art": "petersburg",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A long or heated argument, often over small details.",
+        "line": "He was met by cynical taunts, suspicions and | about money.",
+        "hint": "The people involved cannot agree on the finances.",
+        "example": "After weeks of wrangling over the budget, the lab got its funding.",
+        "choices": [
+          "stamina",
+          "apparel",
+          "consensus",
+          "gratitude"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "The Brothers Karamazov",
+          "place": "Book XII, chapter 13 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/28054/pg28054-images.html#chap92:~:text=He%20was%20met%20by%20cynical%20taunts"
+        }
+      }
+    ]
+  },
+  {
+    "term": "make use of",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "verb phrase",
+        "meaning": "To use something available to you for a particular purpose.",
+        "line": "Immaturity is the inability to | one’s own understanding without the guidance of another.",
+        "hint": "Kant is talking about putting your own judgment to work.",
+        "example": "“Use the spare room” and “make use of the spare room” both work. The second draws attention to the room being available.",
+        "choices": [
+          "do away with",
+          "lose sight of",
+          "stand in for",
+          "take issue with"
+        ],
+        "ref": {
+          "author": "Immanuel Kant",
+          "title": "What Is Enlightenment?",
+          "place": "1784 · Opening paragraph",
+          "url": "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/318/Kant,%20Enlightenment%20texts.pdf#page=1"
+        }
+      }
+    ]
+  },
+  {
+    "term": "downstream",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In the direction that a river flows.",
+        "line": "Tom slipped overboard and swam ashore in the dusk, landing fifty yards |, out of danger of possible stragglers.",
+        "hint": "A drifting leaf would travel this way with the current.",
+        "example": "The current carried our canoe downstream toward the sea.",
+        "choices": [
+          "upward",
+          "indoors",
+          "underground",
+          "backstage"
+        ],
+        "ref": {
+          "author": "Mark Twain",
+          "title": "The Adventures of Tom Sawyer",
+          "place": "Chapter 15",
+          "url": "https://www.gutenberg.org/cache/epub/74/pg74-images.html#c15:~:text=fifty%20yards%20downstream"
+        }
+      },
+      {
+        "pos": "adjective",
+        "meaning": "Happening later in a process, often as a result of an earlier step.",
+        "line": "A small error in data cleaning can affect every | stage of the analysis that follows.",
+        "hint": "Think about the direction in which information moves through a process.",
+        "example": "The researchers tracked the downstream effects of a change in policy.",
+        "choices": [
+          "prior",
+          "preliminary",
+          "upstream",
+          "unrelated"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "excerpt",
+    "art": "observatory",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A short passage taken from a longer book, document, film or recording.",
+        "line": "Rather than describe this document, we are printing an | from it herewith …",
+        "hint": "The reader gets to see part of the original document.",
+        "example": "She opened the lecture by reading an excerpt from a letter by Einstein.",
+        "choices": [
+          "imputation",
+          "objection",
+          "assumption",
+          "estimate"
+        ],
+        "ref": {
+          "author": "Larry M. Harris",
+          "title": "Extracts from the Galactick Almanack",
+          "place": "Science fiction",
+          "url": "https://www.gutenberg.org/files/51622/51622-h/51622-h.htm#:~:text=we%20are%20printing%20an%20excerpt"
+        }
+      }
+    ]
+  },
+  {
+    "term": "due",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "What someone deserves or has a right to receive.",
+        "line": "He will give the devil his |.",
+        "hint": "The saying means giving even a bad person fair credit.",
+        "example": "To give her her due, she spotted the error before anyone else.",
+        "choices": [
+          "stamina",
+          "apparel",
+          "excerpt",
+          "assent"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Henry IV, Part 1",
+          "place": "Act 1, scene 2 · Prince Hal",
+          "url": "https://www.folger.edu/explore/shakespeares-works/henry-iv-part-1/read/1/2/#line-1.2.125"
+        }
+      },
+      {
+        "pos": "adjective",
+        "meaning": "Expected or required at a particular time.",
+        "line": "The report is | on Friday, so we have two days left to finish it.",
+        "hint": "There is a deadline.",
+        "example": "Our train is due to arrive at noon.",
+        "choices": [
+          "protracted",
+          "optional",
+          "overdue",
+          "unwritten"
+        ]
+      },
+      {
+        "pos": "adjective",
+        "meaning": "Caused by something, in the expression “___ to”.",
+        "line": "The shift in the spectrum was | to a change in temperature.",
+        "hint": "The change in temperature explains the shift.",
+        "example": "The delay was due to fog.",
+        "choices": [
+          "contrary",
+          "equal",
+          "immune",
+          "prior"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "dampen",
+    "art": "observatory",
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make a feeling, sound or effect less intense.",
+        "line": "Failure at first is apt to | the energy of all future attempts, whereas past experience of success nerves one to future vigor.",
+        "hint": "The second half describes the opposite effect of success.",
+        "example": "Even three failed experiments could not dampen her enthusiasm.",
+        "choices": [
+          "amplify",
+          "restore",
+          "concede",
+          "allege"
+        ],
+        "ref": {
+          "author": "William James",
+          "title": "The Principles of Psychology",
+          "place": "Volume I, chapter IV · Habit",
+          "url": "https://www.gutenberg.org/cache/epub/57628/pg57628-images.html#Page_123:~:text=Failure%20at%20first%20is%20apt%20to%20dampen"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "To make something slightly wet.",
+        "line": "Use a few drops of water to | the cloth before wiping the lens case.",
+        "hint": "The cloth should be moist but should not drip.",
+        "example": "Dampen the soil before planting the seeds.",
+        "choices": [
+          "dry",
+          "wring",
+          "measure",
+          "stiffen"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "imputation",
+    "art": "petersburg",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A suggestion that someone is guilty of a fault or bad act.",
+        "line": "… so free from any tendency to credulity, that he even lies under the contrary |, of atheism and profaneness …",
+        "hint": "Hume describes something that people accuse the historian Tacitus of.",
+        "example": "The reviewer rejected the imputation that she had ignored conflicting evidence.",
+        "choices": [
+          "excerpt",
+          "virtue",
+          "benefit",
+          "permission"
+        ],
+        "ref": {
+          "author": "David Hume",
+          "title": "An Enquiry Concerning Human Understanding",
+          "place": "Section X, part II · Of Miracles",
+          "url": "https://www.gutenberg.org/cache/epub/9662/pg9662-images.html#section10:~:text=that%20he%20even%20lies%20under%20the%20contrary%20imputation"
+        }
+      },
+      {
+        "pos": "noun · statistics",
+        "meaning": "The process of filling in missing data with plausible values.",
+        "line": "The researchers used multiple | to replace each missing observation with several plausible values.",
+        "hint": "The aim is to account for gaps in the data.",
+        "example": "The methods section explains how the team handled missing values through imputation.",
+        "choices": [
+          "calibration",
+          "segmentation",
+          "replication",
+          "normalization"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "intervene",
+    "art": "petersburg",
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To step into a situation to change what happens, often to prevent harm.",
+        "line": "Prince Bagratión, apparently not wishing to be severe, found nothing to say; the others did not venture to |.",
+        "hint": "An officer is being questioned. Nobody dares to speak up on his behalf.",
+        "example": "The moderator had to intervene when the debate became personal.",
+        "choices": [
+          "outsource",
+          "allege",
+          "dampen",
+          "wage"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book II, chapter 21 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#link2HCH0049:~:text=the%20others%20did%20not%20venture%20to%20intervene"
+        }
+      }
+    ]
+  },
+  {
+    "term": "literature survey",
+    "art": "observatory",
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "An overview that brings together and compares published research on a topic.",
+        "line": "Since completion of this |, additional studies have been published.",
+        "hint": "The authors looked at papers that were already available.",
+        "example": "A literature survey revealed that few groups had tested the model at low temperatures.",
+        "choices": [
+          "laboratory setup",
+          "data point",
+          "voltage surge",
+          "field measurement"
+        ],
+        "ref": {
+          "author": "J. C. Blodgett & C. E. McConaughy",
+          "title": "USGS Report 86-4128",
+          "place": "U.S. Geological Survey · Page 93",
+          "url": "https://pubs.usgs.gov/wri/1986/4128/report.pdf#page=101"
+        }
+      }
+    ]
+  },
+  {
+    "term": "wage",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Money paid for work, often by the hour, day or week.",
+        "line": "I worked for a menial’s hire,\nOnly to learn, dismayed,\nThat any | I had asked of Life,\nLife would have paid.",
+        "hint": "The poet imagines Life as an employer who pays for her work.",
+        "example": "The job pays an hourly wage of fifteen dollars.",
+        "choices": [
+          "apparel",
+          "excerpt",
+          "stamina",
+          "debt"
+        ],
+        "ref": {
+          "author": "Jessie B. Rittenhouse",
+          "title": "My Wage",
+          "place": "Final stanza · It Can Be Done",
+          "url": "https://www.gutenberg.org/cache/epub/10763/pg10763-images.html#id01310:~:text=That%20any%20wage%20I%20had%20asked%20of%20Life",
+          "shortTitle": "It Can Be Done"
+        }
+      },
+      {
+        "pos": "verb",
+        "meaning": "To carry on a war, struggle or organized campaign.",
+        "line": "The two rivals agreed to | a joint campaign against censorship.",
+        "hint": "The rivals are about to start a sustained effort.",
+        "example": "Several newspapers joined forces to wage a campaign for reform.",
+        "choices": [
+          "dampen",
+          "concede",
+          "allege",
+          "intervene"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "apparel",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Clothes, especially when described as a group or style.",
+        "line": "For the | oft proclaims the man …",
+        "hint": "Polonius has just advised his son on how to dress.",
+        "example": "The company makes outdoor apparel for hikers.",
+        "choices": [
+          "stamina",
+          "wrangling",
+          "excerpt",
+          "imputation"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Hamlet",
+          "place": "Act 1, scene 3 · Polonius",
+          "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/1/3/#line-1.3.78"
+        }
+      }
+    ]
+  },
+  {
+    "term": "allege",
+    "art": "petersburg",
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To claim that something is true without having proved it.",
+        "line": "That’s so, says Martin. Or so they |.",
+        "hint": "Martin is reporting a claim and distancing himself from its truth.",
+        "example": "The authors allege that another team copied their figures.",
+        "choices": [
+          "intervene",
+          "dampen",
+          "outsource",
+          "wage"
+        ],
+        "ref": {
+          "author": "James Joyce",
+          "title": "Ulysses",
+          "place": "Episode 12 · Cyclops",
+          "url": "https://www.gutenberg.org/cache/epub/4300/pg4300-images.html#chap12:~:text=Or%20so%20they%20allege"
+        }
+      }
+    ]
+  },
+  {
+    "term": "stamina",
+    "art": "meadow",
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The physical or mental strength to keep going for a long time.",
+        "line": "My father has more | than I, for he is country-born.",
+        "hint": "The speaker is comparing how much effort each person can sustain.",
+        "example": "It takes mental stamina to proofread a long technical paper.",
+        "choices": [
+          "apparel",
+          "wrangling",
+          "imputation",
+          "excerpt"
+        ],
+        "ref": {
+          "author": "Jack London",
+          "title": "The People of the Abyss",
+          "place": "Chapter 25 · A young Londoner speaking",
+          "url": "https://www.gutenberg.org/cache/epub/1688/pg1688-images.html#chap25:~:text=My%20father%20has%20more%20stamina"
+        }
+      }
+    ]
+  },
+  {
+    "term": "outsource",
+    "art": "observatory",
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To hire an outside person or company to do work for an organization.",
+        "line": "Organizations should selectively | to supplement their internal workforces and maximize cloud utilization and security.",
+        "hint": "The organization needs skills its own staff cannot supply.",
+        "example": "The lab decided to outsource the manufacture of its custom lenses.",
+        "choices": [
+          "downsize",
+          "concede",
+          "intervene",
+          "withdraw"
+        ],
+        "ref": {
+          "author": "U.S. Government Accountability Office",
+          "title": "Cloud Computing",
+          "place": "GAO-25-106369 · Page 46",
+          "url": "https://files.gao.gov/assets/gao-25-106369.pdf#page=51"
+        }
+      }
+    ]
+  }
+]

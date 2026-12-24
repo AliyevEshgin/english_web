@@ -1,0 +1,51 @@
+# Folio · English practice
+
+## Start here
+
+Open [Folio.html](../Folio.html) with Chrome or Edge. Choose **Tests → My PDFs** for your private collection or **Tests → Folio tests** for six original quizzes. **Practice** starts vocabulary practice. **Word bank** lets you browse meanings and read the sources.
+
+You can close a test and return from **Tests → In progress**. After a test, use **Review missed** to try only the questions you missed. Review updates your latest score. Retaking a full test replaces its previous score.
+
+Use the letter keys for the choices shown, or number keys 1–9 and 0 for the tenth answer. Press Enter to continue after answering.
+
+## Where everything lives
+
+| Item | File or location |
+| --- | --- |
+| Personal study app, including the imported questions | [Folio.html](../Folio.html) |
+| Vocabulary list, definitions, examples and passages | [data/words.json](data/words.json) |
+| Original grammar and vocabulary tests | [data/original.json](data/original.json) |
+| Extra public examples | [data/original-lines.json](data/original-lines.json) |
+| Public directory of links to the publisher | [data/links.json](data/links.json) |
+| App layout, design and behavior | [app](app/) |
+| Fonts, licenses, illustrations and prompts | [assets](assets/) |
+| Private question bank and file inventory | [private/imported.json](private/imported.json) |
+| Original folder used for PDF links | [private/pdf-folder.txt](private/pdf-folder.txt) |
+| Standalone web edition | [Web/index.html](../Web/index.html) |
+| Personal additions, bookmarks, answers and progress | Browser storage on the device where you study |
+
+The local file and the website have separate storage. Each visitor starts with their own study history. There is no account or automatic synchronization. Local file storage can depend on the browser and the full file path. Open the same file in the same browser to continue.
+
+**Back up your work** through **Progress → Back up data → Export backup**. Save the downloaded JSON somewhere private. Use **Restore backup** in the same menu to transfer your words and scores. Restoring replaces the current progress. Tests absent from the destination edition are skipped, so keep your original laptop backup.
+
+## Personal PDF library
+
+All 176 original PDFs remain in OneDrive. The study copy contains 167 distinct tests and 4,445 questions across 14 topics. Two individual files repeat existing tests, and seven merged files collect those same tests. A quiz works without the PDFs. The PDF page buttons need access to the originals at their existing paths. The publisher links need internet access.
+
+The importer preserved the original keys. The reader uses the publisher's updated answers for [test 291](https://englishtestsonline.com/upper-level-vocabulary-test-5/) questions 35 and 40, [test 624](https://englishtestsonline.com/grammar-word-order-punctuation-diagnostic-test-with-answers-8/) question 2 and [test 627](https://englishtestsonline.com/grammar-word-order-punctuation-diagnostic-test-with-answers-11/) question 2. Where the updated answer differs, the data keeps the old one as `printedAnswer`. Notes after grading explain corrections, including four restored “Both” choices. Thirteen questions repeat a wrong choice as printed. Answer choices use zero-based indices in the data, so 0 represents A. As with any answer key, check the original when an answer seems questionable.
+
+## Editing the project
+
+Open this folder in VS Code. The readable data and code in this folder are the source for both editions. Editing the built HTML directly will make your changes easy to lose on a rebuild.
+
+1. Back up any file you want to edit. In `data/words.json` each vertical bar in a sentence marks the missing word. Keep four distinct distractors. For an original test in `data/original.json`, keep a stable test ID and the order of its questions so saved progress continues to match.
+2. Open a terminal in this **Folio Project** folder. Run `python build.py` to rebuild the two HTML files. Python 3 is sufficient for this step. This command leaves your original PDFs unchanged.
+3. To rebuild just the public file, run `python build.py --web-only`. Rebuilding does not publish. The public package contains a single file, `Web/index.html`. Share only the website address or that file.
+4. The optional extraction script in `private/importer.py` uses PyMuPDF and is tailored to this specific collection. It is not required to use Folio. Review the file manifest and the notes before replacing the private bank with another import.
+
+## Public edition
+
+[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 20 word entries, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**. Six example sentences replace selected source passages in this edition.
+
+Keep **Folio.html**, **Folio Project** and exported backups private. [English Tests Online’s terms](https://englishtestsonline.com/terms-of-use/) allow links to the publisher and restrict republication of the test content. Obtain permission before offering the imported material publicly. Build future paid content from original lessons or material licensed for your intended use. The current version has no ads or payment system.
+
