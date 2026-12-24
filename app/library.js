@@ -4,7 +4,10 @@ const testView={id:null,search:'',topic:'',status:'',page:0,section:localEdition
 const testIndex=new Map(items.map(t=>[t.id,t]));
 const size=12;
 // The personal edition has these built in. The website loads them after login.
-const imported=t=>!!(t.file||t.imported);
+const imported=t=>!t.mine&&!!(t.file||t.imported);
+// Questions written from the owner's notes. They are private and carry a pencil mark.
+const mineMark=t=>t.mine?`<span class="mineMark" role="img" aria-label="From your notes" title="From your notes">${icon('mine',16)}</span>`:'';
+const sectionOf=t=>t.mine?'mine':imported(t)?'pdf':'original';
 const abcs='ABCDEFGHIJ';
 const fmt=n=>n.toLocaleString('en');
 const qCount=arr=>arr.reduce((v,t)=>v+t.questions.length,0);
@@ -33,15 +36,15 @@ function cleanTestProgress(data){
 }
 function testsView(){
   if(testView.id)return testPage(testIndex.get(testView.id));
-  const pdfItems=items.filter(imported), originals=items.filter(t=>!imported(t));
+  const pdfItems=items.filter(imported), originals=items.filter(t=>sectionOf(t)==='original'),mineItems=items.filter(t=>t.mine);
   const selected=testView.section;
-  const card=selected==='pdf'?pdfItems:selected==='original'?originals:partners;
+  const card=selected==='pdf'?pdfItems:selected==='mine'?mineItems:selected==='original'?originals:partners;
   const groupOptions=[...new Set(card.map(t=>t.topic))].sort((a,b)=>a.localeCompare(b));
-  const description=selected==='pdf'?`${fmt(card.length)} tests · ${fmt(qCount(card))} questions from your PDFs`:selected==='original'?`${card.length} tests · ${fmt(qCount(card))} questions with explanations`:`${partners.length} links to English Tests Online · Opens in a new tab`;
+  const description=selected==='pdf'?`${fmt(card.length)} tests · ${fmt(qCount(card))} questions from your PDFs`:selected==='mine'?`${fmt(qCount(card))} questions from your notes · Only you can see them`:selected==='original'?`${card.length} tests · ${fmt(qCount(card))} questions with explanations`:`${partners.length} links to English Tests Online · Opens in a new tab`;
   const sectionButton=(id,name)=>`<button data-section="${id}" aria-pressed="${selected===id}">${name}</button>`;
   return `<div class="panel finish libraryHead"><div class="summary">
       <h1>Test library</h1><p>${description}</p>
-      <div class="modes sections">${pdfItems.length?sectionButton('pdf','My PDFs'):''}${sectionButton('original','Folio tests')}${pdfItems.length?'':sectionButton('more','More practice')}</div>
+      <div class="modes sections">${mineItems.length?sectionButton('mine','My notes'):''}${pdfItems.length?sectionButton('pdf','My PDFs'):''}${sectionButton('original','Folio tests')}${pdfItems.length?'':sectionButton('more','More practice')}</div>
     </div><div class="art observatory" aria-hidden="true"></div></div>
     ${selected==='pdf'?copyBar():''}
     <div class="tools testTools">
@@ -55,7 +58,7 @@ function libraryRow(t,external=false){
   const r=getRun(t);
   const meta=external?'English Tests Online':t.questions.length+' questions';
   const label=!r?'Start':r.done?'Results':'Resume';
-  const content=`<div><span class="subline">${esc(t.topic)} · ${esc(t.id.toUpperCase())}</span>
+  const content=`<div><span class="subline">${mineMark(t)}${esc(t.topic)} · ${esc(t.id.toUpperCase())}</span>
       <h3>${esc(t.title)}</h3></div>
     <div class="row"><div class="meta">${r?(r.done?score(t,r)+' / '+r.a.length+' correct':doneCount(r)+' of '+r.a.length+' answered'):meta}</div>
       <span class="actionText">${external?'Visit test':label}</span></div>`;
@@ -65,7 +68,7 @@ function libraryRow(t,external=false){
 function updateTests(){
   const {search,topic,status,section}=testView,external=section==='more';
   const searchText=search.toLowerCase().trim();
-  const tests=(external?partners:items.filter(t=>imported(t)===(section==='pdf'))).filter(t=>
+  const tests=(external?partners:items.filter(t=>sectionOf(t)===section)).filter(t=>
     (!topic||t.topic===topic)&&(!status||status===runStatus(t))&&[t.id,t.topic,t.title,t.file||''].join(' ').toLowerCase().includes(searchText));
   if(!external)tests.sort((a,b)=>Number(runStatus(b)==='open')-Number(runStatus(a)==='open')||(getRun(b)?.updated||0)-(getRun(a)?.updated||0));
   const pages=Math.max(1,Math.ceil(tests.length/size));
@@ -98,7 +101,7 @@ function openTest(id){
   state.tests??={};
   state.tests[id]??=newRun(t);
   testView.id=id;
-  if(testView.section!==(imported(t)?'pdf':'original'))Object.assign(testView,{section:imported(t)?'pdf':'original',page:0,topic:'',status:'',search:''});
+  if(testView.section!==sectionOf(t))Object.assign(testView,{section:sectionOf(t),page:0,topic:'',status:'',search:''});
   tab='tests';save();render();
 }
 document.addEventListener('input',e=>{
