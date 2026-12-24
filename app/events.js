@@ -44,7 +44,7 @@ function progress(){
     `<div class="empty"><h3>${seen?'All caught up':'Ready for your first question?'}</h3>
     <p>Words you miss or skip stay here until you answer them correctly.</p>
     <button class="textBtn" data-go="practice">Go to practice ${icon('arrow')}</button></div>`}</div>
-    <p class="small muted explanation">Overall accuracy counts every practice answer, including skips and reviews. ${whereSaved()}</p>${testStats()}`;
+    <p class="small muted explanation">Overall accuracy counts every practice answer, including skips and reviews. ${whereSaved()}</p>${talkProgress()}${testStats()}`;
 }
 function pop(title,content){
   modal.innerHTML=`<div class="dialogTop"><h2 id="modalTitle">${esc(title)}</h2><button class="iconBtn" aria-label="Close" data-do="close">${icon('close',23)}</button></div>${content}`;
@@ -100,6 +100,7 @@ function about(){
     <p>Easy covers levels A1 to B1, Medium is B2, and Hard is C1 and C2. The levels run from A1 for beginners to C2 for proficient speakers, and each word’s level is an estimate. Words you add have no level, so find them under My words and All words.</p>
     <p>Phrasal verbs are grouped by their main verb, such as get, take and look. The answer choices show the basic form, so “take over” can appear as “took over” in the sentence.</p>
     <p>New and missed words come up more often. After a correct answer, words with more than one meaning rotate to the next one. Many words also have several sentences, and practice moves to another one each time. Missed and skipped meanings stay in review.</p>
+    <h3>Quick replies</h3><p>Someone asks an everyday question and you answer in one natural sentence. Folio checks the length and a few common slips, then shows two other replies. It cannot judge meaning, so it gives no mark.</p>
     <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
     <p>Published passages link to their sources after you answer and in the word bank. Ellipses show omissions. Line breaks and quotation marks may vary by edition. Other practice sentences are labeled as examples.</p>
@@ -165,7 +166,7 @@ function validated(d){
     return {kind:'normal',category:known?wanted:'all',i:kept.length-1,questions:kept,
       done:counted?r.done:asked.length,right:counted?r.right:asked.filter(isRight).length,...(known&&terms.length&&{terms})};
   }
-  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests),history:cleanHistory(d.history)};
+  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests),history:cleanHistory(d.history),replies:cleanReplies(d.replies)};
 }
 let pending=null;
 modal.addEventListener('close',()=>{
@@ -190,7 +191,7 @@ document.addEventListener('click',e=>{
   const btn=e.target.closest('button');
   if(!btn||btn.disabled)return;
   const a=btn.dataset;
-  if(a.go){tab=a.go;picking=tab==='practice';if(tab==='tests')testView.id=null;render();return}
+  if(a.go){tab=a.go;picking=tab==='practice';talk=null;if(tab==='tests')testView.id=null;render();return}
   if(a.mode){state.mode=a.mode;save();render(false);$('button[data-mode="'+a.mode+'"]').focus({preventScroll:true});return}
   if(a.choice!==undefined){answer(Number(a.choice));return}
   if(a.category){start(a.category);render();return}
@@ -215,8 +216,8 @@ document.addEventListener('click',e=>{
     case 'next':advance();return;
     case 'hint':active().hint=!active().hint;save();render(false);$('.hintBtn').focus({preventScroll:true});
       if($('.hintBox'))$('.hintBox').scrollIntoView({block:'nearest'});return;
-    case 'categories':picking=true;break;
-    case 'continue':picking=false;break;
+    case 'categories':picking=true;talk=null;break;
+    case 'continue':picking=false;talk=null;break;
     case 'review':start('review');break;
     case 'subset':
       // A search narrows the category to the words it found.
@@ -232,7 +233,9 @@ document.addEventListener('click',e=>{
     case 'restore':if(!pending)return;
       // Keep recorded answer times, which older backups do not have.
       pending.history=mergeHistory(undefined,state.history,pending.history);
-      state=pending;pending=null;modal.close();picking=false;save();query='';filter='all';message('Backup restored');break;
+      // Backups from before quick replies have none, so keep the current ones.
+      if(!Object.keys(pending.replies).length)pending.replies=state.replies;
+      state=pending;pending=null;modal.close();picking=false;talk=null;save();query='';filter='all';message('Backup restored');break;
     default:return;
   }
   tab='practice';render();

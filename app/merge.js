@@ -33,6 +33,7 @@ function mergeStudy(base,local,cloud){
     // An opened but unanswered test never replaces one with answers.
     tests:mergeKeys(base.tests,local.tests,cloud.tests,(a,b)=>!answers(a)!==!answers(b)?(answers(a)?a:b):b.updated>a.updated?b:a),
     history:mergeHistory(base.history,local.history,cloud.history),
+    replies:mergeReplies(base.replies,local.replies,cloud.replies),
     ...session
   };
 }

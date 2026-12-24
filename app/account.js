@@ -139,6 +139,7 @@ function refreshView(){
   const field=document.activeElement?.id;
   if(field==='search')updateList();
   else if(field==='findTest')updateTests();
+  else if(field==='reply')return; // Do not interrupt someone who is typing.
   else{
     if(testView.id&&!(testIndex.has(testView.id)&&getRun(testIndex.get(testView.id))))testView.id=null;
     render(false);
