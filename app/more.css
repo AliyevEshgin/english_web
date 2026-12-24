@@ -18,6 +18,9 @@
 .category:disabled{background:#f2f3ec}
 .category:disabled .art{opacity:.45;filter:grayscale(.7)}
 .category .art{margin:0;min-height:0;aspect-ratio:2.9;width:100%;mask-image:linear-gradient(#000 70%,transparent)}
+.categories.verbs{grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:12px}
+.category.verb{gap:3px;padding:14px 17px}
+.verb .categoryName{font-size:22px}
 .categoryText{display:flex;flex-direction:column;align-items:flex-start;gap:6px;flex:1;padding:18px 20px}
 .categoryName{font:550 25px/1.2 var(--serif);letter-spacing:-.02em}
 .category .level{margin-left:7px;vertical-align:.25em}
@@ -246,7 +249,7 @@ pre{white-space:pre-wrap;font:13px/1.5 var(--sans)}
   .actions button{font-size:14px;padding:9px 13px}
   .finish .summary{padding:22px 16px 16px}
 }
-@media(max-width:800px){.categories{grid-template-columns:1fr 1fr;gap:11px}}
+@media(max-width:800px){.categories{grid-template-columns:1fr 1fr;gap:11px}.categories.verbs{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:9px}}
 @media(max-width:645px){
   .meterName{display:inline}
   .meter .position{padding-left:10px}

@@ -2,7 +2,7 @@
 
 ## Start here
 
-Open [Folio.html](../Folio.html) with Chrome or Edge. Choose **Tests → My PDFs** for your private collection or **Tests → Folio tests** for six original quizzes. **Practice** offers vocabulary by difficulty. Choose Easy, Medium, Hard or one of your lists, and random questions continue until you stop. **Word bank** lets you browse meanings and read the sources.
+Open [Folio.html](../Folio.html) with Chrome or Edge. Choose **Tests → My PDFs** for your private collection or **Tests → Folio tests** for six original quizzes. **Practice** offers vocabulary by difficulty and phrasal verbs by main verb. Choose Easy, Medium, Hard, a verb such as get or take, or one of your lists, and random questions continue until you stop. **Word bank** lets you browse meanings and read the sources.
 
 You can close a test and return from **Tests → In progress**. After a test, use **Review missed** to try only the questions you missed. Review updates your latest score. Retaking a full test replaces its previous score.
 
@@ -14,6 +14,7 @@ Use the letter keys for the choices shown, or number keys 1–9 and 0 for the te
 | --- | --- |
 | Personal study app, including the imported questions | [Folio.html](../Folio.html) |
 | Vocabulary list, definitions, examples and passages | [data/words.json](data/words.json) |
+| Phrasal verbs, in the same format | [data/phrasal-verbs.json](data/phrasal-verbs.json) |
 | American pronunciations for about 85,000 words | [data/pronunciations.txt](data/pronunciations.txt) |
 | Original grammar and vocabulary tests | [data/original.json](data/original.json) |
 | Extra public examples | [data/original-lines.json](data/original-lines.json) |
@@ -58,14 +59,14 @@ The importer preserved the original keys. The reader uses the publisher's update
 
 Open this folder in VS Code. The readable data and code in this folder are the source for both editions. Editing the built HTML directly will make your changes easy to lose on a rebuild.
 
-1. Back up any file you want to edit. In `data/words.json` each vertical bar in a sentence marks the missing word. Keep four distinct distractors. The `level` is an estimated CEFR level from `A1` to `C2`, not one from a published word list. It decides its practice category: Easy is A1 to B1, Medium is B2, and Hard is C1 and C2. A word without a level appears only under **All words** and your own lists. An optional `form` is the wording shown in the sentence when it differs from the entry, `compare` lists related entries, and the highest `batch` number appears under **Latest additions** in the Word bank. For an original test in `data/original.json`, keep a stable test ID and the order of its questions so saved progress continues to match.
+1. Back up any file you want to edit. In `data/words.json` each vertical bar in a sentence marks the missing word. Keep four distinct distractors. The `level` is an estimated CEFR level from `A1` to `C2`, not one from a published word list. It decides its practice category: Easy is A1 to B1, Medium is B2, and Hard is C1 and C2. A word without a level appears only under **All words** and your own lists. Phrasal verbs are in `data/phrasal-verbs.json`, where `verb` names the main verb. A verb with four or more entries gets its own category, and the rest share **Other verbs**. A term can appear in only one of the two files. An optional `form` is the wording shown in the sentence when it differs from the entry, `compare` lists related entries, and the highest `batch` number appears under **Latest additions** in the Word bank. For an original test in `data/original.json`, keep a stable test ID and the order of its questions so saved progress continues to match.
 2. Open a terminal in this **Folio Project** folder. Run `python build.py` to rebuild the two HTML files. Python 3 is sufficient for this step. This command leaves your original PDFs unchanged.
 3. To rebuild just the public file, run `python build.py --web-only`. Rebuilding does not publish. The public package contains a single file, `Web/index.html`. Share only the website address or that file.
 4. The optional extraction script in `private/importer.py` uses PyMuPDF and is tailored to this specific collection. It is not required to use Folio. Review the file manifest and the notes before replacing the private bank with another import.
 
 ## Public edition
 
-[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 385 word entries, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**. Six example sentences replace selected source passages in this edition.
+[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 677 entries, 292 of them in the phrasal verb list, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**. Six example sentences replace selected source passages in this edition.
 
 Keep **Folio.html**, **Folio Project** and exported backups private. [English Tests Online’s terms](https://englishtestsonline.com/terms-of-use/) allow links to the publisher and restrict republication of the test content. Obtain permission before offering the imported material publicly. Build future paid content from original lessons or material licensed for your intended use. The current version has no ads or payment system.
 

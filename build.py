@@ -41,7 +41,9 @@ def title(s):
     return re.sub(r'\s+',' ',s).strip()
 
 def make(public):
-    bank=load('data/words.json')
+    bank=load('data/words.json')+load('data/phrasal-verbs.json')
+    terms=[w['term'].lower() for w in bank]
+    assert len(terms)==len(set(terms)), 'A term appears twice in the word lists'
     tests=load('data/original.json')['tests']
     links=load('data/links.json') if public else []
     for link in links:
