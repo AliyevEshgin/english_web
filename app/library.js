@@ -3,6 +3,8 @@
 const testView={id:null,search:'',topic:'',status:'',page:0,section:localEdition?'pdf':'original'};
 const testIndex=new Map(items.map(t=>[t.id,t]));
 const size=12;
+// The personal edition has these built in. The website loads them after login.
+const imported=t=>!!(t.file||t.imported);
 const abcs='ABCDEFGHIJ';
 const fmt=n=>n.toLocaleString('en');
 const qCount=arr=>arr.reduce((v,t)=>v+t.questions.length,0);
@@ -31,7 +33,7 @@ function cleanTestProgress(data){
 }
 function testsView(){
   if(testView.id)return testPage(testIndex.get(testView.id));
-  const pdfItems=items.filter(t=>t.file), originals=items.filter(t=>!t.file);
+  const pdfItems=items.filter(imported), originals=items.filter(t=>!imported(t));
   const selected=testView.section;
   const card=selected==='pdf'?pdfItems:selected==='original'?originals:partners;
   const groupOptions=[...new Set(card.map(t=>t.topic))].sort((a,b)=>a.localeCompare(b));
@@ -39,8 +41,9 @@ function testsView(){
   const sectionButton=(id,name)=>`<button data-section="${id}" aria-pressed="${selected===id}">${name}</button>`;
   return `<div class="panel finish libraryHead"><div class="summary">
       <h1>Test library</h1><p>${description}</p>
-      <div class="modes sections">${localEdition?sectionButton('pdf','My PDFs'):''}${sectionButton('original','Folio tests')}${localEdition?'':sectionButton('more','More practice')}</div>
+      <div class="modes sections">${pdfItems.length?sectionButton('pdf','My PDFs'):''}${sectionButton('original','Folio tests')}${pdfItems.length?'':sectionButton('more','More practice')}</div>
     </div><div class="art observatory" aria-hidden="true"></div></div>
+    ${selected==='pdf'?copyBar():''}
     <div class="tools testTools">
       <label class="search">${icon('search',20)}<input type="search" id="findTest" aria-label="Search tests" value="${esc(testView.search)}" placeholder="Search tests or enter a test number"></label>
       <select id="topic" aria-label="Choose a topic"><option value="">All topics</option>${groupOptions.map(t=>`<option ${testView.topic===t?'selected':''} value="${esc(t)}">${esc(t)}</option>`).join('')}</select>
@@ -62,7 +65,7 @@ function libraryRow(t,external=false){
 function updateTests(){
   const {search,topic,status,section}=testView,external=section==='more';
   const searchText=search.toLowerCase().trim();
-  const tests=(external?partners:items.filter(t=>!!t.file===(section==='pdf'))).filter(t=>
+  const tests=(external?partners:items.filter(t=>imported(t)===(section==='pdf'))).filter(t=>
     (!topic||t.topic===topic)&&(!status||status===runStatus(t))&&[t.id,t.topic,t.title,t.file||''].join(' ').toLowerCase().includes(searchText));
   if(!external)tests.sort((a,b)=>Number(runStatus(b)==='open')-Number(runStatus(a)==='open')||(getRun(b)?.updated||0)-(getRun(a)?.updated||0));
   const pages=Math.max(1,Math.ceil(tests.length/size));
@@ -74,7 +77,7 @@ function updateTests(){
     ${pages>1?`<div class="pager row"><button class="outline" data-page="${index-1}" ${!index?'disabled':''}>Previous</button>
       <label>Page <select id="jumpPage" aria-label="Page">${Array.from({length:pages},(_,i)=>`<option value="${i}" ${i===index?'selected':''}>${i+1}</option>`).join('')}</select> of ${pages}</label>
       <button class="outline" data-page="${index+1}" ${index===pages-1?'disabled':''}>Next</button></div>`:''}
-    ${section==='pdf'?'<p class="small muted explanation">English Tests Online · Personal study copy. Scores follow the supplied answer keys. Check the source PDF if an answer seems unusual.</p>':''}`;
+    ${section==='pdf'?'<p class="small muted explanation">English Tests Online · Personal study copy. Scores follow the supplied answer keys. Check the '+(localEdition?'source PDF':'publisher’s test')+' if an answer seems unusual.</p>':''}`;
 }
 function testStats(){
   const attempted=items.filter(getRun).sort((a,b)=>getRun(b).updated-getRun(a).updated);
@@ -95,7 +98,7 @@ function openTest(id){
   state.tests??={};
   state.tests[id]??=newRun(t);
   testView.id=id;
-  if(testView.section!==(t.file?'pdf':'original'))Object.assign(testView,{section:t.file?'pdf':'original',page:0,topic:'',status:'',search:''});
+  if(testView.section!==(imported(t)?'pdf':'original'))Object.assign(testView,{section:imported(t)?'pdf':'original',page:0,topic:'',status:'',search:''});
   tab='tests';save();render();
 }
 document.addEventListener('input',e=>{

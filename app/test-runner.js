@@ -23,7 +23,8 @@ function testFeedback(q,r,t){
     ${skip||ok?'':`<p class="chosen">Your answer was <b>${abcs[chosen]} · ${esc(q.choices[chosen])}</b></p>`}
     ${q.why?`<div class="note">${esc(q.why)}</div>`:''}
     ${q.note?`<p class="note caution">${esc(q.note)}</p>`:''}
-    ${t.file?`<p class="small muted keyinfo">${q.printedAnswer!==undefined?'Updated per publisher · Original':'Source'} <a href="${esc(t.uri)}#page=${t.keyPage}" target="_blank" rel="noopener">PDF answer key</a> · Page ${t.keyPage}</p>`:''}
+    ${t.file?`<p class="small muted keyinfo">${q.printedAnswer!==undefined?'Updated per publisher · Original':'Source'} <a href="${esc(t.uri)}#page=${t.keyPage}" target="_blank" rel="noopener">PDF answer key</a> · Page ${t.keyPage}</p>`:
+      q.printedAnswer!==undefined?'<p class="small muted keyinfo">Updated per publisher</p>':''}
     <button data-testdo="next" class="primary next">${r.i===r.order.length-1?'See results':'Next question'}</button>
   </section>`;
 }
@@ -31,7 +32,7 @@ function testPage(t){
   const r=getRun(t),idx=r.order[r.i],q=t.questions[idx],answered=r.a[idx]!==null;
   const position=r.i+1,total=r.order.length;
   const head=`<div class="row examBar"><button class="textBtn" data-testdo="back">${icon('tests')} All tests</button>
-    <span class="muted small">${t.file?'English Tests Online':'Folio'} · ${esc(t.id.toUpperCase())}</span></div>`;
+    <span class="muted small">${imported(t)?'English Tests Online':'Folio'} · ${esc(t.id.toUpperCase())}</span></div>`;
   if(r.done)return head+testResults(t,r);
   const right=r.order.filter(i=>r.a[i]===t.questions[i].answer).length;
   const options=q.choices.map((c,i)=>`<button class="option" data-pick="${i}" aria-keyshortcuts="${abcs[i]}"><span class="key">${abcs[i]}</span><span>${esc(c)}</span></button>`).join('');
@@ -44,7 +45,7 @@ function testPage(t){
     <div class="session exam ${long?'longTest':''}">
       <article class="page prompt"><div class="pageText"><div class="label">${esc(t.topic)}${r.review?' · Q'+q.n:''}</div>
       <blockquote class="${long?'passage':q.text.length>125?'long':''}">${testStatement(q,answered)}</blockquote>
-      ${t.file?`<div class="sourceLinks"><a href="${esc(t.uri)}#page=${q.page}" target="_blank" rel="noopener">PDF · Page ${q.page}</a>
+      ${imported(t)?`<div class="sourceLinks">${t.file?`<a href="${esc(t.uri)}#page=${q.page}" target="_blank" rel="noopener">PDF · Page ${q.page}</a>`:''}
       ${t.url?`<a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Publisher’s test</a>`:''}</div>`:''}
       </div><div class="art ${['meadow','petersburg','observatory'][idx%3]}" aria-hidden="true"></div></article>
       ${answered?testFeedback(q,r,t):`<section class="question"><h2>${caption}</h2><div class="answers ${q.choices.length>6?'many':''}">${options}</div>
@@ -68,7 +69,7 @@ function testResults(t,r){
       <span>${esc(q.choices[q.answer])}</span></summary>
       <div class="reviewBlock"><p>${testStatement(q)}</p>
       <p class="small ${ok?'':'bad'}">${a===-1?'Skipped':'You chose '+abcs[a]+' · '+esc(q.choices[a])}</p>
-      <p class="green">${t.file?'Answer key':'Answer'} · ${abcs[q.answer]} · ${esc(q.choices[q.answer])}</p>
+      <p class="green">${imported(t)?'Answer key':'Answer'} · ${abcs[q.answer]} · ${esc(q.choices[q.answer])}</p>
       ${q.why||q.note?`<p>${esc(q.why||q.note)}</p>`:''}
       ${t.file?`<a class="small" href="${esc(t.uri)}#page=${q.page}" target="_blank" rel="noopener">Read PDF page ${q.page}</a>`:''}</div></details>`;
     }).join('')}</div><button class="textBtn resume" data-testdo="back">All tests</button>`;

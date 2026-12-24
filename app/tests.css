@@ -119,3 +119,5 @@
 }
 @media(max-width:360px){nav button{font-size:13px}.sections button{padding-inline:10px}}
 
+.copyBar{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-top:15px;padding:14px 24px}
+.copyBar p{flex:1 1 260px;margin:0;font-size:15px;color:#52665b}

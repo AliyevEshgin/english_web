@@ -74,7 +74,7 @@ def make(public):
             for line in [s]+s.get('extra',[]):
                 assert line['line'].count('|')==1 and line['hint'] and len(set([w['term']]+line.get('choices',s['choices'])))==5, w['term']
     data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\n'
-    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','quiz','library','test-runner','merge','account','events'])
+    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','quiz','library','test-runner','merge','account','questions','events'])
     css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests'])
     page=read('app/page.html').replace('/*style*/',css).replace('/*app*/',app)
     page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt'),read('assets/cmudict.txt')]))

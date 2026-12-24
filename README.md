@@ -36,7 +36,7 @@ The local file and the website have separate storage. Each visitor starts with t
 
 ## Login and saved progress
 
-Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers and scores. It never stores the test questions.
+Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers and scores. It holds the imported questions only if you copy them there yourself, as described below.
 
 The login uses a free Firebase project. To set it up:
 
@@ -45,6 +45,16 @@ The login uses a free Firebase project. To set it up:
 3. Register a web app under **Project settings**, copy its `apiKey` and `projectId` into [data/account.json](data/account.json), and rebuild. These values identify the project and are not secrets. Never put a password in this folder.
 
 With empty values in `data/account.json`, the login is hidden and progress stays in the browser.
+
+### Your imported questions on the website
+
+The public website and this repository never contain the imported questions. To take them on the website, copy them to your own account:
+
+1. Publish the current [firestore.rules](firestore.rules) in the Firebase console under **Firestore Database → Rules**. The `questions` rule lets each account open only its own copy.
+2. Open `Folio.html`, log in, and choose **Tests → My PDFs → Copy to my website**.
+3. Log in on the website. The tests appear under **Tests → My PDFs** in place of the publisher links, and other visitors still see the links.
+
+Both editions use the same test IDs, so a test started in one continues in the other. The website keeps a copy in the browser for offline use and removes it when you log out. PDF page buttons appear only in `Folio.html`. After changing `private/imported.json`, rebuild and choose **Copy again**. The compressed copy is a single Firestore document, which must stay under 1 MiB.
 
 ## Pronunciation
 
@@ -69,7 +79,7 @@ Open this folder in VS Code. The readable data and code in this folder are the s
 
 ## Public edition
 
-[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 795 entries, 292 of them in the phrasal verb list, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**. Six example sentences replace selected source passages in this edition.
+[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 795 entries, 292 of them in the phrasal verb list, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**, which your own tests replace when you log in. Six example sentences replace selected source passages in this edition.
 
 Keep **Folio.html**, **Folio Project** and exported backups private. [English Tests Online’s terms](https://englishtestsonline.com/terms-of-use/) allow links to the publisher and restrict republication of the test content. Obtain permission before offering the imported material publicly. Build future paid content from original lessons or material licensed for your intended use. The current version has no ads or payment system.
 

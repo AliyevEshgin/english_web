@@ -103,7 +103,7 @@ function about(){
     <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
     <p>Published passages link to their sources after you answer and in the word bank. Ellipses show omissions. Line breaks and quotation marks may vary by edition. Other practice sentences are labeled as examples.</p>
-    <h3>Test library</h3><p>${localEdition?'The imported tests are for personal study. They use the printed answer keys from English Tests Online. Open an original PDF to check a question.':'Folio tests include explanations. External test links open English Tests Online, where their own terms apply.'}</p>
+    <h3>Test library</h3><p>${localEdition?'The imported tests are for personal study. They use the printed answer keys from English Tests Online. Open an original PDF to check a question.':'Folio tests include explanations. '+(hasImported()?'The tests under My PDFs are your private copy. Only your account can open them.':'External test links open English Tests Online, where their own terms apply.')}</p>
     <h3>Your data</h3><p>${cloud?'Personal words and scores stay in this browser. Log in to also save them to your account and continue on another device.':'Personal words and scores stay in this browser. There is no account or automatic syncing between devices.'} Use Progress to export a backup before switching browsers or clearing site data.</p>
     <details><summary>Illustration credits</summary><p>Made with the built-in ImageGen tool. The following prompts produced the three illustrations.</p>${prompts.map(p=>`<p class="small">${esc(p)}</p>`).join('')}</details>
     <details><summary>Font and pronunciation licenses</summary>${licenses.map(l=>`<pre>${esc(l)}</pre>`).join('')}</details>
@@ -246,6 +246,8 @@ document.addEventListener('keydown',e=>{
     else if(key==='H'){e.preventDefault();$('.hintBtn').click()}
   }else if(key==='ENTER'&&!e.target.closest('a,button')){e.preventDefault();advance()}
 });
+loadAccount();
+loadSavedQuestions();
 try{
   const saved=localStorage.getItem(storeKey);if(saved)state=validated(JSON.parse(saved));
   // The graph starts at the first visit.
@@ -253,7 +255,7 @@ try{
 }
 catch{message('Could not load saved progress.')}
 state.history??=newHistory(state);
-loadAccount();
+adoptScores();
 function openLatest(){
   if(location.hash==='#latest'){tab='bank';query='';filter='latest'}
 }
