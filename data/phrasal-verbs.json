@@ -52,8 +52,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To recover from something painful, such as an illness, a loss or a shock.",
-    "line": "It took her years to | the death of her father.",
-    "hint": "It means the pain slowly becomes bearable.",
+    "line": "You don't always | a loss; sometimes you grow until there is room for it.",
+    "hint": "The pain stops, and you feel well again.",
     "example": "You will get over this disappointment sooner than you think.",
     "choices": [
      "get up",
@@ -215,8 +215,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To have a friendly relationship with someone.",
-    "line": "I | my brother much better now that we live in different cities.",
-    "hint": "The sentence is about a friendly relationship.",
+    "line": "You don't have to love your colleagues, but you do have to | them from nine to five.",
+    "hint": "You have a friendly relationship.",
     "example": "Do you get on with your new manager?",
     "choices": [
      "get rid of",
@@ -301,8 +301,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To avoid doing something you should do.",
-    "line": "He pretended to be ill to | the exam.",
-    "hint": "He did not want to take the exam.",
+    "line": "The energy we use to | a small task is often more than the task itself needs.",
+    "hint": "We avoid doing it.",
     "example": "She always gets out of washing the dishes.",
     "choices": [
      "get over",
@@ -324,8 +324,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To have a friendly relationship.",
-    "line": "The two sisters argue all day, yet they | better than anyone I know.",
-    "hint": "Despite the arguments, they are good friends.",
+    "line": "The secret of how they | is simple: each of them thinks that the other one is slightly better.",
+    "hint": "They have a friendly relationship.",
     "example": "Do you get along with your neighbors?",
     "choices": [
      "get over",
@@ -383,8 +383,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To return to a place.",
-    "line": "Call me when you | from your trip.",
-    "hint": "The trip will be over.",
+    "line": "You leave home to see the world, and when you | you see your home for the first time.",
+    "hint": "You return.",
     "example": "We got back home after midnight.",
     "choices": [
      "get up",
@@ -419,8 +419,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To become more successful than others, especially at work.",
-    "line": "She took evening classes because she wanted to | in her career.",
-    "hint": "She wants success and promotion.",
+    "line": "He worked every weekend to |, and one day he looked back to see how far behind he had left his family.",
+    "hint": "He wanted to be more successful than others.",
     "example": "It is hard to get ahead without good contacts.",
     "choices": [
      "get over",
@@ -455,9 +455,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To escape from a person or place.",
-    "line": "The thief jumped over the wall and | before the police arrived.",
-    "form": "got away",
-    "hint": "The police did not catch the thief.",
+    "line": "You can take a holiday to | from your job, but your worries know how to pack.",
+    "hint": "You escape.",
     "example": "We need to get away from the city for a weekend.",
     "choices": [
      "get up",
@@ -479,8 +478,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To begin serious work on something.",
-    "line": "Enough small talk. Let’s | business.",
-    "hint": "The serious part starts now.",
+    "line": "Sharpening pencils is a wonderful way not to | work.",
+    "hint": "You begin seriously.",
     "example": "I must get down to studying for the exam.",
     "choices": [
      "get away with",
@@ -502,15 +501,14 @@
    {
     "pos": "phrasal verb",
     "meaning": "To finally do something you have been meaning to do.",
-    "line": "I bought the book in March and only | reading it in December.",
-    "form": "got round to",
-    "hint": "There was a long delay before he started. Americans often say “around.”",
+    "line": "“I'll call her when I | it,” he said each Sunday, for the last three years of his mother's life.",
+    "hint": "He finally does what he planned to do.",
     "example": "One day I will get round to painting the fence.",
     "choices": [
      "get away with",
      "get rid of",
      "get out of",
-     "get over"
+     "get by"
     ]
    }
   ]
@@ -526,8 +524,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To make people understand an idea.",
-    "line": "A good teacher can | a difficult idea in one simple sentence.",
-    "hint": "The students understand the idea.",
+    "line": "If they didn't understand you, don't say it louder; find another way to | your point.",
+    "hint": "You make people understand it.",
     "example": "The advert did not get its message across.",
     "choices": [
      "get over",
@@ -549,8 +547,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To leave a bus, train, plane or bicycle.",
-    "line": "We need to | the bus at the next stop.",
-    "hint": "It is the opposite of getting on.",
+    "line": "She didn't | at her stop, just once, to see where the bus went, and that is how she found the sea.",
+    "hint": "She stayed on the bus.",
     "example": "She got off the train in Baku.",
     "choices": [
      "get over",
@@ -572,8 +570,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To remove something you are wearing.",
-    "line": "In many homes, guests | their shoes at the door.",
-    "hint": "The guests walk in with only socks on.",
+    "line": "At the end of the day she would | her uniform and, with it, everyone else's problems.",
+    "hint": "She was wearing it.",
     "example": "Take off your wet coat and sit by the fire.",
     "choices": [
      "take after",
@@ -585,8 +583,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To leave the ground and begin to fly.",
-    "line": "The plane could not | because of the snow.",
-    "hint": "It stayed on the ground.",
+    "line": "A plane needs to face the wind to |, so a little resistance is not always bad news.",
+    "hint": "It leaves the ground.",
     "example": "We took off an hour late.",
     "choices": [
      "take after",
@@ -598,16 +596,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To suddenly become successful or popular.",
-    "line": "Her small online shop really | after one video of it went viral.",
-    "form": "took off",
-    "hint": "The business grew very quickly.",
+    "line": "Her business | in its eleventh year, and the newspapers called her an overnight success.",
+    "hint": "It suddenly became successful.",
     "example": "The song took off on social media.",
     "choices": [
      "take after",
      "take in",
      "take apart",
      "take back"
-    ]
+    ],
+    "form": "took off"
    }
   ]
  },
@@ -820,9 +818,8 @@
    {
     "pos": "verb phrase",
     "meaning": "To use an opportunity well, or to treat someone unfairly for your own gain.",
-    "line": "He | her kindness and never paid back a cent.",
-    "form": "took advantage of",
-    "hint": "He used her kindness for himself.",
+    "line": "Good weather comes and goes, so | the sunny days and learn to like the sound of rain.",
+    "hint": "You use the opportunity well.",
     "example": "Take advantage of the good weather while it lasts.",
     "choices": [
      "take care of",
@@ -844,8 +841,8 @@
    {
     "pos": "verb phrase",
     "meaning": "To join an activity with other people.",
-    "line": "More than two hundred countries and territories | the Olympic Games.",
-    "hint": "They join the event.",
+    "line": "You don't have to be good at singing to | the song.",
+    "hint": "You join in.",
     "example": "Did you take part in the discussion?",
     "choices": [
      "take care of",
@@ -902,9 +899,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To get control of something, or to start doing a job in place of someone else.",
-    "line": "When her father retired, she | the family business.",
-    "form": "took over",
-    "hint": "She became the person in charge.",
+    "line": "If you let a guest decide everything, don't be surprised when they | the house.",
+    "hint": "They get control of it.",
     "example": "Can you take over the driving for an hour?",
     "choices": [
      "take after",
@@ -926,8 +922,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To admit that something you said was wrong.",
-    "line": "Think before you speak, because you cannot always | your words.",
-    "hint": "You would like to unsay them.",
+    "line": "You can say sorry, but you can never quite | a cruel word.",
+    "hint": "You can't make it unsaid.",
     "example": "I take back what I said about your cooking.",
     "choices": [
      "take after",
@@ -963,9 +959,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To fill an amount of space or time.",
-    "line": "That old piano | half the room.",
-    "form": "takes up",
-    "hint": "There is not much space left.",
+    "line": "Old anger doesn't pay rent, and yet it can | half the rooms in your head.",
+    "hint": "It fills the space.",
     "example": "Meetings take up most of my morning.",
     "choices": [
      "take after",
@@ -987,8 +982,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To look or behave like an older member of your family.",
-    "line": "Everyone says I | my mother: the same eyes and the same bad temper.",
-    "hint": "They look alike.",
+    "line": "We promise never to be like our parents, and one morning we | them in the mirror, voice and all.",
+    "hint": "We look and act like them.",
     "example": "He takes after his grandfather, who was also a musician.",
     "choices": [
      "take over",
@@ -1030,8 +1025,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To understand and remember what you hear or read.",
-    "line": "The lecture was so fast that I could hardly | a word.",
-    "hint": "The speaker went too fast to understand.",
+    "line": "Read slowly: one page that you truly | is worth fifty that only pass before your eyes.",
+    "hint": "You understand and remember it.",
     "example": "She read the letter twice before she took it in.",
     "choices": [
      "take after",
@@ -1053,9 +1048,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To remove something from inside a place.",
-    "line": "He opened his wallet and | an old photograph of his wife.",
-    "form": "took out",
-    "hint": "The photograph had been inside.",
+    "line": "On hard days she would | the first letter he ever wrote to her and read only the last line.",
+    "hint": "It was in a box, and now it is in her hand.",
     "example": "Take out your books and turn to page ten.",
     "choices": [
      "take after",
@@ -1077,9 +1071,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To write something that someone says.",
-    "line": "The police officer | every word the witness said.",
-    "form": "took down",
-    "hint": "The officer had a notebook.",
+    "line": "He tried to | every word of the lecture, and so he missed the lecture.",
+    "hint": "He wrote everything.",
     "example": "Let me take down your phone number.",
     "choices": [
      "take after",
@@ -1397,8 +1390,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To try to discover the facts about something.",
-    "line": "The police promised to | the complaint.",
-    "hint": "They will search for the facts.",
+    "line": "Before you laugh at a strange custom, | it; there is often a good reason that people have forgotten.",
+    "hint": "Try to find out the facts.",
     "example": "We are looking into the cause of the delay.",
     "choices": [
      "look back",
@@ -1420,15 +1413,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To be careful because there is danger.",
-    "line": "|! There’s a car coming!",
-    "hint": "It is a warning.",
+    "line": "“|!” is what we shout for a falling brick; for a falling friend we often say nothing.",
+    "hint": "It warns of danger.",
     "example": "Look out for ice on the road.",
     "choices": [
      "look after",
      "look into",
      "look up",
      "look over"
-    ]
+    ],
+    "form": "Look out"
    }
   ]
  },
@@ -1472,8 +1466,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To examine something quickly.",
-    "line": "Could you | my essay before I send it?",
-    "hint": "You want a quick check for mistakes.",
+    "line": "| an angry letter the next morning, and you will probably never send it.",
+    "hint": "Read it again quickly.",
     "example": "She looked over the contract and signed it.",
     "choices": [
      "look after",
@@ -1495,16 +1489,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To read or search quickly.",
-    "line": "He | all his old letters, but the one he wanted was gone.",
-    "form": "looked through",
-    "hint": "He searched among the letters.",
+    "line": "I | ten years of photos and found hundreds of sunsets, but almost none of my mother, who was holding the camera.",
+    "hint": "I examined them quickly, one after another.",
     "example": "I looked through the report on the train.",
     "choices": [
      "look after",
      "look down on",
      "look forward to",
      "look up to"
-    ]
+    ],
+    "form": "looked through"
    }
   ]
  },
@@ -1519,9 +1513,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To turn your head, or walk through a place, to see what is there.",
-    "line": "The room was silent. She |, but everyone had left.",
-    "form": "looked around",
-    "hint": "She checked every side of the room.",
+    "line": "If you think that you have nothing, | and count the things you once wished for.",
+    "hint": "Turn your head and see what is there.",
     "example": "We spent the morning looking around the old town.",
     "choices": [
      "look after",
@@ -1633,16 +1626,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To happen.",
-    "line": "Nobody would tell me what was |.",
-    "form": "going on",
-    "hint": "The speaker wants to know what is happening.",
+    "line": "Before you judge a silent house, remember that you never know what is | behind the curtains.",
+    "hint": "It is happening.",
     "example": "What is going on in there?",
     "choices": [
      "go off",
      "go without",
      "go over",
      "go by"
-    ]
+    ],
+    "form": "going on"
    }
   ]
  },
@@ -1786,8 +1779,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To leave home for something enjoyable.",
-    "line": "We were too tired to |, so we watched a film on the sofa.",
-    "hint": "They stayed at home instead.",
+    "line": "Nobody regrets the evening walk, but the sofa tells you every night not to |.",
+    "hint": "You leave the house for something enjoyable.",
     "example": "Do you want to go out for dinner?",
     "choices": [
      "go off",
@@ -1912,16 +1905,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To explode, or to make a sudden loud noise.",
-    "line": "My alarm | at five, and I threw it across the room.",
-    "form": "went off",
-    "hint": "It made a loud noise.",
+    "line": "The alarm doesn't change your life when it |; what you do in the next five seconds does.",
+    "hint": "It makes a loud noise.",
     "example": "A bomb went off near the station.",
     "choices": [
      "go up",
      "go over",
      "go without",
      "go through"
-    ]
+    ],
+    "form": "goes off"
    },
    {
     "pos": "phrasal verb",
@@ -1950,9 +1943,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To check or repeat something carefully.",
-    "line": "The night before the exam, she | her notes one last time.",
-    "form": "went over",
-    "hint": "She read them again.",
+    "line": "At night we | our mistakes again and again, and almost never our good moments.",
+    "hint": "We repeat them in our heads.",
     "example": "Let’s go over the plan once more.",
     "choices": [
      "go off",
@@ -1974,8 +1966,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To live or manage when you do not have something.",
-    "line": "Some parents | food so that their children can eat.",
-    "hint": "The parents have none.",
+    "line": "Try to | sugar, or news, or your phone for a week, and you will find out who was in charge.",
+    "hint": "You live without having it.",
     "example": "I cannot go without coffee for a whole day.",
     "choices": [
      "go over",
@@ -2020,16 +2012,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To fail and close. We say this about a business.",
-    "line": "Hundreds of small shops | during the crisis and never opened again.",
-    "form": "went under",
-    "hint": "They had to close.",
+    "line": "The restaurant | because the owner was too proud to ask customers why they had stopped coming.",
+    "hint": "The business failed.",
     "example": "The airline went under with huge debts.",
     "choices": [
      "go up",
      "go off",
      "go ahead",
      "go over"
-    ]
+    ],
+    "form": "went under"
    }
   ]
  },
@@ -2097,8 +2089,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To oppose or not agree with a rule, a belief or a person.",
-    "line": "She refused to sign, because it would | everything she believed in.",
-    "hint": "Signing would break her own principles.",
+    "line": "Fish that never | the current all end up in the same place.",
+    "hint": "They move in the opposite direction.",
     "example": "He went against his doctor’s advice.",
     "choices": [
      "go after",
@@ -2257,9 +2249,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To find something or meet someone by chance.",
-    "line": "While cleaning the attic, I | a box of my grandmother’s love letters.",
-    "form": "came across",
-    "hint": "He was not looking for them.",
+    "line": "You rarely find what you are looking for, but you often | what you need.",
+    "hint": "You find it by chance.",
     "example": "I came across an interesting article yesterday.",
     "choices": [
      "come up with",
@@ -2357,9 +2348,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To change your mind and agree with someone, or to happen again.",
-    "line": "My father hated my choice of career at first, but he slowly |.",
-    "form": "came around",
-    "hint": "In the end he accepted it.",
+    "line": "Say it once, kindly, and then leave the door open; people | in their own time.",
+    "hint": "They change their mind and agree.",
     "example": "She will come around to the idea.",
     "choices": [
      "come apart",
@@ -2481,16 +2471,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To become ill with something, usually not very serious.",
-    "line": "Half the class | the flu in the same week.",
-    "form": "came down with",
-    "hint": "The students became ill.",
+    "line": "He always | something on the first day of his holiday, because it was the first day his body was allowed to complain.",
+    "hint": "He became ill.",
     "example": "I think I am coming down with a cold.",
     "choices": [
      "come up with",
      "come across",
      "come down to",
      "come along"
-    ]
+    ],
+    "form": "came down with"
    }
   ]
  },
@@ -2505,9 +2495,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To become known, or to become available to buy or see.",
-    "line": "You can hide a lie for years, but sooner or later the truth |.",
-    "form": "comes out",
-    "hint": "People will learn it in the end.",
+    "line": "The truth will | sooner or later, so it might as well come from you.",
+    "hint": "People will learn about it.",
     "example": "Her new book comes out in May.",
     "choices": [
      "come across",
@@ -2558,9 +2547,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To separate into pieces.",
-    "line": "The old book | in my hands, and the pages fell on the floor.",
-    "form": "came apart",
-    "hint": "The book was in pieces.",
+    "line": "Cheap shoes | in the rain, and so do cheap promises.",
+    "hint": "They fall to pieces.",
     "example": "My shoes are coming apart.",
     "choices": [
      "come across",
@@ -2618,8 +2606,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To damage a relationship between two people.",
-    "line": "They had been friends since childhood, and they let nothing | them.",
-    "hint": "Nothing harmed their friendship.",
+    "line": "They agreed never to let money | them, and so they never lent each other any.",
+    "hint": "It damages their friendship.",
     "example": "Do not let money come between you.",
     "choices": [
      "come across",
@@ -2769,8 +2757,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To accept something unpleasant without complaining.",
-    "line": "She | the noise for a month before she finally knocked on their door.",
-    "hint": "She did not like it, but she said nothing.",
+    "line": "What you | today, you are teaching people to do again tomorrow.",
+    "hint": "You accept it without complaining.",
     "example": "I cannot put up with his rudeness any longer.",
     "choices": [
      "put on",
@@ -2821,11 +2809,11 @@
    {
     "pos": "phrasal verb",
     "meaning": "To place something you are holding on a surface.",
-    "line": "The story was so good that I could not | the book until dawn.",
-    "hint": "She kept holding and reading it.",
+    "line": "The glass isn't heavy, but hold it for an hour and your arm will hurt; some worries you just have to |.",
+    "hint": "You stop holding it.",
     "example": "Put down that knife!",
     "choices": [
-     "put up with",
+     "put up",
      "put together",
      "put on",
      "put forward"
@@ -2858,15 +2846,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To build something by joining its parts.",
-    "line": "It took us three hours to | one simple bookshelf.",
-    "hint": "The bookshelf arrived in pieces.",
+    "line": "He | the new cupboard with his daughter; it leaned to the left for twenty years, and he never let anyone fix it.",
+    "hint": "He joined the parts.",
     "example": "Can you help me put this puzzle together?",
     "choices": [
      "put off",
      "put up with",
      "put on",
      "put out"
-    ]
+    ],
+    "form": "put together"
    }
   ]
  },
@@ -2881,8 +2870,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To suggest an idea or a plan for people to discuss.",
-    "line": "The youngest person in the room | the best idea.",
-    "hint": "It was a suggestion.",
+    "line": "When you | an idea, let go of it a little, so that others can make it better.",
+    "hint": "You suggest it.",
     "example": "Several solutions were put forward.",
     "choices": [
      "put off",
@@ -2904,8 +2893,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To return something to its place.",
-    "line": "If you take a book from the shelf, please | the book when you finish.",
-    "hint": "The book belongs on the shelf.",
+    "line": "| things where you found them, and you will save someone ten minutes of anger.",
+    "hint": "Return them to their place.",
     "example": "Put the milk back in the fridge.",
     "choices": [
      "put on",
@@ -2927,8 +2916,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To build something, or to fix it to a wall.",
-    "line": "They | a fence between the two gardens, and the neighbors stopped talking.",
-    "hint": "Now there is a fence.",
+    "line": "We | walls to feel safe, and then complain that nobody visits.",
+    "hint": "We build them.",
     "example": "We put up some posters around the school.",
     "choices": [
      "put off",
@@ -2950,8 +2939,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To make a machine or a light start working.",
-    "line": "It is better to | one light than to sit complaining about the dark.",
-    "hint": "You want the light to shine.",
+    "line": "You don't have to see the whole road; | the headlights, and drive as far as they show you.",
+    "hint": "You need light.",
     "example": "Turn on the radio, please.",
     "choices": [
      "turn into",
@@ -3078,9 +3067,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To refuse an offer or a request.",
-    "line": "Twelve publishers | her book before one finally said yes.",
-    "form": "turned down",
-    "hint": "The twelve said no.",
+    "line": "Each time you | something you don't want, you make room for something you do.",
+    "hint": "You say no to it.",
     "example": "He turned down the job because of the salary.",
     "choices": [
      "turn into",
@@ -3122,9 +3110,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To arrive or appear, often unexpectedly.",
-    "line": "We waited for an hour, but he never |.",
-    "form": "turned up",
-    "hint": "He did not come.",
+    "line": "Half of friendship is to | when it rains.",
+    "hint": "You arrive.",
     "example": "Your keys will turn up somewhere.",
     "choices": [
      "turn into",
@@ -3136,9 +3123,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To make sound, heat or light higher.",
-    "line": "I love this song! | the radio!",
-    "form": "Turn up",
-    "hint": "The speaker wants it louder.",
+    "line": "When the engine makes a strange noise, some people | the radio; they do the same with their health.",
+    "hint": "They make it louder.",
     "example": "Turn up the heating. I am freezing.",
     "choices": [
      "turn into",
@@ -3160,9 +3146,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To happen or end in a particular way, often as a surprise.",
-    "line": "The stranger who helped us | to be the new headmaster.",
-    "form": "turned out",
-    "hint": "We only learned this later.",
+    "line": "Things rarely | the way we feared, and rarely the way we planned.",
+    "hint": "It is about how they end.",
     "example": "Everything turned out fine in the end.",
     "choices": [
      "turn over",
@@ -3197,9 +3182,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To refuse to let someone in, or to move so that you no longer face something.",
-    "line": "The hospital never | a patient who cannot pay.",
-    "form": "turns away",
-    "hint": "Every patient is allowed in.",
+    "line": "When someone cries, most of us | out of politeness, though all they wanted was for one person to stay.",
+    "hint": "We look in another direction.",
     "example": "She turned away so that we would not see her tears.",
     "choices": [
      "turn into",
@@ -3221,8 +3205,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To stop and return the way you came.",
-    "line": "The snow was so deep that the climbers had to |.",
-    "hint": "They could not go on.",
+    "line": "It takes courage to climb a mountain, and more to | an hour from the top because of the weather.",
+    "hint": "You return the way you came.",
     "example": "It is too late to turn back now.",
     "choices": [
      "turn into",
@@ -3273,8 +3257,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To go to someone for help or advice.",
-    "line": "In trouble, you learn which friends you can |.",
-    "hint": "These friends will help you.",
+    "line": "Be the person your friends can | at two in the morning, and you'll never have to ask what your life is for.",
+    "hint": "They ask you for help.",
     "example": "She had nobody to turn to.",
     "choices": [
      "turn into",
@@ -3296,9 +3280,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To move so that you face the other way.",
-    "line": "She walked away without a word and never |.",
-    "form": "turned around",
-    "hint": "She did not look at him again.",
+    "line": "Sometimes the fastest way forward is to stop, admit that the map was wrong and |.",
+    "hint": "You face the other way.",
     "example": "Turn around and let me see the back of your coat.",
     "choices": [
      "turn into",
@@ -3475,8 +3458,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To return something to its owner, or to help others because you have been helped.",
-    "line": "If you borrow a book, | the book. Many friendships have ended on a shelf.",
-    "hint": "The book is not yours.",
+    "line": "You can't | the hours your teachers spent on you, but you can spend yours on someone younger.",
+    "hint": "You can't return them.",
     "example": "Successful people should give back to society.",
     "choices": [
      "give off",
@@ -3498,9 +3481,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To stop believing that someone or something will succeed.",
-    "line": "Every other teacher had | him, but she saw how clever he was.",
-    "form": "given up on",
-    "hint": "The other teachers had lost hope.",
+    "line": "Don't | people too early; some flowers open only in the evening.",
+    "hint": "Don't stop believing in them.",
     "example": "Never give up on your dreams.",
     "choices": [
      "give in to",
@@ -3593,9 +3575,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To produce a smell, light, heat or gas.",
-    "line": "The old lamp | more smoke than light.",
-    "form": "gave off",
-    "hint": "Smoke came out of it.",
+    "line": "A small candle and a large one | the same warmth to someone who is lost in the dark.",
+    "hint": "They produce it.",
     "example": "These flowers give off a sweet smell.",
     "choices": [
      "give in",
@@ -3653,8 +3634,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To manage to see, hear or understand something with difficulty.",
-    "line": "The writing was so faded that I could just | her name.",
-    "hint": "It was hard to read.",
+    "line": "In the fog you can | only the next few steps, and that turns out to be enough to get home.",
+    "hint": "You can just manage to see them.",
     "example": "I could not make out what he was saying.",
     "choices": [
      "make up for",
@@ -3705,9 +3686,8 @@
    {
     "pos": "verb phrase",
     "meaning": "To manage with something that is not as good as you would like.",
-    "line": "We had no table, so we | an old door on two boxes.",
-    "form": "made do with",
-    "hint": "It was not ideal, but it worked.",
+    "line": "People who can | little are hard to frighten.",
+    "hint": "It is enough for them.",
     "example": "There is no butter, so make do with oil.",
     "choices": [
      "make up for",
@@ -3729,9 +3709,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To steal something and escape with it.",
-    "line": "While everyone watched the fight, a boy | the cash box.",
-    "form": "made off with",
-    "hint": "It was a theft.",
+    "line": "Leave your phone on the table at dinner, and it will | the whole conversation.",
+    "hint": "It steals it, like a thief.",
     "example": "Thieves made off with three paintings.",
     "choices": [
      "make up for",
@@ -3753,8 +3732,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To have an opinion about someone or something. It is mostly used in questions.",
-    "line": "She smiled, but said nothing. I didn’t know what to | it.",
-    "hint": "He could not decide what her smile meant.",
+    "line": "What you | a failure matters more than the failure: a wall, or a step.",
+    "hint": "It is your opinion about what it means.",
     "example": "What do you make of the new boss?",
     "choices": [
      "make out",
@@ -3856,8 +3835,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To begin to talk about a subject.",
-    "line": "At family dinners, never | politics.",
-    "hint": "It is a bad subject for conversation.",
+    "line": "If there's something you never dare to | at dinner, it is already sitting at the table.",
+    "hint": "You start to talk about it.",
     "example": "She brought up the question of money.",
     "choices": [
      "bring forth",
@@ -3879,9 +3858,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To return with something, or to make someone remember something.",
-    "line": "The smell of fresh bread | memories of my grandmother’s kitchen.",
-    "form": "brings back",
-    "hint": "The smell makes her remember.",
+    "line": "An old song can | a whole summer in three seconds.",
+    "hint": "It makes you remember.",
     "example": "Bring back some milk from the shop.",
     "choices": [
      "bring down",
@@ -3952,8 +3930,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To make a government or a leader lose power, or to make something lower.",
-    "line": "One honest journalist can | a corrupt government.",
-    "hint": "The government loses its power.",
+    "line": "It takes years to build a good name, and one careless lie can | the whole house.",
+    "hint": "You make it fall.",
     "example": "The shop has brought down its prices.",
     "choices": [
      "bring forth",
@@ -4022,16 +4000,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To introduce a new law or system, or to earn money.",
-    "line": "The government | a new law against smoking in restaurants.",
-    "form": "brought in",
-    "hint": "The law is new.",
+    "line": "The company | a rule of no emails after six, and to everyone's surprise the work got done.",
+    "hint": "The rule was new.",
     "example": "The café brings in very little money.",
     "choices": [
      "bring together",
      "bring down",
      "bring back",
      "break into"
-    ]
+    ],
+    "form": "brought in"
    }
   ]
  },
@@ -4070,9 +4048,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To stop working, or to lose control and cry.",
-    "line": "The car | in the middle of the desert, fifty miles from the nearest town.",
-    "form": "broke down",
-    "hint": "The car stopped working.",
+    "line": "It's all right to | and cry; even good machines stop when nobody takes care of them.",
+    "hint": "You lose control of your feelings.",
     "example": "She broke down when she heard the news.",
     "choices": [
      "break into",
@@ -4113,9 +4090,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To end a romantic relationship.",
-    "line": "They | after six years, but they still share the dog.",
-    "form": "broke up",
-    "hint": "They are not a couple now.",
+    "line": "They managed to | without hating each other, which some couples never manage even while married.",
+    "hint": "They ended their relationship.",
     "example": "He broke up with his girlfriend in March.",
     "choices": [
      "break in",
@@ -4161,9 +4137,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To enter a building by force, or to interrupt someone.",
-    "line": "The burglars | through the kitchen window.",
-    "form": "broke in",
-    "hint": "They entered without permission. Nothing follows the verb directly.",
+    "line": "Good listeners don't | when you pause; they know that the best part often comes after the silence.",
+    "hint": "They don't interrupt.",
     "example": "“That is not true,” she broke in.",
     "choices": [
      "break up",
@@ -4215,9 +4190,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To escape from a place or a situation.",
-    "line": "Three prisoners | the jail through a tunnel they had dug with spoons.",
-    "form": "broke out of",
-    "hint": "They escaped.",
+    "line": "To | a routine, you don't need a plane ticket: take a different street home.",
+    "hint": "You escape from it.",
     "example": "It is hard to break out of old habits.",
     "choices": [
      "break up with",
@@ -4239,16 +4213,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To end something suddenly, such as a relationship or a talk.",
-    "line": "She | the engagement a week before the wedding.",
-    "form": "broke off",
-    "hint": "There was no wedding.",
+    "line": "He | in the middle of his complaint, because he heard that he sounded exactly like his father.",
+    "hint": "He suddenly stopped.",
     "example": "The two countries broke off talks.",
     "choices": [
      "break into",
      "break in",
      "break even",
      "break out"
-    ]
+    ],
+    "form": "broke off"
    }
   ]
  },
@@ -4263,9 +4237,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To force a way through something that blocks you.",
-    "line": "After days of rain, the sun finally | the clouds.",
-    "form": "broke through",
-    "hint": "The clouds could not hide the sun any longer.",
+    "line": "Grass can | concrete, not by force but by never stopping.",
+    "hint": "It makes a way through something hard.",
     "example": "The crowd broke through the barrier.",
     "choices": [
      "break up",
@@ -4287,8 +4260,8 @@
    {
     "pos": "verb phrase",
     "meaning": "To make no profit and no loss.",
-    "line": "In its first year the restaurant lost money; in its second it managed to |.",
-    "hint": "Income and costs were the same.",
+    "line": "She only managed to | that year, but she had learned what others pay a business school to teach them.",
+    "hint": "She made no profit and no loss.",
     "example": "We need to sell fifty tickets to break even.",
     "choices": [
      "break up",
@@ -4339,9 +4312,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To cancel something that was planned.",
-    "line": "They | the match because the field was under water.",
-    "form": "called off",
-    "hint": "The match did not happen.",
+    "line": "It's cheaper to | a wedding than a marriage.",
+    "hint": "You cancel it.",
     "example": "The search was called off at midnight.",
     "choices": [
      "call for",
@@ -4363,8 +4335,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To telephone someone again, or to return their call.",
-    "line": "I’m driving now. Can I | in ten minutes?",
-    "hint": "The speaker will telephone later.",
+    "line": "A friend who says “Can I | later?” and really does it is a treasure.",
+    "hint": "You telephone again.",
     "example": "She promised to call back, but she never did.",
     "choices": [
      "call off",
@@ -4422,9 +4394,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To shout something so that people hear you.",
-    "line": "He | her name, but the wind carried it away.",
-    "form": "called out",
-    "hint": "He used a loud voice.",
+    "line": "When you are lost, |; more people are saved by their voice than by their pride.",
+    "hint": "You shout.",
     "example": "If you need help, just call out.",
     "choices": [
      "call off",
@@ -4446,9 +4417,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To ask an expert to come and help.",
-    "line": "When the village could not solve the murder, they | a detective from London.",
-    "form": "called in",
-    "hint": "They asked him to come.",
+    "line": "A wise leader will | an expert before the roof falls, not after.",
+    "hint": "You ask someone to come and help.",
     "example": "We had to call in an electrician.",
     "choices": [
      "call off",
@@ -4535,9 +4505,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To take something with you everywhere.",
-    "line": "She | a small notebook in case an idea comes to her.",
-    "form": "carries around",
-    "hint": "The notebook goes everywhere with her.",
+    "line": "A grudge is heavy, and the person you | it for doesn't even feel the weight.",
+    "hint": "You take it with you everywhere.",
     "example": "I hate carrying around heavy bags.",
     "choices": [
      "carry out",
@@ -4589,9 +4558,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To succeed in doing something difficult.",
-    "line": "A wedding speech without notes is risky, but she | hers perfectly.",
-    "form": "carried off",
-    "hint": "The speech was a success.",
+    "line": "Anyone can wear a strange hat; those who | the look have forgotten that they are wearing it.",
+    "hint": "They succeed in something difficult.",
     "example": "Only she could carry off a hat like that.",
     "choices": [
      "carry away",
@@ -4688,8 +4656,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To do, eat or use less of something.",
-    "line": "The doctor told him to | salt if he wanted to see his grandchildren grow up.",
-    "hint": "He should eat less of it.",
+    "line": "If you want more time, | explaining yourself to people who have already decided.",
+    "hint": "Do less of it.",
     "example": "I am trying to cut down on coffee.",
     "choices": [
      "cut off",
@@ -4711,8 +4679,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To spend or use less, usually to save money.",
-    "line": "When she lost her job, they had to | meals out and holidays.",
-    "hint": "They needed to save money.",
+    "line": "When money is short, families | meals out first and discover that they like cooking together.",
+    "hint": "They spend less on this.",
     "example": "The company is cutting back on travel.",
     "choices": [
      "cut in",
@@ -4734,8 +4702,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To remove something by cutting, or to stop eating or doing something.",
-    "line": "He | the newspaper article and kept it in his wallet for thirty years.",
-    "hint": "He used scissors.",
+    "line": "To write well, | every word that is only there to impress.",
+    "hint": "Remove it.",
     "example": "I have cut out sugar completely.",
     "choices": [
      "cut in",
@@ -4786,8 +4754,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To interrupt, or to suddenly drive in front of another car.",
-    "line": "“Let me finish my story,” she said, when her husband | for the third time.",
-    "hint": "He kept interrupting her.",
+    "line": "Count how often you | while others are talking; the number will surprise you.",
+    "hint": "You interrupt.",
     "example": "A taxi cut in ahead of us.",
     "choices": [
      "cut out",
@@ -4809,8 +4777,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To take a shorter way through a place.",
-    "line": "If we | the park, we will be there in five minutes.",
-    "hint": "It is a shorter route.",
+    "line": "Everyone used to | the grass, until the school gave up and built the path where people actually walked.",
+    "hint": "They took the shorter way.",
     "example": "We cut across the field to save time.",
     "choices": [
      "cut down on",
@@ -4896,16 +4864,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To fasten clothing, or to repair and decorate a building. It is mainly British.",
-    "line": "They bought a ruined farmhouse and spent ten years | the place.",
-    "form": "doing up",
-    "hint": "The old house needed work.",
+    "line": "They spent their weekends | an old boat that never sailed, and called those the best years of their marriage.",
+    "hint": "They repaired and painted it.",
     "example": "Do up your coat. It is cold.",
     "choices": [
      "do without",
      "do away with",
      "run out of",
      "give in to"
-    ]
+    ],
+    "form": "doing up"
    }
   ]
  },
@@ -4973,9 +4941,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To believe a trick or a lie, or to suddenly start to love someone.",
-    "line": "It was the oldest trick in the world, and I | it.",
-    "form": "fell for",
-    "hint": "He was fooled.",
+    "line": "Clever people | scams too, because they are sure that they never could.",
+    "hint": "They believe the trick.",
     "example": "She fell for him the moment they met.",
     "choices": [
      "fall apart",
@@ -5062,9 +5029,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To argue and stop being friends.",
-    "line": "The two brothers | over a piece of land and did not speak for twenty years.",
-    "form": "fell out",
-    "hint": "They stopped being friendly.",
+    "line": "Good friends may |, but one of them always finds an excuse to call.",
+    "hint": "They argue and stop speaking.",
     "example": "I do not want to fall out with you over money.",
     "choices": [
      "fall for",
@@ -5086,16 +5052,16 @@
    {
     "pos": "phrasal verb",
     "meaning": "To fail to happen. We say this about a plan or a deal.",
-    "line": "Our plan to buy the house | when the bank refused the loan.",
-    "form": "fell through",
-    "hint": "They did not buy it.",
+    "line": "When the job in Paris |, he cried; he met his wife the same week at the job he took instead.",
+    "hint": "The plan did not happen.",
     "example": "The deal fell through at the last minute.",
     "choices": [
      "fall for",
      "fall out",
      "fall behind",
      "fall in love with"
-    ]
+    ],
+    "form": "fell through"
    }
   ]
  },
@@ -5327,9 +5293,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To delay someone or something.",
-    "line": "Sorry I’m late. An accident on the bridge | the traffic.",
-    "form": "held up",
-    "hint": "The cars could not move.",
+    "line": "One driver who stops to let a stranger cross may | the traffic for five seconds and improve someone's whole day.",
+    "hint": "He makes the others wait.",
     "example": "I do not want to hold you up.",
     "choices": [
      "hold on to",
@@ -5351,9 +5316,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To last or resist in a difficult situation.",
-    "line": "The city | for two years before the enemy finally broke through its walls.",
-    "form": "held out",
-    "hint": "The people did not surrender quickly.",
+    "line": "You can | longer than you think: the mind usually gives in long before the body.",
+    "hint": "You continue to resist.",
     "example": "Our food will hold out until Friday.",
     "choices": [
      "hold against",
@@ -5429,8 +5393,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To keep a job for a long time, or to keep something at a low level.",
-    "line": "He is charming and clever, but he has never been able to | a job.",
-    "hint": "He keeps losing his jobs.",
+    "line": "She managed to | a job, raise two children and study at night, and still says that she was “just lucky”.",
+    "hint": "She kept her job for a long time.",
     "example": "The company is trying to hold down costs.",
     "choices": [
      "hold against",
@@ -5504,8 +5468,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To move or progress as fast as someone or something else.",
-    "line": "Technology changes so quickly that even experts can hardly | it.",
-    "hint": "They almost fall behind.",
+    "line": "If you try to | everything, you will truly know nothing.",
+    "hint": "You move as fast as it does.",
     "example": "Slow down! I cannot keep up with you.",
     "choices": [
      "keep out of",
@@ -5579,9 +5543,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To not walk on, touch or eat something.",
-    "line": "The sign said “| the grass,” so naturally everyone was sitting on it.",
-    "form": "Keep off",
-    "hint": "People should not walk there.",
+    "line": "Tell a child to | the grass, and suddenly the grass is the most interesting place in the world.",
+    "hint": "Don't walk on it.",
     "example": "Try to keep off sugar for a week.",
     "choices": [
      "keep up with",
@@ -5603,8 +5566,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To follow a rule, a plan or a path exactly.",
-    "line": "Whatever happens, | the plan.",
-    "hint": "Do not change it.",
+    "line": "A small plan that you | will take you further than a great one that you admire.",
+    "hint": "You follow it exactly.",
     "example": "Please keep to the left.",
     "choices": [
      "keep up with",
@@ -5626,8 +5589,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To stop yourself or someone else from doing something, or to hide something from someone.",
-    "line": "He bit his lip to | laughing at the funeral.",
-    "hint": "He tried not to laugh.",
+    "line": "What parents | their children, the children usually know already.",
+    "hint": "They hide it from them.",
     "example": "What are you keeping from me?",
     "choices": [
      "keep up with",
@@ -5673,8 +5636,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To disappoint someone who trusted you.",
-    "line": "I would rather fail alone than | the people who believed in me.",
-    "hint": "He does not want to disappoint them.",
+    "line": "Before you | a friend, tell them early; most people can forgive a no, but not a silence.",
+    "hint": "You disappoint them.",
     "example": "You promised to come. Do not let me down.",
     "choices": [
      "let in",
@@ -5742,8 +5705,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To allow someone or something to enter.",
-    "line": "Open the windows and | some fresh air.",
-    "hint": "The air should come into the room.",
+    "line": "To | the light, you also have to open the window to the noise.",
+    "hint": "You allow it to enter.",
     "example": "They would not let us in without a ticket.",
     "choices": [
      "let down",
@@ -5788,8 +5751,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To give someone only a light punishment or no punishment, or to make something explode.",
-    "line": "The judge | the boy with a warning, because it was his first mistake.",
-    "hint": "He was not really punished.",
+    "line": "She | the boy who had broken her window without a punishment, and he cut her grass every summer after that.",
+    "hint": "She did not punish him.",
     "example": "They let off fireworks at midnight.",
     "choices": [
      "let down",
@@ -5852,9 +5815,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To follow a rule or a belief in your daily life.",
-    "line": "My father had one rule, and he | it: never lie to a child.",
-    "form": "lived by",
-    "hint": "He always followed the rule.",
+    "line": "Write down the rules you say you |, then write down what you did yesterday, and compare.",
+    "hint": "You follow them every day.",
     "example": "These are the principles I live by.",
     "choices": [
      "live off",
@@ -5933,9 +5895,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To have a certain amount of money or type of food to survive.",
-    "line": "As students we | rice and beans for a year.",
-    "form": "lived on",
-    "hint": "It was their only food.",
+    "line": "You can't | love alone, but you can't live long on bread alone either.",
+    "hint": "It gives you what you need to survive.",
     "example": "Nobody can live on such a small salary.",
     "choices": [
      "live up to",
@@ -5977,9 +5938,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To get the money or food you need from someone or something.",
-    "line": "He is forty and still | his parents’ money.",
-    "form": "lives off",
-    "hint": "The money is not his own.",
+    "line": "You can | old success for a year or two, and then someone asks what you are doing now.",
+    "hint": "It still gives you what you need.",
     "example": "The family lives off the land.",
     "choices": [
      "live up to",
@@ -6158,8 +6118,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To make people forget something embarrassing you did. It is usually negative.",
-    "line": "I called the teacher “Mum” in front of everyone. I will never | the shame.",
-    "hint": "People will always remember it.",
+    "line": "The embarrassing thing you think you'll never | was forgotten by everybody else before dinner.",
+    "hint": "People forget it and stop laughing.",
     "example": "He never lived down that mistake.",
     "choices": [
      "live off",
@@ -6181,9 +6141,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To die. It is a gentle, polite expression.",
-    "line": "My grandfather | peacefully in his sleep at the age of ninety-one.",
-    "form": "passed away",
-    "hint": "It is a softer way to say “died.”",
+    "line": "Say it now; people | with our thank-yous still waiting to be sent.",
+    "hint": "They die.",
     "example": "Her husband passed away last year.",
     "choices": [
      "pass out",
@@ -6289,9 +6248,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To go past.",
-    "line": "Hundreds of people | the crying child before one woman stopped.",
-    "form": "passed by",
-    "hint": "They did not stop.",
+    "line": "Life can | while you are photographing it.",
+    "hint": "It goes past you.",
     "example": "We watched the parade pass by.",
     "choices": [
      "pass out",
@@ -6313,9 +6271,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To give or teach something to younger people in a family.",
-    "line": "This recipe has been | from mother to daughter for a hundred years.",
-    "form": "passed down",
-    "hint": "It goes from the old to the young.",
+    "line": "Families | more than recipes and eye color; they also hand on their fears, until someone decides to stop.",
+    "hint": "They give them to their children.",
     "example": "The ring was passed down to me.",
     "choices": [
      "pass out",
@@ -6337,8 +6294,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To look so much like something else that people believe it.",
-    "line": "Her French is so good that she could | a native of Paris.",
-    "hint": "People would believe she was born there.",
+    "line": "Silence can | wisdom, at least until somebody asks you a question.",
+    "hint": "People believe that it is wisdom.",
     "example": "He is fifty but could pass for thirty-five.",
     "choices": [
      "pass out",
@@ -6360,9 +6317,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To give something to each person in a group.",
-    "line": "She | old photographs, and everyone laughed at the haircuts.",
-    "form": "passed around",
-    "hint": "Everyone had a chance to hold them.",
+    "line": "Good news is like bread: | the basket while it is warm.",
+    "hint": "Give it to everyone in the group.",
     "example": "Pass around the biscuits, please.",
     "choices": [
      "pass for",
@@ -6425,9 +6381,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To return money or a favor to someone.",
-    "line": "Lend money only if you can still sleep when nobody | a cent.",
-    "form": "pays back",
-    "hint": "The money may never return.",
+    "line": "Some debts you can't | to the person who helped you; you pay them forward to the next one.",
+    "hint": "You return what you owe.",
     "example": "I will pay you back on Friday.",
     "choices": [
      "pay into",
@@ -6469,8 +6424,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To finish paying a debt.",
-    "line": "It took them twenty-five years to | the loan on their house.",
-    "hint": "Now they owe nothing.",
+    "line": "The day they managed to | their debt, they celebrated with tap water and said it tasted like champagne.",
+    "hint": "They finished paying it.",
     "example": "She paid off all her debts.",
     "choices": [
      "pay up",
@@ -6492,9 +6447,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To put money in an account or a fund.",
-    "line": "Every month she | a savings account that nobody in the family knew about.",
-    "form": "paid into",
-    "hint": "The amount in the account grew.",
+    "line": "Friendship is like a savings account: | it regularly, not only on the day you need something.",
+    "hint": "You put something in.",
     "example": "How much do you pay into your pension?",
     "choices": [
      "pay off",
@@ -6516,9 +6470,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To pay money that you owe, especially when you do not want to.",
-    "line": "“| by Friday, or we will see you in court,” said the letter.",
-    "form": "Pay up",
-    "hint": "It is an angry demand for money.",
+    "line": "You can ignore your health for years, but in the end it sends a bill, and you have to |.",
+    "hint": "You pay, though you don't want to.",
     "example": "He lost the bet but refused to pay up.",
     "choices": [
      "pay into",
@@ -6559,9 +6512,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To collect someone, usually by car.",
-    "line": "Every day at three he | his daughter from school, and it was the best part of his day.",
-    "form": "picked up",
-    "hint": "He drove there to collect her.",
+    "line": "For years he was too busy to | his son from school, and then one day his son could drive.",
+    "hint": "He collects him by car.",
     "example": "I will pick you up at eight.",
     "choices": [
      "pick on",
@@ -6573,9 +6525,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To learn something by practice or by listening, not from lessons.",
-    "line": "She never studied Italian; she | the language in her husband’s restaurant.",
-    "form": "picked up",
-    "hint": "She learned it without a teacher.",
+    "line": "Children | our habits faster than our advice.",
+    "hint": "They learn them just by watching.",
     "example": "Children pick up new words quickly.",
     "choices": [
      "pick on",
@@ -6626,9 +6577,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To treat one person badly or unfairly again and again.",
-    "line": "The older boys | him because he was small and quiet.",
-    "form": "picked on",
-    "hint": "They were bullies.",
+    "line": "People who | someone smaller are usually passing on what somebody bigger did to them.",
+    "hint": "They treat that person badly.",
     "example": "Why do you always pick on me?",
     "choices": [
      "pick up",
@@ -6650,9 +6600,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To eat only small amounts because you are not hungry.",
-    "line": "He was so worried that he only | his dinner.",
-    "form": "picked at",
-    "hint": "Most of the food stayed on the plate.",
+    "line": "If you | your food while looking at a screen, you finish the meal and don't remember eating.",
+    "hint": "You eat only little bits.",
     "example": "She sat there, picking at her salad.",
     "choices": [
      "pick on",
@@ -6762,9 +6711,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To meet someone by chance, or to begin to have a problem.",
-    "line": "Of all the people in London, I | my old boss at the airport.",
-    "form": "ran into",
-    "hint": "They had not planned to meet.",
+    "line": "Speak of people as if you might | them in the next five minutes.",
+    "hint": "You meet them by chance.",
     "example": "We ran into a few problems.",
     "choices": [
      "run out of",
@@ -6839,8 +6787,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To try to be elected.",
-    "line": "She decided to | mayor after the city closed her daughter’s school.",
-    "hint": "She wanted people to vote for her.",
+    "line": "Those who most want to | president are not always those you would trust with your house keys.",
+    "hint": "They try to be elected.",
     "example": "He is running for president.",
     "choices": [
      "run into",
@@ -6862,9 +6810,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To meet a difficulty that blocks you.",
-    "line": "Every inventor | people who say it cannot be done.",
-    "form": "runs up against",
-    "hint": "These people are an obstacle.",
+    "line": "When you | the same problem in every job, look at the one thing that all those jobs had in common.",
+    "hint": "You meet a difficulty.",
     "example": "The plan ran up against strong opposition.",
     "choices": [
      "run out of",
@@ -6927,8 +6874,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To begin a journey.",
-    "line": "We | before sunrise to avoid the traffic.",
-    "hint": "The journey began early.",
+    "line": "If you wait until you are completely ready, you will never |.",
+    "hint": "You begin the journey.",
     "example": "What time do you want to set off?",
     "choices": [
      "set up",
@@ -6940,8 +6887,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To make something start or explode.",
-    "line": "The smoke from my toast | the fire alarm.",
-    "hint": "The alarm began to ring.",
+    "line": "One small remark can | an old quarrel, because it was never really finished.",
+    "hint": "It makes it start, like an alarm.",
     "example": "The news set off protests across the country.",
     "choices": [
      "set up",
@@ -7027,8 +6974,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To delay the progress of something.",
-    "line": "The fire | the project by six months.",
-    "hint": "The project will finish later.",
+    "line": "The mistake | the project by a month and moved her understanding forward by a year.",
+    "hint": "It made the project late.",
     "example": "Bad weather has set us back.",
     "choices": [
      "set up",
@@ -7050,8 +6997,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To begin and seem likely to continue. We say this about something unpleasant.",
-    "line": "They reached the village just before winter |.",
-    "hint": "The cold season was starting.",
+    "line": "Take a walk before the bad mood has time to |.",
+    "hint": "It begins, and it seems likely to stay.",
     "example": "Panic set in when the lights went out.",
     "choices": [
      "set up",
@@ -7073,8 +7020,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To start doing something with energy.",
-    "line": "After the flood they | cleaning the streets the same morning.",
-    "hint": "They started at once.",
+    "line": "After the flood nobody made a speech; they took their shovels and | cleaning.",
+    "hint": "They started with energy.",
     "example": "She set about writing her first novel.",
     "choices": [
      "set in",
@@ -7264,9 +7211,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To be easy to notice because you are different or better.",
-    "line": "In a room full of gray suits, her red coat |.",
-    "form": "stood out",
-    "hint": "Everybody noticed the coat.",
+    "line": "Children spend years trying not to |, and adults spend years trying to.",
+    "hint": "You are different and easy to notice.",
     "example": "One student stood out from the others.",
     "choices": [
      "stand by",
@@ -7288,8 +7234,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To do someone’s job for a short time while they are away.",
-    "line": "The lead singer was ill, so her younger sister had to | her.",
-    "hint": "The sister took her place.",
+    "line": "A screen can | a babysitter for an hour, but not for a childhood.",
+    "hint": "It does the job for a short time.",
     "example": "Who will stand in for the manager?",
     "choices": [
      "stand up to",
@@ -7311,8 +7257,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To move away from something, often to be safe.",
-    "line": "|! The building could fall at any moment.",
-    "hint": "It is dangerous to be close.",
+    "line": "| from a painting, or a problem, and you will finally see what it is.",
+    "hint": "Move away from it.",
     "example": "The police told us to stand back.",
     "choices": [
      "stand for",
@@ -7334,8 +7280,8 @@
    {
     "pos": "verb phrase",
     "meaning": "To stop something from happening, or to stop someone from doing something.",
-    "line": "I will not | your happiness, even if it takes you to the other side of the world.",
-    "hint": "The speaker will not try to stop it.",
+    "line": "Loving someone sometimes means not to | the train that takes them away.",
+    "hint": "You don't stop it.",
     "example": "Do not let pride stand in the way of success.",
     "choices": [
      "stand up for",
@@ -7357,9 +7303,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To exercise to become fit.",
-    "line": "He | at the gym four times a week.",
-    "form": "works out",
-    "hint": "He does this to be strong and healthy.",
+    "line": "You don't | to punish the body you have; you do it to thank it.",
+    "hint": "You exercise.",
     "example": "I work out before breakfast.",
     "choices": [
      "work on",
@@ -7403,8 +7348,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To find the answer to something by thinking or calculating.",
-    "line": "I spent an hour trying to | how to open the window.",
-    "hint": "He needed to find the answer.",
+    "line": "Walk, sleep, or wash the dishes: the mind will | the answer while you look the other way.",
+    "hint": "It finds it by thinking.",
     "example": "Can you work out the total?",
     "choices": [
      "work on",
@@ -7468,8 +7413,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To slowly develop a feeling, such as courage or hunger.",
-    "line": "It took him a week to | the courage to call her.",
-    "hint": "His courage grew slowly.",
+    "line": "It took her a month to | the courage to ask, and he said yes in one second.",
+    "hint": "The feeling grew slowly.",
     "example": "A long walk works up an appetite.",
     "choices": [
      "work on",
@@ -7491,9 +7436,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To try hard to reach a goal.",
-    "line": "She is | a degree in medicine, one night shift at a time.",
-    "form": "working toward",
-    "hint": "The degree is her goal.",
+    "line": "It is easier to get up in the morning if you have something to |, even something small.",
+    "hint": "It is your goal.",
     "example": "Both sides are working toward peace.",
     "choices": [
      "work out",
@@ -7515,8 +7459,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To get rid of something, such as stress or extra weight, by being active.",
-    "line": "After the argument he went for a run to | his anger.",
-    "hint": "The exercise made him calm.",
+    "line": "He tried to | his anger at the gym, and found that it lifted weights with him.",
+    "hint": "He wanted to lose it by exercising.",
     "example": "I need to work off that big lunch.",
     "choices": [
      "work toward",
@@ -7590,8 +7534,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To understand something or find the answer by thinking.",
-    "line": "I read the instructions three times and still could not | how to turn on the oven.",
-    "hint": "The instructions were hard to understand.",
+    "line": "You don't have to | your whole life at twenty; most people at fifty are still guessing too.",
+    "hint": "You find the answer.",
     "example": "We need to figure out a better way.",
     "choices": [
      "show off",
@@ -7906,9 +7850,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To become too tired and ill to continue because you have worked too hard.",
-    "line": "She worked eighty hours a week until she | and could not get out of bed.",
-    "form": "burned out",
-    "hint": "Her energy was gone.",
+    "line": "A candle that is lit at both ends gives twice the light, and will | in half the time.",
+    "hint": "It has nothing left. People do this when they work too hard.",
     "example": "Take a holiday before you burn out.",
     "choices": [
      "hang out",
@@ -8192,9 +8135,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To reach someone who is ahead of you.",
-    "line": "She started a year late, but by spring she had | the rest of the class.",
-    "form": "caught up with",
-    "hint": "She was no longer behind.",
+    "line": "Slow down now and then, so that your happiness can | you.",
+    "hint": "It reaches you from behind.",
     "example": "Go ahead. I will catch up with you.",
     "choices": [
      "hang on to",
@@ -8385,9 +8327,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To begin to live a quiet life in one place, or to become calm.",
-    "line": "After ten years of travel, he married and | in his home village.",
-    "form": "settled down",
-    "hint": "He stopped moving around.",
+    "line": "Wait for your anger to | before you decide anything; you can't see the bottom of a stirred pond.",
+    "hint": "It becomes calm.",
     "example": "Settle down, children!",
     "choices": [
      "show off",
@@ -8691,8 +8632,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To decide that something is not possible or not the cause.",
-    "line": "The doctors did a scan to | a broken bone.",
-    "hint": "They wanted to be sure it was not broken.",
+    "line": "Never | the simple explanation: they didn't answer because their battery died.",
+    "hint": "Don't decide that it is impossible.",
     "example": "The police have ruled out murder.",
     "choices": [
      "show off",
@@ -8714,8 +8655,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To give something to someone, often because you must.",
-    "line": "The robber told her to | the money.",
-    "hint": "She had to give it.",
+    "line": "If you let someone's opinion decide your mood, you | the keys to your own house.",
+    "hint": "You give them to that person.",
     "example": "He handed over the keys to the new owner.",
     "choices": [
      "point out",
@@ -8737,9 +8678,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To give your work to a teacher or someone in charge.",
-    "line": "She | her essay two minutes before the deadline.",
-    "form": "handed in",
-    "hint": "Now the teacher has it.",
+    "line": "Better to | an imperfect essay than to keep a perfect one in your head.",
+    "hint": "You give it to the teacher.",
     "example": "Hand in your homework on Monday.",
     "choices": [
      "hang out",
@@ -8790,9 +8730,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To not include someone or something.",
-    "line": "She told the police everything but | one small detail: she knew the thief.",
-    "form": "left out",
-    "hint": "She did not mention it.",
+    "line": "When people tell you how they succeeded, listen for what they |: usually luck, and somebody's help.",
+    "hint": "They don't mention it.",
     "example": "You left out a letter in this word.",
     "choices": [
      "show up",
@@ -8827,8 +8766,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To consider something carefully before you decide.",
-    "line": "Take a night to | the offer; a good one will still be good in the morning.",
-    "hint": "Do not decide too fast.",
+    "line": "If someone won't give you a night to | an offer, you already have your answer.",
+    "hint": "You consider it carefully.",
     "example": "I need time to think it over.",
     "choices": [
      "show off",
@@ -8850,8 +8789,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To pass and be forgotten. We say this about trouble or a storm.",
-    "line": "Say nothing for a week, and the whole scandal will |.",
-    "hint": "People will forget it.",
+    "line": "Most storms |, so don't rebuild the house while it is still raining.",
+    "hint": "They pass.",
     "example": "The argument soon blew over.",
     "choices": [
      "catch up",
@@ -8873,9 +8812,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To explode, or to make something explode.",
-    "line": "The soldiers | the bridge so that the enemy could not cross the river.",
-    "form": "blew up",
-    "hint": "The bridge was destroyed.",
+    "line": "A quarrel is like a balloon: each breath is small, and then one more makes it |.",
+    "hint": "It explodes.",
     "example": "The car blew up, but nobody was hurt.",
     "choices": [
      "show up",
@@ -8897,9 +8835,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To leave school or a competition before finishing.",
-    "line": "He | of university at twenty and founded a company worth billions.",
-    "form": "dropped out",
-    "hint": "He never finished his degree.",
+    "line": "You can | of school, but not out of learning; life takes attendance every day.",
+    "hint": "You leave before you finish.",
     "example": "Two runners dropped out of the race.",
     "choices": [
      "point out",
@@ -8921,9 +8858,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To realize that someone is lying or that something is a trick.",
-    "line": "She was charming to everyone, but my grandmother | her at once.",
-    "form": "saw through",
-    "hint": "My grandmother was not fooled.",
+    "line": "Children | false smiles long before they have a word for them.",
+    "hint": "They know that they are not real.",
     "example": "He saw through their lies.",
     "choices": [
      "hand over",
@@ -8980,8 +8916,8 @@
    {
     "pos": "phrasal verb",
     "meaning": "To trust or need someone or something.",
-    "line": "You can | her: in ten years she has never broken a promise.",
-    "hint": "You can trust her.",
+    "line": "Motivation is a guest that comes and goes; | habits, because they live in the house.",
+    "hint": "You trust them.",
     "example": "The island relies on tourism.",
     "choices": [
      "throw away",

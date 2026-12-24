@@ -98,7 +98,7 @@ Open this folder in VS Code. The readable data and code in this folder are the s
 
 ## Public edition
 
-[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 795 entries, 292 of them in the phrasal verb list, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**, which your own tests replace when you log in. Six example sentences replace selected source passages in this edition.
+[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 909 entries, 292 of them in the phrasal verb list, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**, which your own tests replace when you log in. Six example sentences replace selected source passages in this edition.
 
 Keep **Folio.html**, **Folio Project** and exported backups private. [English Tests Online’s terms](https://englishtestsonline.com/terms-of-use/) allow links to the publisher and restrict republication of the test content. Obtain permission before offering the imported material publicly. Build future paid content from original lessons or material licensed for your intended use. The current version has no ads or payment system.
 
