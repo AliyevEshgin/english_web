@@ -14,6 +14,7 @@ Use the letter keys for the choices shown, or number keys 1–9 and 0 for the te
 | --- | --- |
 | Personal study app, including the imported questions | [Folio.html](../Folio.html) |
 | Vocabulary list, definitions, examples and passages | [data/words.json](data/words.json) |
+| American pronunciations for about 85,000 words | [data/pronunciations.txt](data/pronunciations.txt) |
 | Original grammar and vocabulary tests | [data/original.json](data/original.json) |
 | Extra public examples | [data/original-lines.json](data/original-lines.json) |
 | Public directory of links to the publisher | [data/links.json](data/links.json) |
@@ -40,6 +41,12 @@ The login uses a free Firebase project. To set it up:
 3. Register a web app under **Project settings**, copy its `apiKey` and `projectId` into [data/account.json](data/account.json), and rebuild. These values identify the project and are not secrets. Never put a password in this folder.
 
 With empty values in `data/account.json`, the login is hidden and progress stays in the browser.
+
+## Pronunciation
+
+After you answer, and in each word's details, the speaker button reads the word aloud and the phonetic spelling (IPA) appears beside it. Both are American. The voice comes from the browser or device; some browser voices send the word to the browser's own speech service and need the internet, and Folio falls back to an installed voice.
+
+Built-in words use the `ipa` field in `data/words.json`. Any other word, including your own, is looked up in `data/pronunciations.txt`, which `tools/make_pronunciations.py` generates from the [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict). A word missing from that list still has the speaker button.
 
 ## Personal PDF library
 

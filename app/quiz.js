@@ -44,6 +44,7 @@ function feedback(q){
   return `<section class="report" tabindex="-1" aria-label="Answer">
     <div class="flag ${ok?'':'bad'}">${icon(ok?'correct':skip?'skip':'cross',21)}${ok?'Correct!':skip?'Skipped · Added to review':'Not quite · Added to review'}</div>
     <h2>${esc(w.term)}</h2>
+    ${pronunciation(w)}
     <div class="pos">${esc(s.pos)}</div>
     <p class="meaning">${esc(s.meaning)}</p>
     ${!ok&&!skip?`<p class="chosen">You chose <strong>${esc(q.pick)}</strong>. ${esc(other)}</p>`:''}
