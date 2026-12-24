@@ -45,26 +45,44 @@ function feedback(q){
     <div class="flag ${ok?'':'bad'}">${icon(ok?'correct':skip?'skip':'cross',21)}${ok?'Correct!':skip?'Skipped · Added to review':'Not quite · Added to review'}</div>
     <h2>${esc(w.term)}</h2>
     ${pronunciation(w)}
-    <div class="pos">${esc(s.pos)}</div>
+    <div class="pos">${esc(s.pos)}${levelTag(w)}</div>
     <p class="meaning">${esc(s.meaning)}</p>
     ${!ok&&!skip?`<p class="chosen">You chose <strong>${esc(q.pick)}</strong>. ${esc(other)}</p>`:''}
     ${s.example?`<div class="note">${esc(s.example)}</div>`:''}
-    <button class="primary next" data-do="next">${state.round.i===state.round.questions.length-1?'See results':'Next question'} ${icon('arrow')}</button>
+    <button class="primary next" data-do="next">Next question ${icon('arrow')}</button>
   </section>`;
+}
+const levelTag=w=>w.level?`<span class="level" title="Estimated level, from A1 (beginner) to C2 (proficient)">${esc(w.level)}</span>`:'';
+function categoryCard(key){
+  const words=wordsIn(key),band=bands[key],r=state.round,current=r?.category===key;
+  const practiced=words.filter(w=>stats(w.term).seen).length;
+  const count=words.length+(words.length===1?' word':' words');
+  const none={review:'Words you miss or skip appear here',saved:'Bookmark a word to add it here',personal:'Use Add word to create your own'}[key]||'No words yet';
+  return `<button class="panel category" data-category="${key}" ${words.length?'':'disabled'}>
+    ${band?`<span class="art ${band.art}" aria-hidden="true"></span>`:''}
+    <span class="categoryText"><span class="categoryName">${categoryName(key)}${band?band.levels.map(l=>`<span class="level">${l}</span>`).join(''):''}</span>
+    <span class="muted small">${!words.length?none:key==='review'?count:`${count} · ${practiced} practiced`}</span>
+    ${words.length?`<span class="actionText">${!current?'Start':r.done?`Continue · ${r.right} of ${r.done} correct`:'Continue'} ${icon('arrow',17)}</span>`:''}</span></button>`;
+}
+function picker(){
+  const cards=keys=>keys.map(categoryCard).join('');
+  const r=state.round,other=r&&!bands[r.category]&&!['all','review','saved','personal'].includes(r.category);
+  return `<div class="row top"><h1>Practice</h1>${other?`<button class="primary" data-do="continue">Continue ${esc(categoryName(r.category))} ${icon('arrow',17)}</button>`:''}</div>
+    <p class="muted pickerNote">Choose a category. Random questions keep coming until you stop.</p>
+    <h2 class="sectionTitle">Difficulty</h2><div class="categories bands">${cards(Object.keys(bands))}</div>
+    <h2 class="sectionTitle">Your lists</h2><div class="categories">${cards(['all','review','saved','personal'])}</div>`;
 }
 function practice(){
   const r=state.round,q=active();
-  if(!q)return results();
-  const done=q.pick!==null;
-  const title=({normal:'Practice session',review:'Review session',saved:'Bookmarks',personal:'My words',selection:'Selected words'})[r.kind];
+  if(picking||!q)return picker();
+  const done=q.pick!==null,name=esc(categoryName(r.category));
   return `<div class="row top">
-    <h1>${title}</h1>
+    <h1>${name}</h1>
     ${done?`<button class="outline" data-detail="${esc(q.term)}">${icon('bank')} View word</button>`:`<div class="modes" role="group" aria-label="Question type"><button data-mode="context" aria-pressed="${state.mode==='context'}">${icon('context',18)}In context</button><button data-mode="definition" aria-pressed="${state.mode==='definition'}">${icon('bank',18)}Definitions</button></div>`}
   </div>
-  <div class="meter"><span><strong>Question ${r.i+1}</strong> of ${r.questions.length}</span>
-    <div class="track" aria-hidden="true">${r.questions.map((x,i)=>`<i class="${x.pick===null?i===r.i?'now':'':isRight(x)?'pass':'miss'}"></i>`).join('')}</div>
-    <span class="score">${icon('correct',19)} ${r.questions.filter(isRight).length} correct</span>
+  <div class="meter"><button class="textBtn" data-do="categories"><span class="back">${icon('right',17)}</span>Categories</button>
+    <span class="position"><span class="meterName">${name} · </span><strong>Question ${r.done+(done?0:1)}</strong></span>
+    ${r.done?`<span class="score">${icon('correct',19)} ${r.right} of ${r.done} correct</span>`:''}
   </div>
-  <div class="session">${page(q)}${done?feedback(q):choices(q)}</div>${state.parked?'<button class="textBtn resume" data-do="resume">Resume practice</button>':''}`;
+  <div class="session">${page(q)}${done?feedback(q):choices(q)}</div>`;
 }
-

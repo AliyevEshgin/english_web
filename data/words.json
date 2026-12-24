@@ -2,6 +2,7 @@
   {
     "term": "make up",
     "ipa": "ˌmeɪk ˈʌp",
+    "level": "B1",
     "art": "petersburg",
     "senses": [
       {
@@ -54,6 +55,7 @@
   {
     "term": "protracted",
     "ipa": "proʊˈtræktɪd",
+    "level": "C2",
     "art": "meadow",
     "senses": [
       {
@@ -80,6 +82,7 @@
   {
     "term": "compressor",
     "ipa": "kəmˈpresɚ",
+    "level": "C1",
     "art": "observatory",
     "senses": [
       {
@@ -107,6 +110,7 @@
   {
     "term": "myriad",
     "ipa": "ˈmɪriəd",
+    "level": "C2",
     "art": "petersburg",
     "senses": [
       {
@@ -146,6 +150,7 @@
   {
     "term": "concede",
     "ipa": "kənˈsiːd",
+    "level": "C1",
     "art": "meadow",
     "senses": [
       {
@@ -185,6 +190,7 @@
   {
     "term": "voltage surge",
     "ipa": "ˈvoʊltɪdʒ sɝːdʒ",
+    "level": "C1",
     "art": "observatory",
     "senses": [
       {
@@ -211,6 +217,7 @@
   {
     "term": "wrangling",
     "ipa": "ˈræŋɡlɪŋ",
+    "level": "C2",
     "art": "petersburg",
     "senses": [
       {
@@ -237,6 +244,7 @@
   {
     "term": "make use of",
     "ipa": "ˌmeɪk ˈjuːs əv",
+    "level": "B1",
     "art": "meadow",
     "senses": [
       {
@@ -263,6 +271,7 @@
   {
     "term": "downstream",
     "ipa": "ˌdaʊnˈstriːm",
+    "level": "C1",
     "art": "meadow",
     "senses": [
       {
@@ -302,6 +311,7 @@
   {
     "term": "excerpt",
     "ipa": "ˈeksɝːpt",
+    "level": "C1",
     "art": "observatory",
     "senses": [
       {
@@ -328,6 +338,7 @@
   {
     "term": "due",
     "ipa": "duː",
+    "level": "B1",
     "art": "meadow",
     "senses": [
       {
@@ -380,6 +391,7 @@
   {
     "term": "dampen",
     "ipa": "ˈdæmpən",
+    "level": "C1",
     "art": "observatory",
     "senses": [
       {
@@ -419,6 +431,7 @@
   {
     "term": "imputation",
     "ipa": "ˌɪmpjəˈteɪʃən",
+    "level": "C2",
     "art": "petersburg",
     "senses": [
       {
@@ -458,6 +471,7 @@
   {
     "term": "intervene",
     "ipa": "ˌɪntɚˈviːn",
+    "level": "B2",
     "art": "petersburg",
     "senses": [
       {
@@ -484,6 +498,7 @@
   {
     "term": "literature survey",
     "ipa": "ˈlɪtərətʃɚ ˌsɝːveɪ",
+    "level": "C1",
     "art": "observatory",
     "senses": [
       {
@@ -510,6 +525,7 @@
   {
     "term": "wage",
     "ipa": "weɪdʒ",
+    "level": "B1",
     "art": "meadow",
     "senses": [
       {
@@ -550,6 +566,7 @@
   {
     "term": "apparel",
     "ipa": "əˈpærəl",
+    "level": "C1",
     "art": "meadow",
     "senses": [
       {
@@ -576,6 +593,7 @@
   {
     "term": "allege",
     "ipa": "əˈledʒ",
+    "level": "C1",
     "art": "petersburg",
     "senses": [
       {
@@ -602,6 +620,7 @@
   {
     "term": "stamina",
     "ipa": "ˈstæmənə",
+    "level": "B2",
     "art": "meadow",
     "senses": [
       {
@@ -628,6 +647,7 @@
   {
     "term": "outsource",
     "ipa": "ˈaʊtsɔːrs",
+    "level": "B2",
     "art": "observatory",
     "senses": [
       {
@@ -654,6 +674,7 @@
   {
     "term": "sage",
     "ipa": "seɪdʒ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -681,6 +702,7 @@
   {
     "term": "selective perception",
     "ipa": "səˈlektɪv pɚˈsepʃən",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -702,6 +724,7 @@
   {
     "term": "wallow",
     "ipa": "ˈwɑːloʊ",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -723,6 +746,7 @@
   {
     "term": "compassion",
     "ipa": "kəmˈpæʃən",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -750,6 +774,7 @@
   {
     "term": "fret",
     "ipa": "fret",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -777,6 +802,7 @@
   {
     "term": "misdemeanor",
     "ipa": "ˌmɪsdəˈmiːnɚ",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -798,6 +824,7 @@
   {
     "term": "underdog",
     "ipa": "ˈʌndɚˌdɔːɡ",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -819,6 +846,7 @@
   {
     "term": "obsession",
     "ipa": "əbˈseʃən",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -846,6 +874,7 @@
   {
     "term": "determination",
     "ipa": "dɪˌtɝːmɪˈneɪʃən",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -873,6 +902,7 @@
   {
     "term": "consent",
     "ipa": "kənˈsent",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -900,6 +930,7 @@
   {
     "term": "strand",
     "ipa": "strænd",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -940,6 +971,7 @@
   {
     "term": "gibbous",
     "ipa": "ˈɡɪbəs",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -967,6 +999,7 @@
   {
     "term": "pliers",
     "ipa": "ˈplaɪɚz",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -988,6 +1021,7 @@
   {
     "term": "chargeback",
     "ipa": "ˈtʃɑːrdʒˌbæk",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1009,6 +1043,7 @@
   {
     "term": "give rise to",
     "ipa": "ɡɪv ˈraɪz tə",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1036,6 +1071,7 @@
   {
     "term": "endeavor",
     "ipa": "ɪnˈdevɚ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1076,6 +1112,7 @@
   {
     "term": "sway",
     "ipa": "sweɪ",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1116,6 +1153,7 @@
   {
     "term": "betroth",
     "ipa": "bɪˈtroʊð",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1137,6 +1175,7 @@
   {
     "term": "relinquish",
     "ipa": "rɪˈlɪŋkwɪʃ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1164,6 +1203,7 @@
   {
     "term": "by any measure",
     "ipa": "baɪ ˌeni ˈmeʒɚ",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1185,6 +1225,7 @@
   {
     "term": "shone",
     "ipa": "ʃoʊn",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1212,6 +1253,7 @@
   {
     "term": "permeable",
     "ipa": "ˈpɝːmiəbəl",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1233,6 +1275,7 @@
   {
     "term": "ridge",
     "ipa": "rɪdʒ",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1260,6 +1303,7 @@
   {
     "term": "churlish",
     "ipa": "ˈtʃɝːlɪʃ",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1287,6 +1331,7 @@
   {
     "term": "satire",
     "ipa": "ˈsætaɪɚ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1314,6 +1359,7 @@
   {
     "term": "prophylactic",
     "ipa": "ˌprɑːfɪˈlæktɪk",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1335,6 +1381,7 @@
   {
     "term": "ache",
     "ipa": "eɪk",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1362,6 +1409,7 @@
   {
     "term": "bargain",
     "ipa": "ˈbɑːrɡən",
+    "level": "B1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1402,6 +1450,7 @@
   {
     "term": "overstated",
     "ipa": "ˌoʊvɚˈsteɪtɪd",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1423,6 +1472,7 @@
   {
     "term": "monograph",
     "ipa": "ˈmɑːnəˌɡræf",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1450,6 +1500,7 @@
   {
     "term": "right away",
     "ipa": "ˌraɪt əˈweɪ",
+    "level": "A2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1477,6 +1528,7 @@
   {
     "term": "cortisol",
     "ipa": "ˈkɔːrtɪˌsɔːl",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1498,6 +1550,7 @@
   {
     "term": "explain away",
     "ipa": "ɪkˌspleɪn əˈweɪ",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1525,6 +1578,7 @@
   {
     "term": "concealment",
     "ipa": "kənˈsiːlmənt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1552,6 +1606,7 @@
   {
     "term": "bottle up",
     "ipa": "ˌbɑːtəl ˈʌp",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1579,6 +1634,7 @@
   {
     "term": "apex predator",
     "ipa": "ˌeɪpeks ˈpredətɚ",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1600,6 +1656,7 @@
   {
     "term": "pass up",
     "ipa": "ˌpæs ˈʌp",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1621,6 +1678,7 @@
   {
     "term": "dorm",
     "ipa": "dɔːrm",
+    "level": "B1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1645,6 +1703,7 @@
   {
     "term": "campus",
     "ipa": "ˈkæmpəs",
+    "level": "A2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1669,6 +1728,7 @@
   {
     "term": "second",
     "ipa": "ˈsekənd",
+    "level": "A2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1690,6 +1750,7 @@
   {
     "term": "requiem",
     "ipa": "ˈrekwiəm",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1717,6 +1778,7 @@
   {
     "term": "incipient",
     "ipa": "ɪnˈsɪpiənt",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1744,6 +1806,7 @@
   {
     "term": "if nothing else",
     "ipa": "ɪf ˌnʌθɪŋ ˈels",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1771,6 +1834,7 @@
   {
     "term": "situational awareness",
     "ipa": "ˌsɪtʃuˌeɪʃənəl əˈwernəs",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1792,6 +1856,7 @@
   {
     "term": "courage",
     "ipa": "ˈkɝːədʒ",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1819,6 +1884,7 @@
   {
     "term": "nonchalant",
     "ipa": "ˌnɑːnʃəˈlɑːnt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1846,6 +1912,7 @@
   {
     "term": "stoic",
     "ipa": "ˈstoʊɪk",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1867,6 +1934,7 @@
   {
     "term": "hypocrisy",
     "ipa": "hɪˈpɑːkrəsi",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1894,6 +1962,7 @@
   {
     "term": "eyeball",
     "ipa": "ˈaɪˌbɔːl",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1915,6 +1984,7 @@
   {
     "term": "bail out",
     "ipa": "ˌbeɪl ˈaʊt",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1936,6 +2006,7 @@
   {
     "term": "coltan",
     "ipa": "ˈkoʊltæn",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -1957,6 +2028,7 @@
   {
     "term": "skit",
     "ipa": "skɪt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -1978,6 +2050,7 @@
   {
     "term": "popsicle",
     "ipa": "ˈpɑːpsɪkəl",
+    "level": "B1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -1999,6 +2072,7 @@
   {
     "term": "grudge",
     "ipa": "ɡrʌdʒ",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2026,6 +2100,7 @@
   {
     "term": "peasant",
     "ipa": "ˈpezənt",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2047,6 +2122,7 @@
   {
     "term": "hedonist",
     "ipa": "ˈhiːdənɪst",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2068,6 +2144,7 @@
   {
     "term": "behold",
     "ipa": "bɪˈhoʊld",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2095,6 +2172,7 @@
   {
     "term": "gentle",
     "ipa": "ˈdʒentəl",
+    "level": "A2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2122,6 +2200,7 @@
   {
     "term": "unabridged",
     "ipa": "ˌʌnəˈbrɪdʒd",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2143,6 +2222,7 @@
   {
     "term": "terminally ill",
     "ipa": "ˌtɝːmɪnəli ˈɪl",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2164,6 +2244,7 @@
   {
     "term": "weary",
     "ipa": "ˈwɪri",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2191,6 +2272,7 @@
   {
     "term": "versatile",
     "ipa": "ˈvɝːsətəl",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2218,6 +2300,7 @@
   {
     "term": "contingent",
     "ipa": "kənˈtɪndʒənt",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2239,6 +2322,7 @@
   {
     "term": "dissuade",
     "ipa": "dɪˈsweɪd",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2266,6 +2350,7 @@
   {
     "term": "wack",
     "ipa": "wæk",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2287,6 +2372,7 @@
   {
     "term": "lethargic",
     "ipa": "ləˈθɑːrdʒɪk",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2317,6 +2403,7 @@
   {
     "term": "sluggish",
     "ipa": "ˈslʌɡɪʃ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2347,6 +2434,7 @@
   {
     "term": "undersell",
     "ipa": "ˌʌndɚˈsel",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2368,6 +2456,7 @@
   {
     "term": "deterrence",
     "ipa": "dɪˈtɝːəns",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2389,6 +2478,7 @@
   {
     "term": "interrogate",
     "ipa": "ɪnˈterəɡeɪt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2416,6 +2506,7 @@
   {
     "term": "immutable",
     "ipa": "ɪˈmjuːtəbəl",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2443,6 +2534,7 @@
   {
     "term": "inadvertently",
     "ipa": "ˌɪnədˈvɝːtəntli",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2470,6 +2562,7 @@
   {
     "term": "cramp",
     "ipa": "kræmp",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2497,6 +2590,7 @@
   {
     "term": "futile",
     "ipa": "ˈfjuːtəl",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2524,6 +2618,7 @@
   {
     "term": "prescription",
     "ipa": "prəˈskrɪpʃən",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2551,6 +2646,7 @@
   {
     "term": "by no means",
     "ipa": "baɪ ˈnoʊ ˌmiːnz",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2578,6 +2674,7 @@
   {
     "term": "start out",
     "ipa": "ˌstɑːrt ˈaʊt",
+    "level": "B1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2599,6 +2696,7 @@
   {
     "term": "impart",
     "ipa": "ɪmˈpɑːrt",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2626,6 +2724,7 @@
   {
     "term": "peel off",
     "ipa": "ˌpiːl ˈɔːf",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2647,6 +2746,7 @@
   {
     "term": "auspicious",
     "ipa": "ɔːˈspɪʃəs",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2674,6 +2774,7 @@
   {
     "term": "callus",
     "ipa": "ˈkæləs",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2695,6 +2796,7 @@
   {
     "term": "determined",
     "ipa": "dɪˈtɝːmənd",
+    "level": "B1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2722,6 +2824,7 @@
   {
     "term": "in particular",
     "ipa": "ɪn pɚˈtɪkjəlɚ",
+    "level": "B1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2749,6 +2852,7 @@
   {
     "term": "humongous",
     "ipa": "hjuːˈmʌŋɡəs",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2770,6 +2874,7 @@
   {
     "term": "loiter",
     "ipa": "ˈlɔɪtɚ",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2797,6 +2902,7 @@
   {
     "term": "quart",
     "ipa": "kwɔːrt",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2824,6 +2930,7 @@
   {
     "term": "brew",
     "ipa": "bruː",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2864,6 +2971,7 @@
   {
     "term": "man of honor",
     "ipa": "ˌmæn əv ˈɑːnɚ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2891,6 +2999,7 @@
   {
     "term": "exodus",
     "ipa": "ˈeksədəs",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2912,6 +3021,7 @@
   {
     "term": "low-key",
     "ipa": "ˌloʊ ˈkiː",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2933,6 +3043,7 @@
   {
     "term": "bash",
     "ipa": "bæʃ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -2954,6 +3065,7 @@
   {
     "term": "sunk cost fallacy",
     "ipa": "ˌsʌŋk ˈkɔːst ˌfæləsi",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -2975,6 +3087,7 @@
   {
     "term": "without further ado",
     "ipa": "wɪˌðaʊt ˌfɝːðɚ əˈduː",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -2996,6 +3109,7 @@
   {
     "term": "let alone",
     "ipa": "ˌlet əˈloʊn",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3023,6 +3137,7 @@
   {
     "term": "shrine",
     "ipa": "ʃraɪn",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3050,6 +3165,7 @@
   {
     "term": "deist",
     "ipa": "ˈdiːɪst",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3074,6 +3190,7 @@
   {
     "term": "theist",
     "ipa": "ˈθiːɪst",
+    "level": "C2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3098,6 +3215,7 @@
   {
     "term": "surge",
     "ipa": "sɝːdʒ",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3119,6 +3237,7 @@
   {
     "term": "on behalf of",
     "ipa": "ɑːn bɪˈhæf əv",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3146,6 +3265,7 @@
   {
     "term": "groove",
     "ipa": "ɡruːv",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3173,6 +3293,7 @@
   {
     "term": "peculiar",
     "ipa": "pəˈkjuːljɚ",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3200,6 +3321,7 @@
   {
     "term": "mix up",
     "ipa": "ˌmɪks ˈʌp",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3227,6 +3349,7 @@
   {
     "term": "lure",
     "ipa": "lʊr",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3254,6 +3377,7 @@
   {
     "term": "receptive",
     "ipa": "rɪˈseptɪv",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3281,6 +3405,7 @@
   {
     "term": "remedy",
     "ipa": "ˈremədi",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3308,6 +3433,7 @@
   {
     "term": "unambiguous",
     "ipa": "ˌʌnæmˈbɪɡjəwəs",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3338,6 +3464,7 @@
   {
     "term": "impertinent",
     "ipa": "ɪmˈpɝːtənənt",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3365,6 +3492,7 @@
   {
     "term": "inadequate",
     "ipa": "ɪnˈædəkwət",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3392,6 +3520,7 @@
   {
     "term": "demarcation",
     "ipa": "ˌdiːmɑːrˈkeɪʃən",
+    "level": "C2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3413,6 +3542,7 @@
   {
     "term": "conspicuous",
     "ipa": "kənˈspɪkjuəs",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3440,6 +3570,7 @@
   {
     "term": "specular reflection",
     "ipa": "ˌspekjəlɚ rɪˈflekʃən",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3461,6 +3592,7 @@
   {
     "term": "designator",
     "ipa": "ˈdezɪɡneɪtɚ",
+    "level": "C2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3482,6 +3614,7 @@
   {
     "term": "for the time being",
     "ipa": "fɚ ðə ˌtaɪm ˈbiːɪŋ",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3509,6 +3642,7 @@
   {
     "term": "complement",
     "ipa": "ˈkɑːmpləment",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3533,6 +3667,7 @@
   {
     "term": "compliment",
     "ipa": "ˈkɑːmpləmənt",
+    "level": "B1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3563,6 +3698,7 @@
   {
     "term": "as-prepared",
     "ipa": "ˌæz prɪˈperd",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3584,6 +3720,7 @@
   {
     "term": "meritocracy",
     "ipa": "ˌmerɪˈtɑːkrəsi",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3605,6 +3742,7 @@
   {
     "term": "flake",
     "ipa": "fleɪk",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3632,6 +3770,7 @@
   {
     "term": "exfoliate",
     "ipa": "eksˈfoʊlieɪt",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3653,6 +3792,7 @@
   {
     "term": "ad nauseam",
     "ipa": "ˌæd ˈnɔːziəm",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3674,6 +3814,7 @@
   {
     "term": "deficiency",
     "ipa": "dɪˈfɪʃənsi",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3701,6 +3842,7 @@
   {
     "term": "narcissistic",
     "ipa": "ˌnɑːrsɪˈsɪstɪk",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3722,6 +3864,7 @@
   {
     "term": "contrived",
     "ipa": "kənˈtraɪvd",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3743,6 +3886,7 @@
   {
     "term": "ample",
     "ipa": "ˈæmpəl",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3770,6 +3914,7 @@
   {
     "term": "overwhelmed",
     "ipa": "ˌoʊvɚˈwelmd",
+    "level": "B1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3797,6 +3942,7 @@
   {
     "term": "graze",
     "ipa": "ɡreɪz",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3837,6 +3983,7 @@
   {
     "term": "pristine",
     "ipa": "ˈprɪstiːn",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3858,6 +4005,7 @@
   {
     "term": "obsolete",
     "ipa": "ˈɑːbsəˌliːt",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3885,6 +4033,7 @@
   {
     "term": "hitherto",
     "ipa": "ˌhɪðɚˈtuː",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3912,6 +4061,7 @@
   {
     "term": "intrigued",
     "ipa": "ɪnˈtriːɡd",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -3928,11 +4078,15 @@
           "weary"
         ]
       }
+    ],
+    "compare": [
+      "intriguing"
     ]
   },
   {
     "term": "incur",
     "ipa": "ɪnˈkɝː",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -3960,6 +4114,7 @@
   {
     "term": "barley",
     "ipa": "ˈbɑːrli",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -3990,6 +4145,7 @@
   {
     "term": "wheat",
     "ipa": "wiːt",
+    "level": "B1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4020,6 +4176,7 @@
   {
     "term": "infatuation",
     "ipa": "ɪnˌfætʃuˈeɪʃən",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4050,6 +4207,7 @@
   {
     "term": "limerence",
     "ipa": "ˈlɪmərəns",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4074,6 +4232,7 @@
   {
     "term": "buddy system",
     "ipa": "ˈbʌdi ˌsɪstəm",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4095,6 +4254,7 @@
   {
     "term": "able-bodied",
     "ipa": "ˌeɪbəl ˈbɑːdid",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4122,6 +4282,7 @@
   {
     "term": "frayed",
     "ipa": "freɪd",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4149,6 +4310,7 @@
   {
     "term": "autoclave",
     "ipa": "ˈɔːtəkleɪv",
+    "level": "C2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4170,6 +4332,7 @@
   {
     "term": "incompatible",
     "ipa": "ˌɪnkəmˈpætəbəl",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4197,6 +4360,7 @@
   {
     "term": "cumulative",
     "ipa": "ˈkjuːmjələtɪv",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4224,6 +4388,7 @@
   {
     "term": "emanate",
     "ipa": "ˈeməˌneɪt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4251,6 +4416,7 @@
   {
     "term": "nutation",
     "ipa": "nuːˈteɪʃən",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4272,6 +4438,7 @@
   {
     "term": "preclude",
     "ipa": "prɪˈkluːd",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4302,6 +4469,7 @@
   {
     "term": "posterior",
     "ipa": "pɑːˈstɪriɚ",
+    "level": "C2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4336,6 +4504,7 @@
   {
     "term": "adverse",
     "ipa": "ædˈvɝːs",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4363,6 +4532,7 @@
   {
     "term": "ocular",
     "ipa": "ˈɑːkjəlɚ",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4390,6 +4560,7 @@
   {
     "term": "enact",
     "ipa": "ɪˈnækt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4417,6 +4588,7 @@
   {
     "term": "seemingly",
     "ipa": "ˈsiːmɪŋli",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4444,6 +4616,7 @@
   {
     "term": "adversity",
     "ipa": "ədˈvɝːsəti",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4471,6 +4644,7 @@
   {
     "term": "furthest",
     "ipa": "ˈfɝːθəst",
+    "level": "B1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4492,6 +4666,7 @@
   {
     "term": "affiliation",
     "ipa": "əˌfɪliˈeɪʃən",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4513,6 +4688,7 @@
   {
     "term": "nominal",
     "ipa": "ˈnɑːmənəl",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4540,6 +4716,7 @@
   {
     "term": "compromise",
     "ipa": "ˈkɑːmprəˌmaɪz",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4580,6 +4757,7 @@
   {
     "term": "hilarious",
     "ipa": "hɪˈleriəs",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4601,6 +4779,7 @@
   {
     "term": "explicitly",
     "ipa": "ɪkˈsplɪsətli",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4628,6 +4807,7 @@
   {
     "term": "deployment",
     "ipa": "dɪˈplɔɪmənt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4649,6 +4829,7 @@
   {
     "term": "assess",
     "ipa": "əˈses",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4670,6 +4851,7 @@
   {
     "term": "attain",
     "ipa": "əˈteɪn",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4697,6 +4879,7 @@
   {
     "term": "as such",
     "ipa": "əz ˈsʌtʃ",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4724,6 +4907,7 @@
   {
     "term": "traverse",
     "ipa": "ˈtrævɚs",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4751,6 +4935,7 @@
   {
     "term": "of note",
     "ipa": "əv ˈnoʊt",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4778,6 +4963,7 @@
   {
     "term": "scribble",
     "ipa": "ˈskrɪbəl",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4805,6 +4991,7 @@
   {
     "term": "conform",
     "ipa": "kənˈfɔːrm",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4832,6 +5019,7 @@
   {
     "term": "corroborate",
     "ipa": "kəˈrɑːbəreɪt",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4859,6 +5047,7 @@
   {
     "term": "do away with",
     "ipa": "ˌduː əˈweɪ wɪð",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4886,6 +5075,7 @@
   {
     "term": "await",
     "ipa": "əˈweɪt",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4913,6 +5103,7 @@
   {
     "term": "retrieve",
     "ipa": "rɪˈtriːv",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -4934,6 +5125,7 @@
   {
     "term": "ambiguous",
     "ipa": "æmˈbɪɡjuəs",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -4964,6 +5156,7 @@
   {
     "term": "augmented",
     "ipa": "ɔːɡˈmentɪd",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -4991,6 +5184,7 @@
   {
     "term": "land in",
     "ipa": "ˈlænd ɪn",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5013,6 +5207,7 @@
   {
     "term": "lust",
     "ipa": "lʌst",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5040,6 +5235,7 @@
   {
     "term": "chunk",
     "ipa": "tʃʌŋk",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5067,6 +5263,7 @@
   {
     "term": "ascertain",
     "ipa": "ˌæsɚˈteɪn",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5094,6 +5291,7 @@
   {
     "term": "amend",
     "ipa": "əˈmend",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5116,11 +5314,15 @@
           "url": "https://www.gutenberg.org/cache/epub/1404/pg1404-images.html#:~:text=Why%20not%20amend%20it%20and%20make%20it%20perfect"
         }
       }
+    ],
+    "compare": [
+      "amendment"
     ]
   },
   {
     "term": "revoke",
     "ipa": "rɪˈvoʊk",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5148,6 +5350,7 @@
   {
     "term": "breakthrough",
     "ipa": "ˈbreɪkˌθruː",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5169,6 +5372,7 @@
   {
     "term": "coarse",
     "ipa": "kɔːrs",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5196,6 +5400,7 @@
   {
     "term": "parse",
     "ipa": "pɑːrs",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5217,6 +5422,7 @@
   {
     "term": "seize",
     "ipa": "siːz",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5244,6 +5450,7 @@
   {
     "term": "run the risk of",
     "ipa": "ˌrʌn ðə ˈrɪsk əv",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5271,6 +5478,7 @@
   {
     "term": "believe in",
     "ipa": "bɪˈliːv ɪn",
+    "level": "A2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5298,6 +5506,7 @@
   {
     "term": "usher",
     "ipa": "ˈʌʃɚ",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5325,6 +5534,7 @@
   {
     "term": "pretext",
     "ipa": "ˈpriːˌtekst",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5352,6 +5562,7 @@
   {
     "term": "rift",
     "ipa": "rɪft",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5373,6 +5584,7 @@
   {
     "term": "name after",
     "ipa": "ˈneɪm ˌæftɚ",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5395,6 +5607,7 @@
   {
     "term": "frantic",
     "ipa": "ˈfræntɪk",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5422,6 +5635,7 @@
   {
     "term": "mundane",
     "ipa": "mʌnˈdeɪn",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5449,6 +5663,7 @@
   {
     "term": "contemplate",
     "ipa": "ˈkɑːntəmˌpleɪt",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5476,6 +5691,7 @@
   {
     "term": "premise",
     "ipa": "ˈpremɪs",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5500,6 +5716,7 @@
   {
     "term": "youth",
     "ipa": "juːθ",
+    "level": "B1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5527,6 +5744,7 @@
   {
     "term": "drastically",
     "ipa": "ˈdræstɪkli",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5548,6 +5766,7 @@
   {
     "term": "refrain",
     "ipa": "rɪˈfreɪn",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5575,6 +5794,7 @@
   {
     "term": "dire",
     "ipa": "daɪr",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5602,6 +5822,7 @@
   {
     "term": "facilitate",
     "ipa": "fəˈsɪləˌteɪt",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5629,6 +5850,7 @@
   {
     "term": "inference",
     "ipa": "ˈɪnfɚəns",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5659,6 +5881,7 @@
   {
     "term": "forecast",
     "ipa": "ˈfɔːrˌkæst",
+    "level": "B1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5680,6 +5903,7 @@
   {
     "term": "affine function",
     "ipa": "əˈfaɪn ˌfʌŋkʃən",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5701,6 +5925,7 @@
   {
     "term": "purge",
     "ipa": "pɝːdʒ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5728,6 +5953,7 @@
   {
     "term": "disseminate",
     "ipa": "dɪˈsemɪneɪt",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5749,6 +5975,7 @@
   {
     "term": "restrain",
     "ipa": "rɪˈstreɪn",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5771,11 +5998,15 @@
           "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Merciful%20powers"
         }
       }
+    ],
+    "compare": [
+      "restraint"
     ]
   },
   {
     "term": "adherent",
     "ipa": "ədˈhɪrənt",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5803,6 +6034,7 @@
   {
     "term": "favor",
     "ipa": "ˈfeɪvɚ",
+    "level": "A2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5824,6 +6056,7 @@
   {
     "term": "intermittent",
     "ipa": "ˌɪntɚˈmɪtənt",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5851,6 +6084,7 @@
   {
     "term": "bearing",
     "ipa": "ˈberɪŋ",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5885,6 +6119,7 @@
   {
     "term": "worldview",
     "ipa": "ˈwɝːldˌvjuː",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5906,6 +6141,7 @@
   {
     "term": "upheaval",
     "ipa": "ʌpˈhiːvəl",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -5933,6 +6169,7 @@
   {
     "term": "concessive",
     "ipa": "kənˈsesɪv",
+    "level": "C2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -5954,6 +6191,7 @@
   {
     "term": "conjunction",
     "ipa": "kənˈdʒʌŋkʃən",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -5994,6 +6232,7 @@
   {
     "term": "shed",
     "ipa": "ʃed",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6021,6 +6260,7 @@
   {
     "term": "surplus",
     "ipa": "ˈsɝːpləs",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6043,11 +6283,15 @@
           "url": "https://www.gutenberg.org/cache/epub/46/pg46-images.html#:~:text=%E2%80%9CIf%20they%20would%20rather%20die%2C%E2%80%9D%20said%20Scrooge%2C%20%E2%80%9Cthey"
         }
       }
+    ],
+    "compare": [
+      "deficit"
     ]
   },
   {
     "term": "stampede",
     "ipa": "stæmˈpiːd",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6075,6 +6319,7 @@
   {
     "term": "incorporate",
     "ipa": "ɪnˈkɔːrpəreɪt",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6102,6 +6347,7 @@
   {
     "term": "seamless",
     "ipa": "ˈsiːmləs",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6129,6 +6375,7 @@
   {
     "term": "imperative",
     "ipa": "ɪmˈperətɪv",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6156,6 +6403,7 @@
   {
     "term": "rational",
     "ipa": "ˈræʃənəl",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6183,6 +6431,7 @@
   {
     "term": "bring about",
     "ipa": "ˌbrɪŋ əˈbaʊt",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6210,6 +6459,7 @@
   {
     "term": "cohesion",
     "ipa": "koʊˈhiːʒən",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6234,6 +6484,7 @@
   {
     "term": "coherence",
     "ipa": "koʊˈhɪrəns",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6264,6 +6515,7 @@
   {
     "term": "call into question",
     "ipa": "ˌkɔːl ˌɪntə ˈkwestʃən",
+    "level": "C1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6285,6 +6537,7 @@
   {
     "term": "necessitate",
     "ipa": "nəˈsesəˌteɪt",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6315,6 +6568,7 @@
   {
     "term": "have to do with",
     "ipa": "ˌhæv tə ˈduː wɪð",
+    "level": "B1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6342,6 +6596,7 @@
   {
     "term": "optimal",
     "ipa": "ˈɑːptəməl",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6363,6 +6618,7 @@
   {
     "term": "prominent",
     "ipa": "ˈprɑːmənənt",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6390,6 +6646,7 @@
   {
     "term": "incentivize",
     "ipa": "ɪnˈsentɪvaɪz",
+    "level": "C1",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6411,6 +6668,7 @@
   {
     "term": "attentive",
     "ipa": "əˈtentɪv",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6441,6 +6699,7 @@
   {
     "term": "attentiveness",
     "ipa": "əˈtentɪvnəs",
+    "level": "C1",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6465,6 +6724,7 @@
   {
     "term": "lose",
     "ipa": "luːz",
+    "level": "A2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6495,6 +6755,7 @@
   {
     "term": "loose",
     "ipa": "luːs",
+    "level": "B1",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6525,6 +6786,7 @@
   {
     "term": "notably",
     "ipa": "ˈnoʊtəbli",
+    "level": "B2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6552,6 +6814,7 @@
   {
     "term": "endorse",
     "ipa": "enˈdɔːrs",
+    "level": "B2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6579,6 +6842,7 @@
   {
     "term": "take effect",
     "ipa": "ˌteɪk ɪˈfekt",
+    "level": "B2",
     "art": "meadow",
     "batch": 2,
     "senses": [
@@ -6606,6 +6870,7 @@
   {
     "term": "transliteration",
     "ipa": "trænzˌlɪtəˈreɪʃən",
+    "level": "C2",
     "art": "petersburg",
     "batch": 2,
     "senses": [
@@ -6627,6 +6892,7 @@
   {
     "term": "reactionary",
     "ipa": "riˈækʃəˌneri",
+    "level": "C2",
     "art": "observatory",
     "batch": 2,
     "senses": [
@@ -6643,6 +6909,3290 @@
           "ambiguous"
         ]
       }
+    ]
+  },
+  {
+    "term": "naive",
+    "ipa": "ˌnaɪˈiːv",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Too ready to trust people or believe things, because of a lack of experience.",
+        "line": "Miss Brooke was certainly very | with all her alleged cleverness.",
+        "hint": "She is clever but trusts people too easily.",
+        "example": "It was naive of him to give a stranger his bank password.",
+        "choices": [
+          "fraudulent",
+          "sincere",
+          "outspoken",
+          "robust"
+        ],
+        "ref": {
+          "author": "George Eliot",
+          "title": "Middlemarch",
+          "place": "Book 1, chapter 7",
+          "url": "https://www.gutenberg.org/cache/epub/145/pg145-images.html#:~:text=Miss%20Brooke%20was%20certainly%20very%20naive%20with%20all"
+        }
+      }
+    ]
+  },
+  {
+    "term": "kernel",
+    "ipa": "ˈkɝːnəl",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The soft part inside a nut or seed, or the central part of something.",
+        "line": "Crack the shell and eat the | inside.",
+        "hint": "It is the part of a nut that you eat.",
+        "example": "There is a kernel of truth in the rumor.",
+        "choices": [
+          "orchard",
+          "seam",
+          "custard",
+          "brick"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "cordon off",
+    "ipa": "ˌkɔːrdən ˈɔːf",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To close an area with a barrier so that people cannot enter.",
+        "line": "Police had to | the street after the explosion.",
+        "hint": "Nobody was allowed to walk there.",
+        "example": "The guards cordoned off the entrance.",
+        "choices": [
+          "strike up",
+          "phase out",
+          "keep up",
+          "top off"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "for the sake of",
+    "ipa": "fɚ ðə ˈseɪk əv",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "In order to help or benefit someone or something.",
+        "line": "This principle of preservation, I have called, | brevity, Natural Selection.",
+        "hint": "Darwin chose a short name in order to be brief.",
+        "example": "They stayed together for the sake of the children.",
+        "choices": [
+          "by any measure",
+          "on behalf of",
+          "let alone",
+          "despite"
+        ],
+        "ref": {
+          "author": "Charles Darwin",
+          "title": "On the Origin of Species",
+          "place": "Chapter 4",
+          "url": "https://www.gutenberg.org/cache/epub/1228/pg1228-images.html#:~:text=This%20principle%20of%20preservation%2C%20I%20have%20called%2C%20for"
+        }
+      }
+    ]
+  },
+  {
+    "term": "standalone",
+    "ipa": "ˈstændəˌloʊn",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Able to work or exist by itself.",
+        "line": "You don't need any other program; this is a | app.",
+        "hint": "It needs nothing else to work.",
+        "example": "Each chapter can be read as a standalone story.",
+        "choices": [
+          "composite",
+          "runaway",
+          "ill-posed",
+          "unsettling"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "benchmark",
+    "ipa": "ˈbentʃˌmɑːrk",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To measure the quality of something by comparing it with a standard.",
+        "line": "Engineers | each new processor against last year's model.",
+        "hint": "The old model is used for comparison.",
+        "example": "We benchmark our prices against those of our rivals.",
+        "choices": [
+          "audit",
+          "offload",
+          "perpetuate",
+          "exude"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "all the way",
+    "ipa": "ˌɔːl ðə ˈweɪ",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Completely, or for the whole distance.",
+        "line": "Well, now let us be quite comfortable and snug, and talk and laugh | home.",
+        "hint": "Lydia wants to laugh for the whole trip.",
+        "example": "The elevator was broken, so we walked all the way up to the tenth floor.",
+        "choices": [
+          "so far",
+          "for the time being",
+          "by no means",
+          "if nothing else"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 39",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=Well%2C%20now%20let%20us%20be%20quite%20comfortable%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "fraudulent",
+    "ipa": "ˈfrɔːdʒələnt",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Dishonest and illegal, done to get money by tricking people.",
+        "line": "The bank blocked the card after a | payment that the owner had never made.",
+        "hint": "Someone was trying to steal money.",
+        "example": "He was arrested for making fraudulent insurance claims.",
+        "choices": [
+          "legitimate",
+          "generous",
+          "tentative",
+          "sincere"
+        ]
+      }
+    ],
+    "compare": [
+      "legitimate"
+    ]
+  },
+  {
+    "term": "legitimate",
+    "ipa": "ləˈdʒɪtəmət",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Allowed by law, or fair and reasonable.",
+        "line": "Is this a | business, or is it a scam?",
+        "hint": "It is the opposite of a scam.",
+        "example": "You have a legitimate reason to complain.",
+        "choices": [
+          "fraudulent",
+          "dreary",
+          "runaway",
+          "insolent"
+        ]
+      }
+    ],
+    "compare": [
+      "fraudulent"
+    ]
+  },
+  {
+    "term": "standstill",
+    "ipa": "ˈstændˌstɪl",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A situation in which all movement or activity has stopped.",
+        "line": "By this time the whole church was red-faced and suffocating with suppressed laughter, and the sermon had come to a dead |.",
+        "hint": "The sermon stopped completely.",
+        "example": "Heavy snow brought traffic to a standstill.",
+        "choices": [
+          "headway",
+          "runaway",
+          "seam",
+          "disclosure"
+        ],
+        "ref": {
+          "author": "Mark Twain",
+          "title": "The Adventures of Tom Sawyer",
+          "place": "Chapter 5",
+          "url": "https://www.gutenberg.org/cache/epub/74/pg74-images.html#:~:text=By%20this%20time%20the%20whole%20church%20was%20red%2Dfaced"
+        }
+      }
+    ]
+  },
+  {
+    "term": "phase out",
+    "ipa": "ˌfeɪz ˈaʊt",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To stop using something gradually, in stages.",
+        "line": "The government plans to | gasoline cars by 2040.",
+        "hint": "It will happen step by step.",
+        "example": "The old coins were phased out over two years.",
+        "choices": [
+          "strike up",
+          "keep up",
+          "top off",
+          "cordon off"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "offload",
+    "ipa": "ˈɔːfˌloʊd",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To get rid of something you do not want by giving or selling it to someone else.",
+        "line": "He tried to | his old car on his cousin.",
+        "hint": "He did not want the car anymore.",
+        "example": "Don't offload all your work onto me.",
+        "choices": [
+          "retain",
+          "exert",
+          "convene",
+          "benchmark"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "brick",
+    "ipa": "brɪk",
+    "level": "A2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A hard block of baked clay used for building.",
+        "line": "I am putting my little | into the happiness of all and so my heart is at peace.",
+        "hint": "Happiness is described as a building.",
+        "example": "The little house was built of red brick.",
+        "choices": [
+          "custard",
+          "scent",
+          "orchard",
+          "kernel"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "Crime and Punishment",
+          "place": "Part 3, chapter 6 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html#:~:text=I%20am%20putting%20my%20little%20brick%20into%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "orchard",
+    "ipa": "ˈɔːrtʃɚd",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A piece of land where fruit trees are grown.",
+        "line": "Broad bars of golden light from the lower windows stretched across the | and the moor.",
+        "hint": "Fruit trees grow there.",
+        "example": "We picked apples in my grandfather's orchard.",
+        "choices": [
+          "hut",
+          "café",
+          "shrine",
+          "campus"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 14",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=Broad%20bars%20of%20golden%20light%20from%20the%20lower"
+        }
+      }
+    ]
+  },
+  {
+    "term": "genuine",
+    "ipa": "ˈdʒenjəwən",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Real and exactly what it appears to be; honest.",
+        "line": "My wife and I have the greatest respect for literature, in my wife it’s a | passion!",
+        "hint": "Her love of books is real.",
+        "example": "An expert confirmed that the painting is genuine and not a copy.",
+        "choices": [
+          "fraudulent",
+          "inflated",
+          "tentative",
+          "contrived"
+        ],
+        "ref": {
+          "author": "Fyodor Dostoevsky",
+          "title": "Crime and Punishment",
+          "place": "Part 6, chapter 8 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/2554/pg2554-images.html#:~:text=My%20wife%20and%20I%20have%20the%20greatest%20respect"
+        }
+      }
+    ]
+  },
+  {
+    "term": "ape",
+    "ipa": "eɪp",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To copy someone's behavior or style, often badly.",
+        "line": "… one is gold put to the use of paving-stones, and the other is tin polished to | a service of silver.",
+        "hint": "The cheap metal copies the expensive one.",
+        "example": "Teenagers often ape the way their favorite singers dress.",
+        "choices": [
+          "exert",
+          "mutter",
+          "audit",
+          "convene"
+        ],
+        "ref": {
+          "author": "Emily Brontë",
+          "title": "Wuthering Heights",
+          "place": "Chapter 21",
+          "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html#:~:text=one%20is%20gold%20put%20to%20the%20use%20of"
+        }
+      }
+    ]
+  },
+  {
+    "term": "amendment",
+    "ipa": "əˈmendmənt",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A change made to a law or document.",
+        "line": "The First | to the U.S. Constitution protects freedom of speech.",
+        "hint": "It is a change to a legal text.",
+        "example": "The committee accepted two amendments to the plan.",
+        "choices": [
+          "disbursement",
+          "assurance",
+          "restraint",
+          "manuscript"
+        ]
+      }
+    ],
+    "compare": [
+      "amend"
+    ]
+  },
+  {
+    "term": "disbursement",
+    "ipa": "dɪsˈbɝːsmənt",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The payment of money from a fund.",
+        "line": "Students receive the loan in two parts, and the first | arrives in September.",
+        "hint": "Money is paid out.",
+        "example": "The charity checks every disbursement carefully.",
+        "choices": [
+          "receipt",
+          "deficit",
+          "amendment",
+          "index"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "naughty",
+    "ipa": "ˈnɔːti",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Behaving badly; used especially about children.",
+        "line": "Come inside at once, you | children; I am sure your feet are damp.",
+        "hint": "The children have not been good.",
+        "example": "The naughty boy drew on the wall with his mother's lipstick.",
+        "choices": [
+          "generous",
+          "sincere",
+          "sworn",
+          "novice"
+        ],
+        "ref": {
+          "author": "J. M. Barrie",
+          "title": "Peter Pan",
+          "place": "Chapter 6",
+          "url": "https://www.gutenberg.org/cache/epub/16/pg16-images.html#:~:text=Come%20inside%20at%20once%2C%20you%20naughty%20children%3B%20I"
+        }
+      }
+    ]
+  },
+  {
+    "term": "bundle",
+    "ipa": "ˈbʌndəl",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To tie, wrap or sell things together.",
+        "line": "Phone companies | calls, texts and data into one monthly price.",
+        "hint": "Several things are sold as one.",
+        "example": "She bundled the old newspapers with string.",
+        "choices": [
+          "retain",
+          "audit",
+          "offload",
+          "linger"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "nepotism",
+    "ipa": "ˈnepəˌtɪzəm",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Giving jobs or advantages to your own relatives.",
+        "line": "When the director hired his three nephews, the staff complained of |.",
+        "hint": "The jobs went to family members.",
+        "example": "The law bans nepotism in public offices.",
+        "choices": [
+          "ingratitude",
+          "pantheism",
+          "frankness",
+          "meritocracy"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "seam",
+    "ipa": "siːm",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The line where two pieces of cloth are sewn together.",
+        "line": "His trousers split along the | when he sat down.",
+        "hint": "It is a line of stitches.",
+        "example": "She checked every seam of the dress.",
+        "choices": [
+          "wrinkle",
+          "index",
+          "standstill",
+          "kernel"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "wrinkle",
+    "ipa": "ˈrɪŋkəl",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A line in the skin or a small fold in cloth.",
+        "line": "His lips are firmly closed, his eyes glitter, and a | comes and goes on his pale forehead.",
+        "hint": "It is a line in the skin.",
+        "example": "She smiled, and a tiny wrinkle appeared at the corner of each eye.",
+        "choices": [
+          "seam",
+          "scent",
+          "brick",
+          "lesion"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 15, chapter 1 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=His%20lips%20are%20firmly%20closed%2C%20his%20eyes%20glitter"
+        }
+      }
+    ]
+  },
+  {
+    "term": "develop",
+    "ipa": "dɪˈveləp",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To grow or change into something bigger, better or more advanced.",
+        "line": "My duty will be to | these germs: surely I shall find some happiness in discharging that office.",
+        "hint": "Jane the teacher wants her pupils' small talents to grow.",
+        "example": "Children develop language skills very quickly between two and five.",
+        "choices": [
+          "offload",
+          "mutter",
+          "frown",
+          "retain"
+        ],
+        "ref": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre",
+          "place": "Chapter 31",
+          "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html#:~:text=My%20duty%20will%20be%20to%20develop%20these%20germs"
+        }
+      }
+    ]
+  },
+  {
+    "term": "assurance",
+    "ipa": "əˈʃʊrəns",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A promise that something will definitely happen or is true.",
+        "line": "He gave me his | that the work would be finished by Friday.",
+        "hint": "It is a kind of promise.",
+        "example": "Despite all the assurances, the bus was late again.",
+        "choices": [
+          "receipt",
+          "laughter",
+          "deficit",
+          "ingenuity"
+        ]
+      }
+    ],
+    "compare": [
+      "reassurance"
+    ]
+  },
+  {
+    "term": "lesion",
+    "ipa": "ˈliːʒən",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An area of damaged tissue in or on the body.",
+        "line": "The scan showed a small | on the patient's liver.",
+        "hint": "Doctors use this word for damaged tissue.",
+        "example": "The skin lesion healed within a month.",
+        "choices": [
+          "seam",
+          "custard",
+          "manuscript",
+          "index"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "inflated",
+    "ipa": "ɪnˈfleɪtɪd",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Higher or greater than is reasonable.",
+        "line": "Tourists near the station pay | prices for a bottle of water.",
+        "hint": "The water costs too much.",
+        "example": "He has an inflated opinion of himself.",
+        "choices": [
+          "genuine",
+          "tentative",
+          "frank",
+          "robust"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ill-posed",
+    "ipa": "ˌɪl ˈpoʊzd",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "In mathematics and science: not having a unique, stable solution, or badly stated.",
+        "line": "“How long is a piece of string?” is an | question.",
+        "hint": "The question cannot be answered as it is stated.",
+        "example": "Recovering a sharp image from a blurred one is an ill-posed problem.",
+        "choices": [
+          "osculating",
+          "standalone",
+          "sworn",
+          "able-bodied"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "confounding",
+    "ipa": "kənˈfaʊndɪŋ",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "In statistics: affecting both things you are comparing and so hiding the real cause.",
+        "line": "Age is a | factor here: older people both take more medicine and fall ill more often.",
+        "hint": "This factor makes it hard to see the true cause.",
+        "example": "The study controlled for confounding variables such as income.",
+        "choices": [
+          "composite",
+          "runaway",
+          "osculating",
+          "sworn"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "headway",
+    "ipa": "ˈheˌdweɪ",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Progress, especially when it is slow or difficult.",
+        "line": "He was trying his hand at a ship under full sail, but he didn’t make much |, I thought.",
+        "hint": "His picture was not progressing well.",
+        "example": "After weeks of trying, the team is finally making headway with the bug.",
+        "choices": [
+          "restraint",
+          "disclosure",
+          "excess",
+          "standstill"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=He%20was%20trying%20his%20hand%20at%20a%20ship"
+        }
+      }
+    ]
+  },
+  {
+    "term": "tentative",
+    "ipa": "ˈtentətɪv",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not certain or final; done without confidence.",
+        "line": "We improve them gradually, because our ideals are vague and |, and our knowledge is very limited …",
+        "hint": "Our ideas are not yet certain.",
+        "example": "We have a tentative date for the wedding, but it may change.",
+        "choices": [
+          "sworn",
+          "paramount",
+          "composite",
+          "inflated"
+        ],
+        "ref": {
+          "author": "H. G. Wells",
+          "title": "The Time Machine",
+          "place": "Chapter 6",
+          "url": "https://www.gutenberg.org/cache/epub/35/pg35-images.html#:~:text=We%20improve%20them%20gradually%2C%20because%20our%20ideals%20are"
+        }
+      }
+    ]
+  },
+  {
+    "term": "dace",
+    "ipa": "deɪs",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small freshwater fish related to the carp.",
+        "line": "If the young | be a bait for the old pike, I see no reason in the law of nature but I may snap at him.",
+        "hint": "A big fish, the pike, eats this small one.",
+        "example": "He dipped his net into the stream and caught a tiny silver dace.",
+        "choices": [
+          "lesion",
+          "custard",
+          "orchard",
+          "novice"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "Henry IV, Part 2",
+          "place": "Act 3, scene 2 · Falstaff",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=If%20the%20young%20dace%20be%20a%20bait%20for"
+        }
+      }
+    ]
+  },
+  {
+    "term": "broadcast",
+    "ipa": "ˈbrɔːdˌkæst",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To send out a program on television, radio or the internet.",
+        "line": "The BBC will | the match live tonight.",
+        "hint": "TV and radio stations do this.",
+        "example": "The interview was broadcast in forty countries.",
+        "choices": [
+          "audit",
+          "convene",
+          "retain",
+          "ape"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "intelligibility",
+    "ipa": "ɪnˌtelɪdʒəˈbɪləti",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The quality of being clear enough to understand.",
+        "line": "Noise in the hall reduced the | of her speech.",
+        "hint": "People could not understand every word.",
+        "example": "In pronunciation, intelligibility matters more than accent.",
+        "choices": [
+          "ingratitude",
+          "nepotism",
+          "splendor",
+          "appetite"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "think of",
+    "ipa": "ˈθɪŋk əv",
+    "level": "A2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To bring an idea, name or suggestion into your mind.",
+        "line": "I have been too busy to | food, and I am likely to be busier still this evening.",
+        "hint": "Food has not come into Holmes's mind.",
+        "example": "Can you think of a good name for the cat?",
+        "choices": [
+          "get used to",
+          "strike up",
+          "top off",
+          "hold back"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "A Scandal in Bohemia",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=I%20have%20been%20too%20busy%20to%20think%20of"
+        }
+      }
+    ]
+  },
+  {
+    "term": "restraint",
+    "ipa": "rɪˈstreɪnt",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Calm, controlled behavior, or something that limits an action.",
+        "line": "All the time of the burial he was, I could see, putting some terrible | on himself.",
+        "hint": "He was controlling his feelings with great effort.",
+        "example": "Although he was furious, he showed great restraint and said nothing.",
+        "choices": [
+          "excess",
+          "ingratitude",
+          "laughter",
+          "appetite"
+        ],
+        "ref": {
+          "author": "Bram Stoker",
+          "title": "Dracula",
+          "place": "Chapter 13",
+          "url": "https://www.gutenberg.org/cache/epub/345/pg345-images.html#:~:text=All%20the%20time%20of%20the%20burial%20he%20was"
+        }
+      }
+    ],
+    "compare": [
+      "restrain"
+    ]
+  },
+  {
+    "term": "excess",
+    "ipa": "ɪkˈses",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "More of something than is needed or allowed.",
+        "line": "O love, be moderate; allay thy ecstasy,\nIn measure rain thy joy; scant this |!",
+        "hint": "Portia feels too much joy at once.",
+        "example": "Drain off the excess and keep only two spoons of oil.",
+        "choices": [
+          "deficit",
+          "restraint",
+          "headway",
+          "index"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "The Merchant of Venice",
+          "place": "Act 3, scene 2 · Portia",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=O%20love%2C%20be%20moderate%3B%20allay%20thy%20ecstasy"
+        }
+      }
+    ]
+  },
+  {
+    "term": "ingenuity",
+    "ipa": "ˌɪndʒəˈnuːəti",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Skill at inventing things or solving problems in clever ways.",
+        "line": "And now the tiresome chirping of a cricket that no human | could locate, began.",
+        "hint": "Even clever people could not find the cricket.",
+        "example": "With great ingenuity, the boy built a radio from kitchen waste.",
+        "choices": [
+          "ingratitude",
+          "frankness",
+          "nepotism",
+          "laughter"
+        ],
+        "ref": {
+          "author": "Mark Twain",
+          "title": "The Adventures of Tom Sawyer",
+          "place": "Chapter 9",
+          "url": "https://www.gutenberg.org/cache/epub/74/pg74-images.html#:~:text=And%20now%20the%20tiresome%20chirping%20of%20a%20cricket"
+        }
+      }
+    ]
+  },
+  {
+    "term": "exert",
+    "ipa": "ɪɡˈzɝːt",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To use power, influence or effort.",
+        "line": "I am no bird; and no net ensnares me; I am a free human being with an independent will, which I now | to leave you.",
+        "hint": "Jane uses the power of her will.",
+        "example": "Parents exert a strong influence on their children.",
+        "choices": [
+          "bundle",
+          "convene",
+          "offload",
+          "mutter"
+        ],
+        "ref": {
+          "author": "Charlotte Brontë",
+          "title": "Jane Eyre",
+          "place": "Chapter 23",
+          "url": "https://www.gutenberg.org/cache/epub/1260/pg1260-images.html#:~:text=I%20am%20no%20bird%3B%20and%20no%20net%20ensnares"
+        }
+      }
+    ]
+  },
+  {
+    "term": "level",
+    "ipa": "ˈlevəl",
+    "level": "A2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The height, amount or standard of something.",
+        "line": "Her English is already at an advanced |.",
+        "hint": "A1, B2 and C1 are examples.",
+        "example": "The water level rose after the storm.",
+        "choices": [
+          "receipt",
+          "wrinkle",
+          "brick",
+          "moment"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "robust",
+    "ipa": "roʊˈbʌst",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Strong and unlikely to break or fail.",
+        "line": "I had pictured him as a more | and ruffianly person.",
+        "hint": "Watson expected a stronger man.",
+        "example": "The phone is robust enough to survive a fall from a roof.",
+        "choices": [
+          "tentative",
+          "dreary",
+          "sheepish",
+          "daft"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 13",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=I%20had%20pictured%20him%20as%20a%20more%20robust"
+        }
+      }
+    ]
+  },
+  {
+    "term": "retain",
+    "ipa": "rɪˈteɪn",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To keep something.",
+        "line": "… like the great whale, |, O man! in all seasons a temperature of thine own.",
+        "hint": "The whale keeps its own warmth.",
+        "example": "Metal loses heat quickly, but clay pots retain it for hours.",
+        "choices": [
+          "offload",
+          "exude",
+          "phase out",
+          "audit"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 68",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=like%20the%20great%20whale%2C%20retain%2C%20O%20man%21%20in"
+        }
+      }
+    ]
+  },
+  {
+    "term": "leverage",
+    "ipa": "ˈlevɚɪdʒ",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To use something you already have to gain an advantage.",
+        "line": "Small firms can | social media to reach customers cheaply.",
+        "hint": "It is a business word for “use well”.",
+        "example": "She leveraged her contacts to find a job.",
+        "choices": [
+          "mutter",
+          "audit",
+          "convene",
+          "linger"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hence",
+    "ipa": "hens",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "For this reason; therefore.",
+        "line": "All the miasms of the cesspool are mingled with the breath of the city; | this bad breath.",
+        "hint": "The first part is the reason for the second.",
+        "example": "The road is closed; hence the long delay.",
+        "choices": [
+          "despite",
+          "utterly",
+          "so far",
+          "faithfully"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 2 (The Intestine of the Leviathan), chapter 6 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=All%20the%20miasms%20of%20the%20cesspool%20are%20mingled"
+        }
+      }
+    ]
+  },
+  {
+    "term": "composite",
+    "ipa": "kəmˈpɑːzɪt",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Something made of several different parts or materials.",
+        "line": "Carbon fiber is a | of carbon threads and plastic.",
+        "hint": "It is made from more than one material.",
+        "example": "The character is a composite of three real people.",
+        "choices": [
+          "genre",
+          "seam",
+          "receipt",
+          "novice"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "deficit",
+    "ipa": "ˈdefəsət",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The amount by which something, especially money, is too small.",
+        "line": "The government spent more than it earned and ended the year with a budget |.",
+        "hint": "It is the opposite of a surplus.",
+        "example": "The team overcame a two-goal deficit.",
+        "choices": [
+          "surplus",
+          "excess",
+          "receipt",
+          "appetite"
+        ]
+      }
+    ],
+    "compare": [
+      "surplus"
+    ]
+  },
+  {
+    "term": "intriguing",
+    "ipa": "ɪnˈtriːɡɪŋ",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very interesting because it is unusual or mysterious.",
+        "line": "To a certain temperament the situation might have seemed | …",
+        "hint": "Some people would have been curious about it.",
+        "example": "The book opens with an intriguing question: who sent the letter?",
+        "choices": [
+          "insolent",
+          "exhausted",
+          "inflated",
+          "ample"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 1",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=To%20a%20certain%20temperament%20the%20situation%20might%20have"
+        }
+      }
+    ],
+    "compare": [
+      "intrigued"
+    ]
+  },
+  {
+    "term": "qualitatively",
+    "ipa": "ˈkwɑːləteɪtɪvli",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a way that concerns what something is like, not how much of it there is.",
+        "line": "The graph has no numbers, so we can describe the trend only |.",
+        "hint": "Descriptions are used instead of numbers.",
+        "example": "The two results are qualitatively similar.",
+        "choices": [
+          "sheepishly",
+          "faithfully",
+          "utterly",
+          "inadvertently"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ontological",
+    "ipa": "ˌɑːntəˈlɑːdʒɪkəl",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "In philosophy: concerned with what exists and the nature of being.",
+        "line": "Whether numbers really exist is an | question.",
+        "hint": "The question is about existence.",
+        "example": "The argument rests on an ontological claim about the mind.",
+        "choices": [
+          "osculating",
+          "ocular",
+          "intrusive",
+          "insolent"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "totalitarian",
+    "ipa": "toʊˌtæləˈteriən",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Describing a state that controls every part of people's lives, public and private.",
+        "line": "In Orwell's “1984”, a | state watches people even in their homes.",
+        "hint": "This state wants to control even private thoughts.",
+        "example": "They fled from a totalitarian regime.",
+        "choices": [
+          "legitimate",
+          "generous",
+          "frank",
+          "outspoken"
+        ]
+      }
+    ],
+    "compare": [
+      "authoritarian"
+    ]
+  },
+  {
+    "term": "authoritarian",
+    "ipa": "əˌθɔːrəˈteriən",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Demanding obedience and allowing little freedom.",
+        "line": "His | father never let anyone question a decision.",
+        "hint": "He expects people to obey.",
+        "example": "An authoritarian government may ban protests but ignore private life.",
+        "choices": [
+          "generous",
+          "tentative",
+          "daft",
+          "sheepish"
+        ]
+      }
+    ],
+    "compare": [
+      "totalitarian"
+    ]
+  },
+  {
+    "term": "pathetic",
+    "ipa": "pəˈθetɪk",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Making you feel pity, or so weak and bad that it annoys you.",
+        "line": "Her death has all the | uselessness of martyrdom, all its wasted beauty.",
+        "hint": "The death makes people feel pity.",
+        "example": "“The dog ate my homework” is a pathetic excuse.",
+        "choices": [
+          "paramount",
+          "robust",
+          "legitimate",
+          "splendid"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 9",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=Her%20death%20has%20all%20the%20pathetic%20uselessness%20of"
+        }
+      }
+    ]
+  },
+  {
+    "term": "top off",
+    "ipa": "ˌtɑːp ˈɔːf",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To fill something completely, or to finish something in a good way.",
+        "line": "Let me | your glass before the toast.",
+        "hint": "The glass is not quite full.",
+        "example": "They topped off the evening with ice cream.",
+        "choices": [
+          "knock off",
+          "cordon off",
+          "phase out",
+          "strike up"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "so far",
+    "ipa": "ˌsoʊ ˈfɑːr",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Until now.",
+        "line": "I have read fifty pages |, and I love it.",
+        "hint": "The reading is not finished yet.",
+        "example": "So far, nobody has complained.",
+        "choices": [
+          "all the way",
+          "ought to",
+          "right away",
+          "for the sake of"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "convene",
+    "ipa": "kənˈviːn",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To bring people together for a formal meeting.",
+        "line": "The president will | an emergency meeting of ministers tonight.",
+        "hint": "A meeting will be called.",
+        "example": "The committee convenes once a month.",
+        "choices": [
+          "linger",
+          "exude",
+          "mutter",
+          "offload"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "reassurance",
+    "ipa": "ˌriːəˈʃʊrəns",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Words or actions that make someone feel less worried.",
+        "line": "It was one of those rare smiles with a quality of eternal | in it, that you may come across four or five times in life.",
+        "hint": "Gatsby's smile takes your worries away.",
+        "example": "The nervous patient needed reassurance that the operation was safe.",
+        "choices": [
+          "ingratitude",
+          "excess",
+          "nepotism",
+          "disbursement"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=It%20was%20one%20of%20those%20rare%20smiles%20with"
+        }
+      }
+    ],
+    "compare": [
+      "assurance"
+    ]
+  },
+  {
+    "term": "intrusive",
+    "ipa": "ɪnˈtruːsɪv",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Unwelcome because it affects someone's privacy or attention too much.",
+        "line": "Reporters asked | questions about her marriage.",
+        "hint": "The questions were too private.",
+        "example": "The app is free, but the ads are intrusive.",
+        "choices": [
+          "generous",
+          "sincere",
+          "standalone",
+          "faithful"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "compelled",
+    "ipa": "kəmˈpeld",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Forced to do something, or feeling that you must do it.",
+        "line": "The man who could call a spade a spade should be | to use one.",
+        "hint": "He would have no choice.",
+        "example": "I felt compelled to tell her the truth.",
+        "choices": [
+          "outspoken",
+          "inflated",
+          "sworn",
+          "composite"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 17",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=The%20man%20who%20could%20call%20a%20spade%20a"
+        }
+      }
+    ]
+  },
+  {
+    "term": "keep up",
+    "ipa": "ˌkiːp ˈʌp",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To move or progress at the same speed as someone or something.",
+        "line": "I’m aching all over; anyway I shan’t be able to |.",
+        "hint": "The soldier will fall behind the others.",
+        "example": "Slow down! I can't keep up with you.",
+        "choices": [
+          "finish off",
+          "strike up",
+          "hold back",
+          "phase out"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 15, chapter 8 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=I%E2%80%99m%20aching%20all%20over%3B%20anyway%20I%20shan%E2%80%99t%20be"
+        }
+      }
+    ]
+  },
+  {
+    "term": "linger",
+    "ipa": "ˈlɪŋɡɚ",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To stay somewhere longer than necessary, or to be slow to disappear.",
+        "line": "Catherine shall | no longer to argue with the low ruffian …",
+        "hint": "She has to leave now.",
+        "example": "Guests like to linger over coffee long after dinner is finished.",
+        "choices": [
+          "convene",
+          "audit",
+          "frown",
+          "exert"
+        ],
+        "ref": {
+          "author": "Emily Brontë",
+          "title": "Wuthering Heights",
+          "place": "Chapter 11",
+          "url": "https://www.gutenberg.org/cache/epub/768/pg768-images.html#:~:text=Catherine%20shall%20linger%20no%20longer%20to%20argue%20with"
+        }
+      }
+    ]
+  },
+  {
+    "term": "disclosure",
+    "ipa": "dɪsˈkloʊʒɚ",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The act of making secret information known.",
+        "line": "The | of her private letters caused a scandal.",
+        "hint": "Something secret became public.",
+        "example": "The law requires full disclosure of all risks.",
+        "choices": [
+          "restraint",
+          "standstill",
+          "headway",
+          "receipt"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "voluptuous",
+    "ipa": "vəˈlʌptʃəwəs",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Giving rich pleasure to the senses; also, having a full, attractive figure.",
+        "line": "Rubens is famous for painting | women.",
+        "hint": "Rubens loved full, rounded figures.",
+        "example": "The singer has a deep, voluptuous voice.",
+        "choices": [
+          "dreary",
+          "insolent",
+          "tentative",
+          "composite"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sour",
+    "ipa": "ˈsaʊɚ",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having a sharp taste, like a lemon.",
+        "line": "The lemonade was too |, so I added sugar.",
+        "hint": "Lemons taste like this.",
+        "example": "The milk has gone sour.",
+        "choices": [
+          "generous",
+          "scented",
+          "loose",
+          "coarse"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ingratitude",
+    "ipa": "ɪnˈɡrætɪtuːd",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Not being thankful when someone has helped you.",
+        "line": "Blow, blow, thou winter wind,\nThou art not so unkind\nAs man’s | …",
+        "hint": "People who forget your kindness hurt more than cold wind.",
+        "example": "After all her help, his ingratitude hurt her deeply.",
+        "choices": [
+          "generosity",
+          "frankness",
+          "reassurance",
+          "ingenuity"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "As You Like It",
+          "place": "Act 2, scene 7 · Amiens, singing",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=Blow%2C%20blow%2C%20thou%20winter%20wind"
+        }
+      }
+    ]
+  },
+  {
+    "term": "marine",
+    "ipa": "məˈriːn",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Connected with the sea.",
+        "line": "The little narrow, crooked town of Dover hid itself away from the beach, and ran its head into the chalk cliffs, like a | ostrich.",
+        "hint": "Dickens imagines an ostrich that lives by the sea.",
+        "example": "Whales and other marine animals are harmed by plastic waste.",
+        "choices": [
+          "sworn",
+          "ocular",
+          "intrusive",
+          "composite"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Tale of Two Cities",
+          "place": "Book 1, chapter 4",
+          "url": "https://www.gutenberg.org/cache/epub/98/pg98-images.html#:~:text=The%20little%20narrow%2C%20crooked%20town%20of%20Dover%20hid"
+        }
+      }
+    ]
+  },
+  {
+    "term": "utterly",
+    "ipa": "ˈʌtɚli",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Completely.",
+        "line": "All was vain; and he lost two hours in his attempts, which were at last | useless.",
+        "hint": "They were completely useless.",
+        "example": "I was utterly exhausted after the marathon.",
+        "choices": [
+          "sheepishly",
+          "faithfully",
+          "qualitatively",
+          "tentatively"
+        ],
+        "ref": {
+          "author": "Alexandre Dumas",
+          "title": "The Count of Monte Cristo",
+          "place": "Volume 2, chapter 32",
+          "url": "https://www.gutenberg.org/cache/epub/1184/pg1184-images.html#:~:text=All%20was%20vain%3B%20and%20he%20lost%20two%20hours"
+        }
+      }
+    ]
+  },
+  {
+    "term": "acronym",
+    "ipa": "ˈækrənɪm",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A word made from the first letters of other words.",
+        "line": "NASA is an | for National Aeronautics and Space Administration.",
+        "hint": "NATO and NASA are examples.",
+        "example": "The project needs a catchy acronym.",
+        "choices": [
+          "index",
+          "amendment",
+          "genre",
+          "manuscript"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "calisthenics",
+    "ipa": "ˌkæləsˈθenɪks",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Physical exercises that use your body weight instead of equipment.",
+        "line": "You don't need a gym for |; push-ups and squats are enough.",
+        "hint": "Push-ups and pull-ups belong to it.",
+        "example": "The soldiers did calisthenics at dawn.",
+        "choices": [
+          "laughter",
+          "custard",
+          "pantheism",
+          "disclosure"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "appealing",
+    "ipa": "əˈpiːlɪŋ",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Attractive or interesting.",
+        "line": "A week on a warm beach sounds very | in January.",
+        "hint": "The idea is attractive.",
+        "example": "The city is more appealing in spring.",
+        "choices": [
+          "dreary",
+          "insolent",
+          "sworn",
+          "intrusive"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sworn",
+    "ipa": "swɔːrn",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Made after a formal promise to tell the truth; also, in “sworn enemies”, very determined.",
+        "line": "The two boys were | friends all the week, and embattled enemies on Saturdays.",
+        "hint": "It describes a very strong friendship, as if they had made a promise.",
+        "example": "The witness gave sworn evidence in court.",
+        "choices": [
+          "tentative",
+          "runaway",
+          "sour",
+          "daft"
+        ],
+        "ref": {
+          "author": "Mark Twain",
+          "title": "The Adventures of Tom Sawyer",
+          "place": "Chapter 7",
+          "url": "https://www.gutenberg.org/cache/epub/74/pg74-images.html#:~:text=The%20two%20boys%20were%20sworn%20friends%20all%20the"
+        }
+      }
+    ]
+  },
+  {
+    "term": "daft",
+    "ipa": "dæft",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Informal, mainly British: silly.",
+        "line": "There go two | ones now …",
+        "hint": "The old sailor thinks that they are silly.",
+        "example": "Don't be daft! Of course you're invited.",
+        "choices": [
+          "sworn",
+          "robust",
+          "paramount",
+          "composite"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 125",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=There%20go%20two%20daft%20ones%20now"
+        }
+      }
+    ]
+  },
+  {
+    "term": "get used to",
+    "ipa": "ɡet ˈjuːst tə",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb phrase",
+        "meaning": "To become familiar with something so that it no longer seems strange.",
+        "line": "I s’pose you are goin’ a-whalin’, so you’d better | that sort of thing.",
+        "hint": "It will soon seem normal.",
+        "example": "It took me a month to get used to driving on the left.",
+        "choices": [
+          "think of",
+          "do away with",
+          "strike up",
+          "have to do with"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=I%20s%E2%80%99pose%20you%20are%20goin%E2%80%99%20a%2Dwhalin%E2%80%99%2C%20so%20you%E2%80%99d"
+        }
+      }
+    ]
+  },
+  {
+    "term": "manuscript",
+    "ipa": "ˈmænjəˌskrɪpt",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The original copy of a book before it is printed, or an old handwritten document.",
+        "line": "Holmes stretched out his hand for the | and flattened it upon his knee.",
+        "hint": "It is an old handwritten document.",
+        "example": "She sent the manuscript of her first novel to ten publishers.",
+        "choices": [
+          "receipt",
+          "printout",
+          "acronym",
+          "genre"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 2",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=Holmes%20stretched%20out%20his%20hand%20for%20the%20manuscript"
+        }
+      }
+    ]
+  },
+  {
+    "term": "convolution",
+    "ipa": "ˌkɑːnvəˈluːʃən",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "In mathematics: an operation that combines two functions to produce a third.",
+        "line": "A blurred photo can be described as the | of the sharp image with a blur function.",
+        "hint": "It combines two functions.",
+        "example": "Neural networks use convolution to find edges in images.",
+        "choices": [
+          "confounding",
+          "acronym",
+          "disbursement",
+          "amendment"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "index",
+    "ipa": "ˈɪndeks",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An alphabetical list at the back of a book that shows where topics appear.",
+        "line": "Look up “volcano” in the | to find the right page.",
+        "hint": "You find it at the back of a book.",
+        "example": "The index lists every place mentioned in the text.",
+        "choices": [
+          "manuscript",
+          "receipt",
+          "genre",
+          "orchard"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "receipt",
+    "ipa": "rɪˈsiːt",
+    "level": "A2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A piece of paper that shows you have paid for something.",
+        "line": "Holmes scribbled a | upon a sheet of his note-book and handed it to him.",
+        "hint": "It proves that something was paid or handed over.",
+        "example": "Keep the receipt in case you want to return the shoes.",
+        "choices": [
+          "brick",
+          "genre",
+          "index",
+          "scent"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Adventures of Sherlock Holmes",
+          "place": "A Scandal in Bohemia",
+          "url": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html#:~:text=Holmes%20scribbled%20a%20receipt%20upon%20a%20sheet%20of"
+        }
+      }
+    ]
+  },
+  {
+    "term": "printout",
+    "ipa": "ˈprɪntaʊt",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A paper copy of something from a computer.",
+        "line": "I prefer to read a | because screens tire my eyes.",
+        "hint": "A printer produces it.",
+        "example": "She gave everyone a printout of the schedule.",
+        "choices": [
+          "receipt",
+          "hut",
+          "seam",
+          "broadcast"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "finish off",
+    "ipa": "ˌfɪnɪʃ ˈɔːf",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To complete something, or to eat or drink the last of it.",
+        "line": "I just need an hour to | this report.",
+        "hint": "Only a small part is left to do.",
+        "example": "Who finished off the cake?",
+        "choices": [
+          "strike up",
+          "cordon off",
+          "keep up",
+          "get used to"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "move along",
+    "ipa": "ˌmuːv əˈlɔːŋ",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To leave a place or keep going, often because someone tells you to.",
+        "line": "“|, please,” said the police officer. “There is nothing to see here.”",
+        "hint": "The officer wants people to leave.",
+        "example": "The line moved along slowly.",
+        "choices": [
+          "top off",
+          "phase out",
+          "think of",
+          "strike up"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "à la carte",
+    "ipa": "ˌɑː lə ˈkɑːrt",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "Ordered as separate dishes from a menu, not as a set meal.",
+        "line": "Eating | costs more than the set menu.",
+        "hint": "You choose each dish separately.",
+        "example": "We ordered à la carte so that everyone could choose.",
+        "choices": [
+          "so far",
+          "all the way",
+          "by no means",
+          "as such"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hangover",
+    "ipa": "ˈhæŋˌoʊvɚ",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The sick feeling you have the day after drinking too much alcohol.",
+        "line": "He drank too much at the party and woke up with a terrible |.",
+        "hint": "Too much wine can cause it.",
+        "example": "Water helps to prevent a hangover.",
+        "choices": [
+          "appetite",
+          "wrinkle",
+          "receipt",
+          "scent"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "cough",
+    "ipa": "kɔːf",
+    "level": "A2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To push air out of your throat with a sudden, rough sound.",
+        "line": "The smoke made everyone |.",
+        "hint": "People do this when they have a cold.",
+        "example": "He coughed all night and could not sleep.",
+        "choices": [
+          "frown",
+          "linger",
+          "mutter",
+          "tap"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sore throat",
+    "ipa": "ˌsɔːr ˈθroʊt",
+    "level": "A2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "Pain in the throat, for example when you have a cold.",
+        "line": "I have a |, and it hurts to swallow.",
+        "hint": "Swallowing is painful.",
+        "example": "Tea with honey is good for a sore throat.",
+        "choices": [
+          "hangover",
+          "point of sale",
+          "buddy system",
+          "hut"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "pantheism",
+    "ipa": "ˈpænθiˌɪzəm",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The belief that God is in everything and that God and the universe are the same.",
+        "line": "Spinoza, for whom God and nature were one, is often linked with |.",
+        "hint": "God and nature are seen as one.",
+        "example": "Her poems express a kind of pantheism.",
+        "choices": [
+          "nepotism",
+          "ingratitude",
+          "meritocracy",
+          "calisthenics"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "custard",
+    "ipa": "ˈkʌstɚd",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A sweet yellow sauce or dessert made from milk, eggs and sugar.",
+        "line": "She poured warm | over the apple pie.",
+        "hint": "It is made with eggs and milk.",
+        "example": "The pastry is filled with vanilla custard.",
+        "choices": [
+          "brick",
+          "scent",
+          "barley",
+          "kernel"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "genre",
+    "ipa": "ˈʒɑːnrə",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A type of book, film, music or art.",
+        "line": "Horror is my least favorite film |.",
+        "hint": "Comedy, horror and jazz are examples.",
+        "example": "The novel mixes several genres.",
+        "choices": [
+          "index",
+          "seam",
+          "acronym",
+          "tour"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "point of sale",
+    "ipa": "ˌpɔɪnt əv ˈseɪl",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun phrase",
+        "meaning": "The place where a customer pays for something.",
+        "line": "Shops put chocolate near the |, because people buy it while they wait to pay.",
+        "hint": "Customers pay there.",
+        "example": "The card reader at the point of sale was broken.",
+        "choices": [
+          "sore throat",
+          "man of honor",
+          "buddy system",
+          "standstill"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "welfare",
+    "ipa": "ˈwelˌfer",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The health, comfort and happiness of a person or group; also, government help for poor people.",
+        "line": "The common | was my business; charity, mercy, forbearance, and benevolence, were, all, my business.",
+        "hint": "Marley should have cared about people's well-being.",
+        "example": "A good teacher cares about the welfare of every student.",
+        "choices": [
+          "disclosure",
+          "excess",
+          "receipt",
+          "laughter"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Christmas Carol",
+          "place": "Stave 1",
+          "url": "https://www.gutenberg.org/cache/epub/46/pg46-images.html#:~:text=The%20common%20welfare%20was%20my%20business%3B%20charity%2C%20mercy"
+        }
+      }
+    ]
+  },
+  {
+    "term": "knock off",
+    "ipa": "ˌnɑːk ˈɔːf",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To reduce a price by an amount; also, informally, to stop working.",
+        "line": "If you asked me for another penny, and made it an open question, I’d repent of being so liberal and | half-a-crown.",
+        "hint": "The price would go down.",
+        "example": "If you buy two, I'll knock off ten dollars.",
+        "choices": [
+          "strike up",
+          "finish off",
+          "keep up",
+          "think of"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Christmas Carol",
+          "place": "Stave 4",
+          "url": "https://www.gutenberg.org/cache/epub/46/pg46-images.html#:~:text=If%20you%20asked%20me%20for%20another%20penny%2C%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "airline",
+    "ipa": "ˈerˌlaɪn",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A company that carries people by plane.",
+        "line": "The | lost my suitcase on the flight to Rome.",
+        "hint": "You buy a plane ticket from it.",
+        "example": "Which airline are you flying with? (Some use “Airways” in their name.)",
+        "choices": [
+          "orchard",
+          "campus",
+          "café",
+          "brick"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "woke",
+    "ipa": "woʊk",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Informal: aware of social problems such as racism; now often used critically.",
+        "line": "Some viewers praised the film for being |, while others complained about its politics.",
+        "hint": "It began as slang for being awake to injustice.",
+        "example": "The word “woke” means different things to different people.",
+        "choices": [
+          "sour",
+          "runaway",
+          "marine",
+          "sworn"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sheepishly",
+    "ipa": "ˈʃiːpɪʃli",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In an embarrassed way, because you have done something silly.",
+        "line": "“Well, we’re almost the last tonight,” said one of the men |.",
+        "hint": "He is a little embarrassed.",
+        "example": "He grinned sheepishly when he noticed that his shirt was inside out.",
+        "choices": [
+          "utterly",
+          "qualitatively",
+          "faithfully",
+          "hence"
+        ],
+        "ref": {
+          "author": "F. Scott Fitzgerald",
+          "title": "The Great Gatsby",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html#:~:text=%E2%80%9CWell%2C%20we%E2%80%99re%20almost%20the%20last%20tonight%2C%E2%80%9D%20said%20one"
+        }
+      }
+    ]
+  },
+  {
+    "term": "paramount",
+    "ipa": "ˈperəmaʊnt",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "More important than anything else.",
+        "line": "This was my duty, but there was another still | to that.",
+        "hint": "The other duty was more important.",
+        "example": "In a hospital, the safety of patients is paramount.",
+        "choices": [
+          "tentative",
+          "sour",
+          "daft",
+          "intrusive"
+        ],
+        "ref": {
+          "author": "Mary Shelley",
+          "title": "Frankenstein",
+          "place": "Chapter 24",
+          "url": "https://www.gutenberg.org/cache/epub/84/pg84-images.html#:~:text=This%20was%20my%20duty%2C%20but%20there%20was%20another"
+        }
+      }
+    ]
+  },
+  {
+    "term": "exude",
+    "ipa": "ɪɡˈzuːd",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To show a quality strongly, or to give out liquid or a smell slowly.",
+        "line": "Great leaders | confidence even in a crisis.",
+        "hint": "Everyone can see the quality in them.",
+        "example": "The tree exudes a sticky liquid.",
+        "choices": [
+          "audit",
+          "offload",
+          "convene",
+          "mutter"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "runaway",
+    "ipa": "ˈrʌnəˌweɪ",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Out of control and moving or growing fast.",
+        "line": "A | train rolled down the hill with nobody at the controls.",
+        "hint": "Nobody could stop it.",
+        "example": "The book was a runaway success.",
+        "choices": [
+          "tentative",
+          "sworn",
+          "composite",
+          "marine"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "dreary",
+    "ipa": "ˈdrɪri",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Dull and depressing.",
+        "line": "It was on a | night of November that I beheld the accomplishment of my toils.",
+        "hint": "The night was dark, wet and depressing.",
+        "example": "It was a cold, gray, dreary day, and nobody wanted to go out.",
+        "choices": [
+          "fabulous",
+          "appealing",
+          "sincere",
+          "sworn"
+        ],
+        "ref": {
+          "author": "Mary Shelley",
+          "title": "Frankenstein",
+          "place": "Chapter 5",
+          "url": "https://www.gutenberg.org/cache/epub/84/pg84-images.html#:~:text=It%20was%20on%20a%20dreary%20night%20of%20November"
+        }
+      }
+    ]
+  },
+  {
+    "term": "laughter",
+    "ipa": "ˈlæftɚ",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The act or sound of laughing.",
+        "line": "With mirth and | let old wrinkles come …",
+        "hint": "It comes with mirth, or joy.",
+        "example": "The children's laughter could be heard from the street.",
+        "choices": [
+          "restraint",
+          "appetite",
+          "scent",
+          "frankness"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "The Merchant of Venice",
+          "place": "Act 1, scene 1 · Gratiano",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=With%20mirth%20and%20laughter%20let%20old%20wrinkles%20come"
+        }
+      }
+    ]
+  },
+  {
+    "term": "strike up",
+    "ipa": "ˌstraɪk ˈʌp",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To begin a conversation, friendship or piece of music.",
+        "line": "It is easy to | a conversation with someone who has a dog.",
+        "hint": "It means “begin”.",
+        "example": "They struck up a friendship on the train.",
+        "choices": [
+          "phase out",
+          "finish off",
+          "hold back",
+          "cordon off"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hold back",
+    "ipa": "ˌhoʊld ˈbæk",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To stop yourself from showing or doing something, or to stop something moving forward.",
+        "line": "Ask me what you like, and there is nothing which I shall |.",
+        "hint": "The speaker will tell everything.",
+        "example": "She could not hold back her tears at the airport.",
+        "choices": [
+          "strike up",
+          "top off",
+          "think of",
+          "keep up"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 13",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=Ask%20me%20what%20you%20like%2C%20and%20there%20is"
+        }
+      }
+    ]
+  },
+  {
+    "term": "despite",
+    "ipa": "dɪˈspaɪt",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "preposition",
+        "meaning": "Without being affected by something; even though something exists.",
+        "line": "| this destitution, the soldiers and officers went on living just as usual.",
+        "hint": "Their poverty did not change how they lived.",
+        "example": "She went to work despite her cold.",
+        "choices": [
+          "hence",
+          "so far",
+          "for the sake of",
+          "on behalf of"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "War and Peace",
+          "place": "Book 5, chapter 15 · Translated by Louise and Aylmer Maude",
+          "url": "https://www.gutenberg.org/cache/epub/2600/pg2600-images.html#:~:text=Despite%20this%20destitution%2C%20the%20soldiers%20and%20officers%20went"
+        }
+      }
+    ]
+  },
+  {
+    "term": "daunting",
+    "ipa": "ˈdɔːntɪŋ",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Seeming difficult and making you feel less confident.",
+        "line": "Speaking in front of five hundred people is a | task.",
+        "hint": "Many people would be nervous.",
+        "example": "The exam looked daunting at first.",
+        "choices": [
+          "generous",
+          "sincere",
+          "sour",
+          "sheepish"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "play out",
+    "ipa": "ˌpleɪ ˈaʊt",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To happen or develop in a particular way.",
+        "line": "Nobody knows how the crisis will |.",
+        "hint": "We must wait to see what happens.",
+        "example": "The drama played out in front of the cameras.",
+        "choices": [
+          "strike up",
+          "hold back",
+          "cordon off",
+          "top off"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "frown",
+    "ipa": "fraʊn",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To move your eyebrows together because you are annoyed, worried or thinking.",
+        "line": "I | upon him, yet he loves me still.",
+        "hint": "Hermia shows him an angry face.",
+        "example": "Why do you frown? Is something wrong?",
+        "choices": [
+          "tap",
+          "ape",
+          "linger",
+          "cough"
+        ],
+        "ref": {
+          "author": "William Shakespeare",
+          "title": "A Midsummer Night’s Dream",
+          "place": "Act 1, scene 1 · Hermia",
+          "url": "https://www.gutenberg.org/cache/epub/100/pg100-images.html#:~:text=I%20frown%20upon%20him%2C%20yet%20he%20loves%20me"
+        }
+      }
+    ]
+  },
+  {
+    "term": "frankness",
+    "ipa": "ˈfræŋknəs",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The quality of speaking honestly and directly.",
+        "line": "To put it with brutal |, there never was a cockier boy.",
+        "hint": "The narrator is speaking very honestly.",
+        "example": "I appreciate your frankness; most people would not have told me the truth.",
+        "choices": [
+          "restraint",
+          "ingratitude",
+          "appetite",
+          "nepotism"
+        ],
+        "ref": {
+          "author": "J. M. Barrie",
+          "title": "Peter Pan",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/16/pg16-images.html#:~:text=To%20put%20it%20with%20brutal%20frankness%2C%20there%20never"
+        }
+      }
+    ],
+    "compare": [
+      "outspoken"
+    ]
+  },
+  {
+    "term": "outspoken",
+    "ipa": "ˌaʊtˈspoʊkən",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Saying your opinions openly, even if they upset people.",
+        "line": "I am perfectly honest and |.",
+        "hint": "The speaker does not hide any opinion.",
+        "example": "She is an outspoken critic of the government and says so on television.",
+        "choices": [
+          "sheepish",
+          "tentative",
+          "naive",
+          "inflated"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "David Copperfield",
+          "place": "Chapter 16",
+          "url": "https://www.gutenberg.org/cache/epub/766/pg766-images.html#:~:text=I%20am%20perfectly%20honest%20and%20outspoken"
+        }
+      }
+    ],
+    "compare": [
+      "frankness"
+    ]
+  },
+  {
+    "term": "generous",
+    "ipa": "ˈdʒenɚəs",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Happy to give money, help or time to others.",
+        "line": "You are too | to trifle with me.",
+        "hint": "Darcy believes that Elizabeth is kind.",
+        "example": "It was generous of you to pay for everyone's dinner.",
+        "choices": [
+          "naughty",
+          "insolent",
+          "intrusive",
+          "naive"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 58",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=You%20are%20too%20generous%20to%20trifle%20with%20me"
+        }
+      }
+    ]
+  },
+  {
+    "term": "appetite",
+    "ipa": "ˈæpəˌtaɪt",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The feeling that you want to eat.",
+        "line": "I’d give him a piece of my mind to feast upon, and I hope he’d have a good | for it.",
+        "hint": "You need this before a feast.",
+        "example": "Don't eat sweets now, or you will lose your appetite for dinner.",
+        "choices": [
+          "scent",
+          "laughter",
+          "wrinkle",
+          "welfare"
+        ],
+        "ref": {
+          "author": "Charles Dickens",
+          "title": "A Christmas Carol",
+          "place": "Stave 3",
+          "url": "https://www.gutenberg.org/cache/epub/46/pg46-images.html#:~:text=I%E2%80%99d%20give%20him%20a%20piece%20of%20my%20mind"
+        }
+      }
+    ]
+  },
+  {
+    "term": "fabulous",
+    "ipa": "ˈfæbjələs",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely good.",
+        "line": "You look | in that dress!",
+        "hint": "It is an enthusiastic word of praise.",
+        "example": "We had a fabulous time in Istanbul.",
+        "choices": [
+          "dreary",
+          "pathetic",
+          "sour",
+          "naughty"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "gents",
+    "ipa": "dʒents",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "British, informal: a public toilet for men.",
+        "line": "Excuse me, where is the |?",
+        "hint": "A man might ask this in a British pub.",
+        "example": "The gents is down the stairs, on the left.",
+        "choices": [
+          "novice",
+          "orchard",
+          "hut",
+          "genre"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "faithfully",
+    "ipa": "ˈfeɪθfəli",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a loyal or accurate way.",
+        "line": "The dog waited | at the station every day for its owner.",
+        "hint": "The dog was loyal.",
+        "example": "The film follows the book faithfully.",
+        "choices": [
+          "sheepishly",
+          "utterly",
+          "hence",
+          "qualitatively"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "tap",
+    "ipa": "tæp",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To hit something lightly.",
+        "line": "| the screen twice to open the photo.",
+        "hint": "You use a finger, gently.",
+        "example": "Someone tapped me on the shoulder.",
+        "choices": [
+          "cough",
+          "retain",
+          "frown",
+          "offload"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "splendor",
+    "ipa": "ˈsplendɚ",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Great beauty that impresses you.",
+        "line": "Tom’s days were days of | and exultation to him, but his nights were seasons of horror.",
+        "hint": "His days were glorious, unlike his nights.",
+        "example": "Visitors admire the splendor of the royal palace.",
+        "choices": [
+          "deficit",
+          "restraint",
+          "ingratitude",
+          "standstill"
+        ],
+        "ref": {
+          "author": "Mark Twain",
+          "title": "The Adventures of Tom Sawyer",
+          "place": "Chapter 24",
+          "url": "https://www.gutenberg.org/cache/epub/74/pg74-images.html#:~:text=Tom%E2%80%99s%20days%20were%20days%20of%20splendor%20and%20exultation"
+        }
+      }
+    ]
+  },
+  {
+    "term": "heart",
+    "ipa": "hɑːrt",
+    "level": "A1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The organ that pumps blood; also, the center of your feelings.",
+        "line": "… he found him crying as one whose | will break.",
+        "hint": "People say that this breaks when they are very sad.",
+        "example": "My heart beats fast when I run.",
+        "choices": [
+          "brick",
+          "level",
+          "moment",
+          "hut"
+        ],
+        "ref": {
+          "author": "Oscar Wilde",
+          "title": "The Picture of Dorian Gray",
+          "place": "Chapter 18",
+          "url": "https://www.gutenberg.org/cache/epub/174/pg174-images.html#:~:text=he%20found%20him%20crying%20as%20one%20whose%20heart"
+        }
+      }
+    ]
+  },
+  {
+    "term": "café",
+    "ipa": "kæˈfeɪ",
+    "level": "A1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A place where you can buy drinks and simple meals.",
+        "line": "Let's meet at the | and have a coffee.",
+        "hint": "You can drink coffee there.",
+        "example": "The café on the corner makes good cakes.",
+        "choices": [
+          "hut",
+          "orchard",
+          "airline",
+          "brick"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "moment",
+    "ipa": "ˈmoʊmənt",
+    "level": "A1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A very short time.",
+        "line": "Wait a |, please. I am almost ready.",
+        "hint": "It is only a few seconds.",
+        "example": "This is the best moment of my life.",
+        "choices": [
+          "level",
+          "tour",
+          "heart",
+          "brick"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "mutter",
+    "ipa": "ˈmʌtɚ",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To speak quietly and unclearly, often because you are annoyed.",
+        "line": "And then John would rub his eyes and |, “It is true, we did fly.”",
+        "hint": "John speaks quietly to himself.",
+        "example": "I heard him mutter something rude under his breath.",
+        "choices": [
+          "cough",
+          "broadcast",
+          "tap",
+          "frown"
+        ],
+        "ref": {
+          "author": "J. M. Barrie",
+          "title": "Peter Pan",
+          "place": "Chapter 6",
+          "url": "https://www.gutenberg.org/cache/epub/16/pg16-images.html#:~:text=And%20then%20John%20would%20rub%20his%20eyes%20and"
+        }
+      }
+    ]
+  },
+  {
+    "term": "hut",
+    "ipa": "hʌt",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small, simple building, often made of wood.",
+        "line": "If there was one report there might be others, so I looked round the | in search of them.",
+        "hint": "It is a small, simple shelter on the moor.",
+        "example": "The climbers spent the night in a wooden hut on the mountain.",
+        "choices": [
+          "brick",
+          "orchard",
+          "receipt",
+          "seam"
+        ],
+        "ref": {
+          "author": "Arthur Conan Doyle",
+          "title": "The Hound of the Baskervilles",
+          "place": "Chapter 11",
+          "url": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html#:~:text=If%20there%20was%20one%20report%20there%20might%20be"
+        }
+      }
+    ]
+  },
+  {
+    "term": "sincere",
+    "ipa": "sɪnˈsɪr",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Honest and really meaning what you say.",
+        "line": "However pure and | we may be, we all bear upon our candor the crack of the little, innocent lie.",
+        "hint": "Even honest people tell small lies.",
+        "example": "Please accept my sincere apologies.",
+        "choices": [
+          "naughty",
+          "fraudulent",
+          "runaway",
+          "insolent"
+        ],
+        "ref": {
+          "author": "Victor Hugo",
+          "title": "Les Misérables",
+          "place": "Book 7 (The Champmathieu Affair), chapter 1 · Translated by Isabel F. Hapgood",
+          "url": "https://www.gutenberg.org/cache/epub/135/pg135-images.html#:~:text=However%20pure%20and%20sincere%20we%20may%20be%2C%20we"
+        }
+      }
+    ]
+  },
+  {
+    "term": "insolent",
+    "ipa": "ˈɪnsələnt",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Rude and showing no respect.",
+        "line": "His coming into the country at all is a most | thing, indeed, and I wonder how he could presume to do it.",
+        "hint": "The speaker thinks that he has shown no respect.",
+        "example": "The insolent boy put his feet on the desk and laughed at the teacher.",
+        "choices": [
+          "sincere",
+          "generous",
+          "sheepish",
+          "compelled"
+        ],
+        "ref": {
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "place": "Chapter 18",
+          "url": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html#:~:text=His%20coming%20into%20the%20country%20at%20all%20is"
+        }
+      }
+    ]
+  },
+  {
+    "term": "scent",
+    "ipa": "sent",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A pleasant smell, or the smell an animal leaves behind.",
+        "line": "The | of brilliantine on his whiskers struck him as particularly pleasant in the fresh air.",
+        "hint": "He noticed it with his nose.",
+        "example": "The scent of roses filled the garden.",
+        "choices": [
+          "laughter",
+          "seam",
+          "brick",
+          "wrinkle"
+        ],
+        "ref": {
+          "author": "Leo Tolstoy",
+          "title": "Anna Karenina",
+          "place": "Part 3, chapter 22 · Translated by Constance Garnett",
+          "url": "https://www.gutenberg.org/cache/epub/1399/pg1399-images.html#:~:text=The%20scent%20of%20brilliantine%20on%20his%20whiskers%20struck"
+        }
+      }
+    ]
+  },
+  {
+    "term": "tour",
+    "ipa": "tʊr",
+    "level": "A1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A trip to several places, or a visit around one place.",
+        "line": "We took a two-hour | of the old city with a guide.",
+        "hint": "A guide leads it.",
+        "example": "The band is on tour in Europe.",
+        "choices": [
+          "heart",
+          "receipt",
+          "café",
+          "level"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "reverberate",
+    "ipa": "rɪˈvɝːbəreɪt",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To be repeated as an echo, or to have effects for a long time.",
+        "line": "The drums were so loud that they made the whole hall |.",
+        "hint": "The sound kept echoing.",
+        "example": "His words still reverberate today.",
+        "choices": [
+          "audit",
+          "frown",
+          "linger",
+          "ape"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "perpetuate",
+    "ipa": "pɚˈpetʃəˌweɪt",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make something, usually bad, continue.",
+        "line": "Nations are possessed with an insane ambition to | the memory of themselves by the amount of hammered stone they leave.",
+        "hint": "They want to be remembered forever.",
+        "example": "Films like this perpetuate old stereotypes.",
+        "choices": [
+          "audit",
+          "convene",
+          "phase out",
+          "frown"
+        ],
+        "ref": {
+          "author": "Henry David Thoreau",
+          "title": "Walden",
+          "place": "Economy",
+          "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html#:~:text=Nations%20are%20possessed%20with%20an%20insane%20ambition%20to"
+        }
+      }
+    ]
+  },
+  {
+    "term": "audit",
+    "ipa": "ˈɔːdɪt",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To check a company's financial records officially.",
+        "line": "Every year, an outside firm comes to | the company's accounts.",
+        "hint": "Accountants do this.",
+        "example": "The tax office audited him twice.",
+        "choices": [
+          "exude",
+          "exert",
+          "reverberate",
+          "frown"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "novice",
+    "ipa": "ˈnɑːvɪs",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who is new to an activity.",
+        "line": "I'm a complete | at chess; I only learned the rules yesterday.",
+        "hint": "This person is a beginner.",
+        "example": "The course is suitable for novices.",
+        "choices": [
+          "sage",
+          "index",
+          "genre",
+          "hedonist"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "unsettling",
+    "ipa": "ʌnˈsetlɪŋ",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Making you feel nervous or worried.",
+        "line": "There was something | about the silent, empty house.",
+        "hint": "It made people uneasy.",
+        "example": "The news was deeply unsettling.",
+        "choices": [
+          "generous",
+          "appealing",
+          "fabulous",
+          "sincere"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "osculating",
+    "ipa": "ˈɑːskjəleɪtɪŋ",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "In mathematics: touching a curve so closely that both have the same direction and curvature at that point.",
+        "line": "The | circle is the circle that best fits a curve at one point.",
+        "hint": "The word comes from the Latin for “kiss”.",
+        "example": "The radius of the osculating circle tells you how sharply a road bends.",
+        "choices": [
+          "ill-posed",
+          "confounding",
+          "sworn",
+          "ontological"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "compound",
+    "ipa": "ˈkɑːmpaʊnd",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A substance made of two or more chemical elements.",
+        "line": "Water is a | of hydrogen and oxygen.",
+        "hint": "Salt and water are examples in chemistry.",
+        "example": "Carbon forms more compounds than almost any other element.",
+        "choices": [
+          "kernel",
+          "scent",
+          "seam",
+          "genre"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ought to",
+    "ipa": "ˈɔːt tə",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "modal verb",
+        "meaning": "Used to say what is right or sensible; should.",
+        "line": "Besides, it was getting late, and my decent harpooneer | be home and going bedwards.",
+        "hint": "At this hour, that would be the right thing.",
+        "example": "You ought to see a doctor about that pain.",
+        "choices": [
+          "so far",
+          "get used to",
+          "think of",
+          "hold back"
+        ],
+        "ref": {
+          "author": "Herman Melville",
+          "title": "Moby-Dick",
+          "place": "Chapter 3",
+          "url": "https://www.gutenberg.org/cache/epub/2701/pg2701-images.html#:~:text=Besides%2C%20it%20was%20getting%20late%2C%20and%20my%20decent"
+        }
+      }
+    ]
+  },
+  {
+    "term": "say",
+    "ipa": "seɪ",
+    "level": "A1",
+    "art": "meadow",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To speak words. The words come after it, not the person.",
+        "line": "“Then you should | what you mean,” the March Hare went on.",
+        "hint": "No person comes directly after this verb, so it is not the one that means “inform”.",
+        "example": "Did she say anything about me?",
+        "choices": [
+          "tell",
+          "cough",
+          "tap",
+          "frown"
+        ],
+        "ref": {
+          "author": "Lewis Carroll",
+          "title": "Alice’s Adventures in Wonderland",
+          "place": "Chapter 7",
+          "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html#:~:text=%E2%80%9CThen%20you%20should%20say%20what%20you%20mean%2C%E2%80%9D%20the"
+        }
+      }
+    ],
+    "compare": [
+      "tell"
+    ]
+  },
+  {
+    "term": "tell",
+    "ipa": "tel",
+    "level": "A1",
+    "art": "petersburg",
+    "batch": 3,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To give someone information. A person usually comes right after it.",
+        "line": "“I could | you my adventures—beginning from this morning,” said Alice …",
+        "hint": "Alice wants to give a story to someone, and “you” comes next.",
+        "example": "Please tell me your name.",
+        "choices": [
+          "say",
+          "mutter",
+          "cough",
+          "frown"
+        ],
+        "ref": {
+          "author": "Lewis Carroll",
+          "title": "Alice’s Adventures in Wonderland",
+          "place": "Chapter 10",
+          "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.html#:~:text=%E2%80%9CI%20could%20tell%20you%20my%20adventures%E2%80%94beginning%20from%20this"
+        }
+      }
+    ],
+    "compare": [
+      "say"
     ]
   }
 ]

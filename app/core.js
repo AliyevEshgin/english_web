@@ -30,7 +30,7 @@ const paths={
 const icon=(name,size=19)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${name==='progress'?2.6:1.8}" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`;
 const quotation='<svg class="quote" aria-hidden="true" viewBox="0 0 54 42" fill="currentColor"><path d="M22 1Q5 7 3 21C.8 36 9 41 15 40a10 10 0 1 0-3.6-19.7Q12 11 23.8 5ZM49 1Q32 7 30 21c-2.2 15 6 20 12 19a10 10 0 1 0-3.6-19.7Q39 11 50.8 5Z"/></svg>';
 const emptyState=()=>({v:1,mode:'context',stats:{},custom:[],pins:[],round:null,parked:null,rounds:0,tests:{}});
-let state=emptyState(),tab='practice',filter='all',query='',toastTimer;
+let state=emptyState(),tab='practice',picking=false,filter='all',query='',toastTimer;
 const fresh=()=>({seen:0,correct:0,si:0,success:false,order:0});
 const latestBatch=Math.max(...base.map(w=>w.batch||1));
 // A newly published entry may already exist in someone's personal bank.
@@ -48,10 +48,9 @@ const list=()=>collection(state.custom);
 const byTerm=term=>list().find(w=>w.term===term);
 const stats=term=>Object.hasOwn(state.stats,term)?state.stats[term]:fresh();
 const need=term=>stats(term).seen>0&&!stats(term).success;
-const active=()=>state.round.questions[state.round.i];
+const active=()=>state.round?.questions[state.round.i];
 const sum=(arr,key)=>arr.reduce((acc,x)=>acc+x[key],0);
 const isRight=q=>q.pick===q.term;
-const missed=round=>round.questions.filter(q=>q.pick!==null&&!isRight(q));
 function shuffle(arr){
   const copy=[...arr];
   for(let i=copy.length-1;i>0;i--){
@@ -73,28 +72,64 @@ function message(txt){
   const t=$('#toast'); t.textContent=txt;t.classList.add('show');clearTimeout(toastTimer);
   toastTimer=setTimeout(()=>t.classList.remove('show'),2400);
 }
-function makeQuestion(word,first=false,force){
+function makeQuestion(word){
   const {term,senses}=word, s=stats(term);
-  const si=force ?? ((s.si+(s.success?1:0))%senses.length);
+  const si=(s.si+(s.success?1:0))%senses.length;
   const options=senses[si].choices || shuffle(list().filter(w=>w.term!==term)).map(w=>w.term).slice(0,4);
-  const choices=first ? [options[0],options[1],term,...options.slice(2)] : shuffle([term,...options]);
-  return {term,si,choices,pick:null,hint:false};
+  return {term,si,choices:shuffle([term,...options]),pick:null,hint:false};
 }
-function start(kind='normal',terms){
-  if(kind==='normal')state.parked=null;
-  else if(!state.parked && state.round?.kind==='normal' && active())state.parked=state.round;
-  const first=kind==='normal'&&!Object.keys(state.stats).length&&!state.custom.length;
-  if(!terms){
-    const priority=({term})=>!stats(term).seen?0:need(term)?1:2;
-    const words=first?base:shuffle(list()).sort((a,b)=>priority(a)-priority(b)||stats(a.term).order-stats(b.term).order);
-    terms=words.slice(0,10).map(w=>w.term);
+// Practice has no fixed length. Each category keeps drawing random words.
+const bands={
+  easy:{name:'Easy',levels:['A1','A2','B1'],art:'meadow'},
+  medium:{name:'Medium',levels:['B2'],art:'petersburg'},
+  hard:{name:'Hard',levels:['C1','C2'],art:'observatory'}
+};
+const levels=Object.values(bands).flatMap(b=>b.levels);
+const lists={all:'All words',review:'To review',saved:'Bookmarked',personal:'My words',latest:'Latest additions',pairs:'Word comparisons'};
+const categoryName=key=>bands[key]?.name||lists[key]||(levels.includes(key)?'Level '+key:'Selected words');
+function inCategory(w,key){
+  if(bands[key])return bands[key].levels.includes(w.level);
+  if(levels.includes(key))return w.level===key;
+  return key==='all'||(key==='latest'&&w.batch===latestBatch)||(key==='pairs'&&!!w.compare?.length)||
+    (key==='saved'&&state.pins.includes(w.term))||(key==='review'&&need(w.term))||(key==='personal'&&!!w.mine);
+}
+const wordsIn=(key,terms=[])=>list().filter(w=>key==='selection'?terms.includes(w.term):inCategory(w,key));
+const recentLimit=20;
+// Every word can come up. Missed and new words are more likely, and a word
+// does not return until at least half of a small category has been asked.
+function drawWord({category,terms,questions}){
+  const pool=wordsIn(category,terms);
+  const gap=Math.min(recentLimit,Math.ceil(pool.length/2),pool.length-1);
+  const recent=new Set(gap>0?questions.slice(-gap).map(q=>q.term):[]);
+  const open=pool.filter(w=>!recent.has(w.term));
+  const weight=({term})=>need(term)?3:!stats(term).seen?2:1;
+  let at=Math.random()*open.reduce((n,w)=>n+weight(w),0);
+  return open.find(w=>(at-=weight(w))<0)||open.at(-1);
+}
+function nextQuestion(){
+  const r=state.round,word=drawWord(r);
+  if(word){
+    // Keep only the latest questions, so a long session stays small to save.
+    r.questions=[...r.questions.slice(-recentLimit),makeQuestion(word)];
+    r.i=r.questions.length-1;
+  }else{
+    state.round=null;picking=true;
+    message(r.category==='review'?'No words left to review':'No words left in this category');
   }
-  const questions=terms.map((t,i)=>makeQuestion(byTerm(t),first&&i===0));
-  state.round={questions,i:0,kind};save();
+}
+function start(category,terms){
+  // Choosing the category in progress continues it.
+  if(category==='selection'||state.round?.category!==category){
+    // Copies of Folio from before categories need a kind they recognize.
+    state.round={kind:'normal',category,questions:[],i:0,done:0,right:0,...(terms&&{terms})};
+    picking=false;nextQuestion();
+  }else picking=false;
+  save();
 }
 function answer(n){
-  const q=active();if(!q||q.pick!==null)return;
+  const q=active(),r=state.round;if(!q||q.pick!==null)return;
   q.pick=n<0?'':q.choices[n];
+  r.done++;r.right+=Number(isRight(q));
   const old=stats(q.term);
   state.stats[q.term]={seen:old.seen+1,correct:old.correct+Number(isRight(q)),si:q.si,success:isRight(q),order:sum(Object.values(state.stats),'seen')+1};
   save();render(false);$('.report').focus({preventScroll:true});
@@ -103,13 +138,12 @@ function answer(n){
 function advance(){
   const r=state.round;
   if(!active()||active().pick===null)return;
-  r.i++;if(!active())state.rounds++;
-  save();render();
+  nextQuestion();save();render();
 }
 function render(top=true){
   $('nav').innerHTML=[['practice','Practice'],['tests','Tests'],['bank','Word bank'],['progress','Progress']].map(([key,label])=>
     `<button data-go="${key}" ${key===tab?'aria-current="page"':''}>${icon(key,18)}${label}</button>`).join('');
-  const p=tab==='practice',live=p&&active();
+  const p=tab==='practice',live=p&&!picking&&active();
   main.innerHTML=(p?practice():tab==='tests'?testsView():tab==='bank'?bank():progress())+
     `<div class="bottom">${live?`<button class="help" data-do="keys">${icon('keyboard',18)} ${live.pick===null?'Press A–E to answer':'Press Enter to continue'}</button>`:''}
     ${accountButton()}<button class="about" data-do="about">${icon('info',16)} About Folio</button></div>`;
