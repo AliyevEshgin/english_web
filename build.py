@@ -45,6 +45,10 @@ def make(public):
     terms=[w['term'].lower() for w in bank]
     assert len(terms)==len(set(terms)), 'A term appears twice in the word lists'
     tests=load('data/original.json')['tests']
+    talks=load('data/replies.json')
+    assert len(talks)==len({t['id'] for t in talks})
+    for t in talks:
+        assert set(t)=={'id','group','who','place','tone','question','replies'} and len(t['replies'])==2 and all(r.strip() for r in t['replies'])
     links=load('data/links.json') if public else []
     for link in links:
         assert set(link)=={'id','url','topic','title'}
@@ -76,8 +80,8 @@ def make(public):
         for s in w['senses']:
             for line in [s]+s.get('extra',[]):
                 assert line['line'].count('|')==1 and line['hint'] and len(set([w['term']]+line.get('choices',s['choices'])))==5, w['term']
-    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\n'
-    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','quiz','library','test-runner','merge','account','questions','events'])
+    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst talks='+js(talks)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\n'
+    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','replies','quiz','library','test-runner','merge','account','questions','events'])
     css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests'])
     page=read('app/page.html').replace('/*style*/',css).replace('/*app*/',app)
     page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt'),read('assets/cmudict.txt')]))

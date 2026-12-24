@@ -16,6 +16,7 @@ Use the letter keys for the choices shown, or number keys 1–9 and 0 for the te
 | Vocabulary list, definitions, examples and passages | [data/words.json](data/words.json) |
 | Phrasal verbs, in the same format | [data/phrasal-verbs.json](data/phrasal-verbs.json) |
 | American pronunciations for about 85,000 words | [data/pronunciations.txt](data/pronunciations.txt) |
+| Everyday questions for quick replies, each with two possible replies | [data/replies.json](data/replies.json) |
 | Original grammar and vocabulary tests | [data/original.json](data/original.json) |
 | Extra public examples | [data/original-lines.json](data/original-lines.json) |
 | Public directory of links to the publisher | [data/links.json](data/links.json) |
@@ -35,9 +36,17 @@ The local file and the website have separate storage. Each visitor starts with t
 
 **Progress → Over time** graphs the questions you have answered and your accuracy from your first visit until now. It counts practice and the test library, including skips. Accuracy covers the latest 20 answers at each moment, so 20 correct in a row reaches 100%. The question count has a normal and a logarithmic scale. Change `accuracyWindow` in `app/history.js` to use another number. Answers from before the graph was added have no saved times and are left out.
 
+## Quick replies
+
+**Practice → Quick replies** gives 40 everyday questions from drivers, professors, doctors, friends and others. You answer in one natural sentence. Folio checks the length and a few common slips, shows two other good replies, and keeps yours under **Progress**. It does not mark a reply right or wrong, because many different replies can be good, so replies are not part of your accuracy.
+
+**Score it with Claude** appears in `Folio.html` and on the website when you are logged in. It opens the owner's private Claude page, which only the owner can open, on the same question and copies the reply. The website holds no Claude API key. Never add one, because anyone could copy it from the page.
+
+Questions are in `data/replies.json`. Add new ones at the end with the next `id`, and keep existing ids, because saved replies refer to them.
+
 ## Login and saved progress
 
-Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers and scores. It holds the imported questions only if you copy them there yourself, as described below.
+Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers, replies and scores. It holds the imported questions only if you copy them there yourself, as described below.
 
 The login uses a free Firebase project. To set it up:
 

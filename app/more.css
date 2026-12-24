@@ -313,3 +313,22 @@ pre{white-space:pre-wrap;font:13px/1.5 var(--sans)}
 .dayTable thead th{color:var(--muted);font-weight:580}
 .dayTable tbody tr{border-top:1px solid var(--line)}
 @media(max-width:800px){.history{padding:20px 16px 12px}}
+
+/* Quick replies */
+.talkNote{margin:-8px 0 16px}
+#replyForm textarea{font:440 21px/1.45 var(--serif);padding:14px 16px;border-radius:13px}
+.replyCount{margin-top:8px}
+#replyForm .choiceActions{margin-top:12px}
+.talkTip{margin-top:16px}
+.talkReport{width:100%}
+.talkReport .meaning{font-family:var(--serif);font-size:24px;line-height:1.35}
+.checks{list-style:none;padding:0;display:grid;gap:7px;font-size:15px}
+.checks li{display:flex;gap:9px;align-items:flex-start;color:var(--green)}
+.checks li.bad{color:var(--rust)}
+.checks svg{margin-top:3px}
+.talkReport .note p{margin-top:9px;color:var(--dark)}
+.scoreLink{margin-top:18px}
+.scoreLink a{font-size:15px;font-weight:600}
+.replyRow{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:16px 14px 16px 22px;overflow-wrap:anywhere}
+.replyRow+.replyRow,.moreReplies{border-top:1px solid var(--line)}
+.moreReplies summary{cursor:pointer;color:var(--green);font-size:15px;font-weight:580;padding:15px 22px}

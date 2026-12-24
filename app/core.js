@@ -30,7 +30,7 @@ const paths={
 };
 const icon=(name,size=19)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${name==='progress'?2.6:1.8}" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`;
 const quotation='<svg class="quote" aria-hidden="true" viewBox="0 0 54 42" fill="currentColor"><path d="M22 1Q5 7 3 21C.8 36 9 41 15 40a10 10 0 1 0-3.6-19.7Q12 11 23.8 5ZM49 1Q32 7 30 21c-2.2 15 6 20 12 19a10 10 0 1 0-3.6-19.7Q39 11 50.8 5Z"/></svg>';
-const emptyState=()=>({v:1,mode:'context',stats:{},custom:[],pins:[],round:null,parked:null,rounds:0,tests:{}});
+const emptyState=()=>({v:1,mode:'context',stats:{},custom:[],pins:[],round:null,parked:null,rounds:0,tests:{},replies:{}});
 let state=emptyState(),tab='practice',picking=false,filter='all',query='',toastTimer;
 const fresh=()=>({seen:0,correct:0,si:0,success:false,order:0});
 const latestBatch=Math.max(...base.map(w=>w.batch||1));
@@ -142,6 +142,7 @@ function start(category,terms){
     state.round={kind:'normal',category,questions:[],i:0,done:0,right:0,...(terms&&{terms})};
     picking=false;nextQuestion();
   }else picking=false;
+  talk=null;
   save();
 }
 function answer(n){
