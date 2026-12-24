@@ -46,7 +46,7 @@ function testsView(){
       <h1>Test library</h1><p>${description}</p>
       <div class="modes sections">${mineItems.length?sectionButton('mine','My notes'):''}${pdfItems.length?sectionButton('pdf','My PDFs'):''}${sectionButton('original','Folio tests')}${pdfItems.length?'':sectionButton('more','More practice')}</div>
     </div><div class="art observatory" aria-hidden="true"></div></div>
-    ${selected==='pdf'?copyBar():''}
+    ${['pdf','mine'].includes(selected)?copyBar():''}
     <div class="tools testTools">
       <label class="search">${icon('search',20)}<input type="search" id="findTest" aria-label="Search tests" value="${esc(testView.search)}" placeholder="Search tests or enter a test number"></label>
       <select id="topic" aria-label="Choose a topic"><option value="">All topics</option>${groupOptions.map(t=>`<option ${testView.topic===t?'selected':''} value="${esc(t)}">${esc(t)}</option>`).join('')}</select>
