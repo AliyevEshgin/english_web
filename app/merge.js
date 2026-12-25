@@ -35,6 +35,7 @@ function mergeStudy(base,local,cloud){
     history:mergeHistory(base.history,local.history,cloud.history),
     replies:mergeReplies(base.replies,local.replies,cloud.replies),
     games:mergeGames(base.games,local.games,cloud.games),
+    hunts:mergeHunts(base.hunts,local.hunts,cloud.hunts),
     ...session
   };
 }

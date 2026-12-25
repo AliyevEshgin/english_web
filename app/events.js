@@ -102,6 +102,7 @@ function about(){
     <p>New and missed words come up more often. After a correct answer, words with more than one meaning rotate to the next one. Many words also have several sentences, and practice moves to another one each time. Missed and skipped meanings stay in review.</p>
     <h3>Quick replies</h3><p>Someone asks an everyday question and you answer in one natural sentence. Folio checks the length and a few common slips, then shows two other replies. It cannot judge meaning, so it gives no mark.</p>
     <h3>Guess the word</h3><p>Read a definition and type the word. Hints and wrong guesses lower what the word is worth, and the game ends after three lost lives. Your ten best results are on a chart. The game does not change your review list or accuracy.</p>
+    <h3>Letter hunt</h3><p>Find a hidden word from your word bank in six tries. Green letters are in the right place, orange round ones belong in another place, and letters that are not in the word disappear from the keyboard. The hint shows the meaning. This game does not change your review list or accuracy either.</p>
     <h3>Meanings of the answers</h3><p>Right-click an answer to see its meaning under it, or press and hold it on a phone. Do the same again to close it. Looking up a meaning does not choose the answer or change your score, but it can give the answer away. Meanings come from Folio’s word lists and, for other words, from the WordNet dictionary, which may show a different sense from the one in the question. For verb forms, you see the tense and the main verb.</p>
     <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
@@ -168,7 +169,7 @@ function validated(d){
     return {kind:'normal',category:known?wanted:'all',i:kept.length-1,questions:kept,
       done:counted?r.done:asked.length,right:counted?r.right:asked.filter(isRight).length,...(known&&terms.length&&{terms})};
   }
-  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests),history:cleanHistory(d.history),replies:cleanReplies(d.replies),games:cleanGames(d.games)};
+  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests),history:cleanHistory(d.history),replies:cleanReplies(d.replies),games:cleanGames(d.games),hunts:cleanHunts(d.hunts)};
 }
 let pending=null;
 modal.addEventListener('close',()=>{
@@ -238,7 +239,8 @@ document.addEventListener('click',e=>{
       // Older backups have no quick replies or game results, so keep the current ones.
       if(!Object.keys(pending.replies).length)pending.replies=state.replies;
       if(!Object.keys(pending.games).length)pending.games=state.games;
-      state=pending;pending=null;modal.close();picking=false;talk=null;game=null;save();query='';filter='all';message('Backup restored');break;
+      if(!Object.keys(pending.hunts).length)pending.hunts=state.hunts;
+      state=pending;pending=null;modal.close();picking=false;talk=null;game=null;hunt=null;save();query='';filter='all';message('Backup restored');break;
     default:return;
   }
   tab='practice';render();

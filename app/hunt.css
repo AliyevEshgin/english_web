@@ -1,0 +1,43 @@
+
+/* Letter hunt */
+.gameCards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.huntBoard:focus{outline:none}
+.huntBoard{--tile:58px;display:grid;gap:7px;align-content:center;justify-content:center;padding:26px 18px;border-radius:21px;background:linear-gradient(147deg,#fffcf3 6%,#fcf6e8 76%);box-shadow:inset 0 0 0 1px #80521f29,0 6px 22px #4432110a}
+.huntBoard>div{display:flex;gap:7px}
+.huntBoard i,.huntSample i{display:grid;place-content:center;flex:none;width:var(--tile);height:var(--tile);border:1.5px solid #c9cfc1;border-radius:10px;background:var(--white);font:600 calc(var(--tile)*.5)/1 var(--serif);text-transform:uppercase}
+.huntBoard .later i{background:none;border-color:#dfdccb}
+.huntBoard i.typed{border-color:var(--green)}
+/* Shape and color both tell the marks apart. */
+.huntBoard .right,.huntSample .right{background:var(--green);border-color:var(--green);color:#fff}
+.huntBoard .near,.huntSample .near{background:#f3c37f;border-color:#b9762b;color:#4b2c08;border-radius:50%}
+.huntBoard .none,.huntSample .none{background:#e9eae2;border-color:#e9eae2;color:#69736c}
+.huntSample{--tile:34px;display:flex;flex:none;gap:5px}
+.rules .legend{display:flex;align-items:center;gap:12px;margin-left:-19px}
+.huntSide{align-self:center;min-width:0}
+#huntNote{min-height:21px;margin-bottom:14px;font-size:15px}
+.huntKeys{display:grid;gap:7px}
+.huntKeys>div{display:flex;justify-content:center;gap:5px}
+.huntKey{flex:1 1 0;min-width:0;max-width:44px;height:50px;border:1px solid #cdd6cf;border-radius:8px;background:var(--white);font-size:17px;text-transform:uppercase}
+.huntKey.wide{flex:1.6 1 0;max-width:68px;font-size:13px;text-transform:none}
+.huntKey.right{background:var(--green);border-color:var(--green);color:#fff}
+.huntKey.near{background:#f3c37f;border-color:#b9762b;color:#4b2c08}
+.huntKey.gone{visibility:hidden}
+.huntKey.leaving{animation:letterGone .7s ease-in}
+@keyframes letterGone{from{visibility:visible;opacity:1}40%{opacity:1;background:#e9eae2}to{visibility:visible;opacity:0;transform:scale(.4)}}
+.huntChart>p{margin-top:8px}
+.huntChart li{grid-template-columns:70px minmax(0,1fr) auto}
+.tryName{font-size:14px;color:var(--muted)}
+.huntChart strong{min-width:30px}
+@media(max-width:1100px){.gameCards{grid-template-columns:1fr;gap:11px}}
+@media(max-width:800px){.huntBoard{--tile:48px;padding:16px 10px;gap:6px}.huntBoard>div{gap:6px}}
+@media(max-width:645px){
+  .huntBoard{--tile:43px;padding:12px 8px;gap:5px;border-radius:16px}
+  .huntBoard>div{gap:5px}
+  .huntBoard.size7{--tile:39px}
+  .gameCard .huntSample{--tile:24px;gap:3px}
+  #huntNote{margin-bottom:9px;font-size:14px}
+  .huntKeys{gap:6px}.huntKeys>div{gap:4px}
+  .huntKey{height:46px}
+}
+@media(max-width:360px){.huntBoard.size7{--tile:35px}}
+@media(prefers-reduced-motion:reduce){.huntKey.leaving{animation:none}}

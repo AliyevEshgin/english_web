@@ -88,8 +88,8 @@ def make(public):
             for line in [s]+s.get('extra',[]):
                 assert line['line'].count('|')==1 and line['hint'] and len(set([w['term']]+line.get('choices',s['choices'])))==5, w['term']
     data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst quotes='+js(quotes)+';\nconst partners='+js(links)+';\nconst talks='+js(talks)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\nconst dictionary='+js(packed('data/definitions.txt'))+';\n'
-    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','define','replies','game','quiz','library','test-runner','merge','account','questions','events'])
-    css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests','game'])
+    app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','define','replies','game','hunt','quiz','library','test-runner','merge','account','questions','events'])
+    css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests','game','hunt'])
     page=read('app/page.html').replace('/*style*/',css).replace('/*app*/',app)
     page=page.replace('/*prompts*/',js(load('assets/art.json'))).replace('/*licenses*/',js([read('assets/newsreader.txt'),read('assets/dmsans.txt'),read('assets/cmudict.txt'),read('assets/wordnet.txt')]))
     for f in ('DMSans','Newsreader','NewsreaderI'):
