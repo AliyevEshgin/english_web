@@ -40,17 +40,6 @@ def title(s):
     s=re.sub(r' MCQs? Test With Answers| With Answers','',s,flags=re.I)
     return re.sub(r'\s+',' ',s).strip()
 
-def add_quote(word,quote):
-    # A quotation becomes the first sentence, unless the meaning already opens with one.
-    sense=word['senses'][quote['sense']]
-    new={k:quote[k] for k in ('line','hint','form','ref') if k in quote}
-    if sense.get('ref'):
-        sense['extra']=[new]+sense.get('extra',[])
-        return
-    old={k:sense.pop(k) for k in ('line','hint','form','reading') if k in sense}
-    sense['extra']=[{**old,'ref':None}]+sense.get('extra',[])
-    sense.update(new)
-
 def make(public):
     bank=load('data/words.json')+load('data/phrasal-verbs.json')
     terms=[w['term'].lower() for w in bank]
@@ -61,6 +50,7 @@ def make(public):
     for t in talks:
         assert set(t)=={'id','group','who','place','tone','question','replies'} and len(t['replies'])==2 and all(r.strip() for r in t['replies'])
     links=load('data/links.json') if public else []
+    quotes=[]
     for link in links:
         assert set(link)=={'id','url','topic','title'}
         assert urlparse(link['url']).scheme=='https' and urlparse(link['url']).hostname in ('www.englishtestsonline.com','englishtestsonline.com')
@@ -83,9 +73,10 @@ def make(public):
             tests+=[{**t,'mine':True} for t in load('private/notes.json')['tests']]
         # Quotations from the owner's books. Optional, private, and never in the public build.
         if (root/'private/quotes.json').exists():
-            byterm={w['term']:w for w in bank}
-            for q in load('private/quotes.json'):
-                add_quote(byterm[q['term']],q)
+            quotes=load('private/quotes.json')
+            senses={w['term']:w['senses'] for w in bank}
+            for q in quotes:
+                assert 0<=q['sense']<len(senses[q['term']]) and q['line'].count('|')==1 and q['hint'] and q['ref'], q['term']
     assert len(tests)==len({t['id'] for t in tests})
     for t in tests:
         assert isinstance(t['id'],str) and t['questions']
@@ -96,7 +87,7 @@ def make(public):
         for s in w['senses']:
             for line in [s]+s.get('extra',[]):
                 assert line['line'].count('|')==1 and line['hint'] and len(set([w['term']]+line.get('choices',s['choices'])))==5, w['term']
-    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst partners='+js(links)+';\nconst talks='+js(talks)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\nconst dictionary='+js(packed('data/definitions.txt'))+';\n'
+    data='const localEdition='+js(not public)+';\nconst base='+js(bank)+';\nconst items='+js(tests)+';\nconst quotes='+js(quotes)+';\nconst partners='+js(links)+';\nconst talks='+js(talks)+';\nconst cloud='+js(account_settings())+';\nconst sounds='+js(packed('data/pronunciations.txt'))+';\nconst dictionary='+js(packed('data/definitions.txt'))+';\n'
     app='\n'.join(read('app/'+p+'.js') for p in ['readings','gloss','core','history','pronounce','define','replies','quiz','library','test-runner','merge','account','questions','events'])
     css='\n'.join(read('app/'+p+'.css') for p in ['style','more','tests'])
     page=read('app/page.html').replace('/*style*/',css).replace('/*app*/',app)
