@@ -51,6 +51,12 @@ Questions are in `data/replies.json`. Add new ones at the end with the next `id`
 
 The ten best results appear on a chart, and scores sync with your account. A game in progress ends if you close or reload the page, but its score is already saved. The game does not change your review list or accuracy. It leaves out definitions that contain the answer, and answers longer than three words or 14 letters. The rules are at the top of `app/game.js`.
 
+## Letter hunt
+
+**Practice → Letter hunt** hides a word of 4 to 7 letters from the word bank. You have six tries. After each guess, a green tile means the letter is in the right place, and an orange circle means it belongs in another place. Letters that are not in the word disappear from the on-screen keyboard and can no longer be typed. A guess Folio does not know costs no try. The hint shows the meaning.
+
+A chart shows how many tries you needed, for up to the last 500 words, and results sync with your account. Words you have not played come first. A word in progress is lost if you close or reload the page. The game does not change your review list or accuracy. The rules are at the top of `app/hunt.js`.
+
 ## Login and saved progress
 
 Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers, replies, game results and scores. It holds the imported questions only if you copy them there yourself, as described below.

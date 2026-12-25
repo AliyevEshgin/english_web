@@ -114,7 +114,7 @@ function recordGame(){
 const gameLevelName=key=>key==='all'?'All words':bands[key].name;
 function gameCard(){
   const best=bestGames()[0],going=game?.q&&!game.over;
-  return `<h2 class="sectionTitle">Game</h2><button class="panel category gameCard" data-do="game">
+  return `<button class="panel category gameCard" data-do="game">
     <span class="gameBoxes" aria-hidden="true">${[...'gu?ss'].map(c=>`<i class="${c==='?'?'':'known'}">${c==='?'?'':c}</i>`).join('')}</span>
     <span class="categoryText"><span class="categoryName">Guess the word</span>
     <span class="muted small">Read the definition, type the word, and beat your best score.${best?` Your best is ${fmt(best.score)}.`:''}</span>
@@ -214,9 +214,10 @@ function gameView(){
     </div><div class="art ${wordArt(q.word)}" aria-hidden="true"></div></article>
   ${q.result?gameResult(q):gameQuestion(q)}</div>`;
 }
-// Leaving the page keeps a game that is still going.
+// Leaving the page keeps a game that is still going. This closes both games.
 function closeGame(){
   if(game)game.open=false;
+  if(hunt)hunt.open=false;
 }
 function focusGame(){
   if(game?.over)$('.gameFinal')?.focus({preventScroll:true});
