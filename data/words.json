@@ -18696,5 +18696,3025 @@
         ]
       }
     ]
+  },
+  {
+    "term": "resolutely",
+    "ipa": "ˌrezəˈluːtli",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a firm and determined way.",
+        "line": "She walked | to the front of the hall; only her closest friend knew that she had practiced those ten steps all week.",
+        "hint": "She was firm and did not stop.",
+        "example": "He resolutely refused to give up.",
+        "choices": [
+          "reportedly",
+          "nonetheless",
+          "precariously",
+          "inadvertently"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "murderous",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Wanting to kill, or looking extremely angry.",
+        "line": "He gave the alarm clock a | look, though he was the one who had set it.",
+        "hint": "He looked very, very angry.",
+        "example": "There was a murderous expression on her face.",
+        "choices": [
+          "abstemious",
+          "wholehearted",
+          "competent",
+          "porous"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "callousness",
+    "ipa": "ˈkæləsnəs",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The quality of not caring about other people's pain.",
+        "line": "| often begins as tiredness: a nurse who gets no rest slowly stops hearing the bell.",
+        "hint": "It is the opposite of “sympathy”.",
+        "example": "I was shocked by the callousness of his reply.",
+        "choices": [
+          "fidelity",
+          "remembrance",
+          "feasibility",
+          "acquaintance"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "procure",
+    "ipa": "prəˈkjʊr",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "Formal: to get something, especially with some effort.",
+        "line": "You can | a bed with money, but not sleep.",
+        "hint": "It is a formal word for “obtain”.",
+        "example": "He managed to procure two tickets.",
+        "choices": [
+          "flinch",
+          "saunter",
+          "despise",
+          "assume"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "content",
+    "ipa": "kənˈtent",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Satisfied with what you have. The stress is on the second part; the noun “content” has it on the first.",
+        "line": "Be | with what you have, and still curious about what you could become.",
+        "hint": "It means “satisfied”.",
+        "example": "She was content to stay at home.",
+        "choices": [
+          "mortified",
+          "nonplussed",
+          "revolting",
+          "porous"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "warehouse",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A large building where goods are stored.",
+        "line": "Memory is not a | where things wait unchanged; it is a workshop that repaints them at every visit.",
+        "hint": "Goods are kept there before they go to the shops.",
+        "example": "The books are sent from a warehouse near the port.",
+        "choices": [
+          "bystander",
+          "merchant",
+          "railing",
+          "hillock"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "conscience",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The part of your mind that tells you if what you do is right or wrong.",
+        "line": "A clear | is the softest pillow.",
+        "hint": "You feel bad when it is not clear.",
+        "example": "I have a guilty conscience about it.",
+        "choices": [
+          "warehouse",
+          "compilation",
+          "subsidiary",
+          "shack"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "retort",
+    "ipa": "rɪˈtɔːrt",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A quick, sharp or clever answer.",
+        "line": "The perfect | usually arrives on the stairs, ten minutes late, and most friendships are safer for it.",
+        "hint": "It is a quick and clever reply.",
+        "example": "“That's your problem,” was her retort.",
+        "choices": [
+          "breeze",
+          "lifeline",
+          "quirk",
+          "hillock"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "misdeed",
+    "ipa": "ˌmɪsˈdiːd",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Formal: a wrong or bad act.",
+        "line": "One old |, honestly admitted, does less harm than a new lie told to hide it.",
+        "hint": "It is something bad that a person did.",
+        "example": "He was punished for his misdeeds.",
+        "choices": [
+          "testimony",
+          "concession",
+          "rehearsal",
+          "remembrance"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "delicate",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Easily broken or hurt, or needing careful treatment.",
+        "line": "Trust is | in the first weeks and strong after years, so carry it carefully at the start.",
+        "hint": "It breaks easily.",
+        "example": "The cup is very delicate.",
+        "choices": [
+          "relentless",
+          "intractable",
+          "excessive",
+          "murderous"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "misgiving",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A feeling of doubt or worry about something you are going to do. It is often plural.",
+        "line": "Listen to the small | you feel before you sign; it has read the page that you skipped.",
+        "hint": "It is a feeling of doubt.",
+        "example": "I had serious misgivings about the plan.",
+        "choices": [
+          "quirk",
+          "breeze",
+          "hillock",
+          "smattering"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "exultant",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely happy and proud, usually because of a success.",
+        "line": "The | winner thanked everybody; the wise one also remembered who had driven him to practice at six in the morning.",
+        "hint": "The person has won and is full of joy.",
+        "example": "An exultant crowd filled the streets.",
+        "choices": [
+          "unrequited",
+          "intractable",
+          "mortified",
+          "sterile"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "nonetheless",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In spite of what has just been said.",
+        "line": "The map was old and partly wrong; |, it was better than walking in the dark.",
+        "hint": "It means “however” or “even so”.",
+        "example": "It was raining. We went out nonetheless.",
+        "choices": [
+          "so as to",
+          "resolutely",
+          "precariously",
+          "sternly"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "wholehearted",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Complete and enthusiastic.",
+        "line": "One | hour with a child is worth a whole day spent next to them with a phone.",
+        "hint": "You give all of your attention and energy.",
+        "example": "You have my wholehearted support.",
+        "choices": [
+          "unrequited",
+          "sterile",
+          "mediocre",
+          "excessive"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "testimony",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A formal statement, for example in court, about what is true; also, proof of something.",
+        "line": "Worn steps are | to all the feet that kept going up.",
+        "hint": "They are proof.",
+        "example": "Her testimony changed the case.",
+        "choices": [
+          "disdain",
+          "concession",
+          "retaliation",
+          "superstition"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "straw",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Dry stems of plants such as wheat, or a thin tube for drinking.",
+        "line": "It is never the last | that breaks the camel's back; it's all the ones that nobody counted.",
+        "hint": "It is dry, yellow and very light.",
+        "example": "He drank his juice through a straw.",
+        "choices": [
+          "attic",
+          "plea",
+          "railing",
+          "candy"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "superstition",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A belief that is not based on reason, for example that a number is unlucky.",
+        "line": "He laughed at every |, and he never told anyone why he always put his left shoe on first.",
+        "hint": "A black cat that brings bad luck is one.",
+        "example": "It is a common superstition that thirteen is unlucky.",
+        "choices": [
+          "compilation",
+          "subsidiary",
+          "stipulation",
+          "concession"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "lavish",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Large, generous and usually expensive.",
+        "line": "The guests forgot the | dinner within a month, and still talk about the power cut and the songs by candlelight.",
+        "hint": "It was rich and expensive.",
+        "example": "They gave a lavish party.",
+        "choices": [
+          "unmarred",
+          "abstemious",
+          "porous",
+          "sterile"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sterile",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Completely clean and free from bacteria; also, without new ideas or feeling.",
+        "line": "A home should be clean but not |; a few crumbs prove that somebody lives there.",
+        "hint": "An operating room must be like this.",
+        "example": "Use a sterile needle.",
+        "choices": [
+          "wholehearted",
+          "exultant",
+          "vivid",
+          "content"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "reminiscent of",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Making you think of someone or something from the past.",
+        "line": "The smell of wet wood was so | his grandfather's boat that he had to sit down.",
+        "hint": "It made him remember the boat.",
+        "example": "The style is reminiscent of old films.",
+        "choices": [
+          "due for",
+          "concerned with",
+          "fond of",
+          "confined to"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "mortified",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely embarrassed.",
+        "line": "You were | when you called your teacher “Mom”; she thought of it all evening and smiled.",
+        "hint": "You wanted to disappear.",
+        "example": "I was mortified when I forgot her name.",
+        "choices": [
+          "content",
+          "proactive",
+          "abstemious",
+          "competent"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "despise",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To dislike and have no respect for someone or something.",
+        "line": "People often | in others the fault that they are busiest hiding in themselves.",
+        "hint": "It is stronger than “dislike”.",
+        "example": "She despised him for lying.",
+        "choices": [
+          "reciprocate",
+          "procure",
+          "console",
+          "stow"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "breath",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The air that goes into and out of your lungs. The verb is “breathe”.",
+        "line": "Before you answer in anger, take one slow |; no good sentence was ever spoiled by waiting for it.",
+        "hint": "You take it in through your nose or mouth.",
+        "example": "He was out of breath.",
+        "choices": [
+          "plea",
+          "straw",
+          "stride",
+          "candy"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "stipulation",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A condition that must be accepted as part of an agreement.",
+        "line": "She lent him the car with one |: that he bring it back with a story as well as a full tank.",
+        "hint": "It is a condition.",
+        "example": "The contract has a stipulation about noise.",
+        "choices": [
+          "superstition",
+          "breeze",
+          "remembrance",
+          "acquaintance"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "console",
+    "ipa": "kənˈsoʊl",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make someone who is sad feel better.",
+        "line": "You can't always | a friend with words; sometimes you just bring soup.",
+        "hint": "You try to make them feel better.",
+        "example": "Nothing could console her when the dog died.",
+        "choices": [
+          "taunt",
+          "snatch",
+          "hoist",
+          "defer"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "mistreatment",
+    "ipa": "ˌmɪsˈtriːtmənt",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Cruel or unfair behavior toward a person or animal.",
+        "line": "A dog that has known | watches your hands, not your face.",
+        "hint": "Someone was cruel to it.",
+        "example": "They reported the mistreatment of prisoners.",
+        "choices": [
+          "scaffolding",
+          "commencement",
+          "remembrance",
+          "concession"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "plead",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To ask for something in a very serious, emotional way.",
+        "line": "Children | for a dog for a year and walk it for a month; the parents knew, and said yes.",
+        "hint": "They ask again and again with strong feeling.",
+        "example": "He pleaded with her to stay.",
+        "choices": [
+          "flinch",
+          "saunter",
+          "snatch",
+          "hoist"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "plea",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A serious, emotional request. In court, it is a person's answer to a charge.",
+        "line": "“I'm fine” can be a | for help spoken very quietly.",
+        "hint": "It is an urgent request.",
+        "example": "The family made a plea for information.",
+        "choices": [
+          "warehouse",
+          "garret",
+          "stride",
+          "pastry"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "fond of",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Liking someone or something very much.",
+        "line": "He was so | giving advice that he never noticed nobody had asked.",
+        "hint": "He liked it a lot.",
+        "example": "I am fond of my old bicycle.",
+        "choices": [
+          "due for",
+          "reminiscent of",
+          "at the end",
+          "so as to"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "shrug",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To lift your shoulders to show that you don't know or don't care.",
+        "line": "When teenagers |, they are often waiting to see whether you will ask a second time.",
+        "hint": "Their shoulders go up.",
+        "example": "He shrugged and walked away.",
+        "choices": [
+          "hoist",
+          "procure",
+          "saunter",
+          "tailgate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "unmarred",
+    "ipa": "ʌnˈmɑːrd",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not spoiled or damaged.",
+        "line": "A table | by a single scratch has probably never hosted a good party.",
+        "hint": "It is perfect; nothing has damaged it.",
+        "example": "The view was unmarred by buildings.",
+        "choices": [
+          "mortified",
+          "stifling",
+          "revolting",
+          "vivid"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "attic",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The room just under the roof of a house.",
+        "line": "The | is where we keep things we don't need and can't let go of, and most minds have one too.",
+        "hint": "It is at the top of the house.",
+        "example": "We found old letters in the attic.",
+        "choices": [
+          "breeze",
+          "merchant",
+          "pastry",
+          "flipper"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "flinch",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make a small, sudden movement because of pain or fear.",
+        "line": "A true friend is someone who can hear the worst thing about you and not |.",
+        "hint": "The body jumps back a little.",
+        "example": "She didn't flinch when the doctor gave her the injection.",
+        "choices": [
+          "procure",
+          "saunter",
+          "stow",
+          "tailgate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "mete out",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To give someone a punishment.",
+        "line": "It is easy to | punishment and hard to find out why the window was broken.",
+        "hint": "It is usually used with “punishment” or “justice”.",
+        "example": "The judge meted out heavy sentences.",
+        "choices": [
+          "prop up",
+          "use up",
+          "leave off",
+          "stew over"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "relentless",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Never stopping or becoming weaker.",
+        "line": "The sea is not angry with the cliff, only |, and in the end the cliff moves.",
+        "hint": "It never stops.",
+        "example": "We suffered in the relentless heat.",
+        "choices": [
+          "nonplussed",
+          "delicate",
+          "mortified",
+          "mediocre"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "stifling",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "So hot that it is hard to breathe; also, preventing freedom.",
+        "line": "A love that needs to know where you are every minute soon becomes |, like a room with no window.",
+        "hint": "You feel that you can't breathe.",
+        "example": "The heat was stifling.",
+        "choices": [
+          "unmarred",
+          "fastidious",
+          "porous",
+          "competent"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "saunter",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To walk in a slow, relaxed way.",
+        "line": "| through a museum and love three pictures; run through it and you will only remember your feet.",
+        "hint": "You walk slowly and calmly.",
+        "example": "He sauntered into class ten minutes late.",
+        "choices": [
+          "flinch",
+          "despise",
+          "assume",
+          "hoist"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "out of the blue",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "Suddenly and without any warning.",
+        "line": "Call an old friend |; “I was just thinking of you” is a present that costs nothing.",
+        "hint": "They don't expect it.",
+        "example": "She resigned out of the blue.",
+        "choices": [
+          "a mile off",
+          "as if",
+          "more of a",
+          "at the end"
+        ],
+        "form": "out of the blue"
+      }
+    ]
+  },
+  {
+    "term": "fidelity",
+    "ipa": "fəˈdeləti",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Loyalty to a person, promise or belief; also, how exact a copy is.",
+        "line": "| isn't one big promise but a small one, kept again on ordinary mornings.",
+        "hint": "It means “being faithful”.",
+        "example": "The film was made with fidelity to the book.",
+        "choices": [
+          "superstition",
+          "retaliation",
+          "callousness",
+          "ambiguity"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "bystander",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who sees something happen but does not take part in it.",
+        "line": "When everyone is waiting for someone else to help, be the | who takes the first step.",
+        "hint": "The person is standing near and watching.",
+        "example": "A bystander called the police.",
+        "choices": [
+          "merchant",
+          "garret",
+          "subsidiary",
+          "martyr"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "so as to",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "In order to do something.",
+        "line": "He left his shoes at the door | keep the house quiet, and then sang in the shower.",
+        "hint": "It gives the purpose.",
+        "example": "She spoke slowly so as to be understood.",
+        "choices": [
+          "as if",
+          "more of a",
+          "due for",
+          "fond of"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "resent",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To feel angry about something because you think it is unfair.",
+        "line": "If you always say yes, you will start to | the people who only asked.",
+        "hint": "You feel bitter and angry.",
+        "example": "He resents having to work on Sundays.",
+        "choices": [
+          "console",
+          "reciprocate",
+          "hoist",
+          "procure"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "consequence",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A result of something, often a bad one. “Result”, “outcome” and “effect” are close synonyms.",
+        "line": "You are free to choose what you do, but the | comes in the same box.",
+        "hint": "It is the result.",
+        "example": "The accident was a consequence of his carelessness.",
+        "choices": [
+          "quirk",
+          "smattering",
+          "merchant",
+          "acquaintance"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "bore",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make someone lose interest; also, to make a deep hole in something.",
+        "line": "If your own story starts to | you, imagine how it feels to the person holding the empty glass.",
+        "hint": "You are no longer interested.",
+        "example": "His long speeches bore everyone.",
+        "choices": [
+          "console",
+          "taunt",
+          "hoist",
+          "snatch"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "qualm",
+    "ipa": "kwɑːm",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An uneasy feeling that something you are doing may be wrong. It is often plural.",
+        "line": "He returned the extra change without a second thought; the only | he ever felt was about the time he hadn't.",
+        "hint": "It is a feeling of doubt or guilt.",
+        "example": "She had no qualms about leaving.",
+        "choices": [
+          "railing",
+          "flipper",
+          "drill",
+          "hillock"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "smattering",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small amount of something, especially knowledge of a language.",
+        "line": "With a | of the local language and a large smile, you will be fed in any village.",
+        "hint": "It is only a little.",
+        "example": "There was a smattering of applause.",
+        "choices": [
+          "shortcoming",
+          "retaliation",
+          "warehouse",
+          "consequence"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "stew over",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To worry or be angry about something for a long time.",
+        "line": "You can | an insult all weekend, while the person who made it is at the beach.",
+        "hint": "You keep thinking about it angrily.",
+        "example": "Don't stew over one bad mark.",
+        "choices": [
+          "use up",
+          "shore up",
+          "mete out",
+          "help out"
+        ],
+        "form": "stew over"
+      }
+    ]
+  },
+  {
+    "term": "tame",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To make a wild animal, or something wild, calm and easy to control.",
+        "line": "You don't | a wild horse by shouting; you stand still until it becomes curious.",
+        "hint": "It is no longer wild.",
+        "example": "It is hard to tame a fox.",
+        "choices": [
+          "hoist",
+          "taunt",
+          "snatch",
+          "resent"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "at the end",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "At the point where something stops. It is usually followed by “of”. “In the end” means “finally”.",
+        "line": "| of a long life, few people ask to see their bank statements.",
+        "hint": "It tells you when: at the last part.",
+        "example": "We met at the end of the street.",
+        "choices": [
+          "in the end",
+          "a mile off",
+          "so as to",
+          "out of the blue"
+        ],
+        "form": "At the end"
+      }
+    ],
+    "compare": [
+      "in the end"
+    ]
+  },
+  {
+    "term": "in the end",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Finally, after everything else. “At the end” is followed by “of” and names the last part.",
+        "line": "They tried four hotels and two maps, and | the best night of the trip was the one they spent in the car.",
+        "hint": "It means “finally”.",
+        "example": "In the end, we decided to stay.",
+        "choices": [
+          "at the end",
+          "a mile off",
+          "so as to",
+          "as if"
+        ]
+      }
+    ],
+    "compare": [
+      "at the end"
+    ]
+  },
+  {
+    "term": "concerned with",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "About a particular subject, or busy with it. “Concerned about” means “worried about”.",
+        "line": "This chapter is | how habits form; the next one, sadly, is about how they come back.",
+        "hint": "It means “about”.",
+        "example": "The article is concerned with climate change.",
+        "choices": [
+          "fond of",
+          "due for",
+          "confined to",
+          "reminiscent of"
+        ]
+      }
+    ],
+    "compare": [
+      "concern about"
+    ]
+  },
+  {
+    "term": "summation",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A final part of an argument that repeats the main points; also, a total.",
+        "line": "After three weeks of evidence, the lawyer's | took four minutes, and those four were the ones the jury remembered.",
+        "hint": "It comes at the end and reviews the main points.",
+        "example": "In his summation he asked for mercy.",
+        "choices": [
+          "scaffolding",
+          "remembrance",
+          "acquaintance",
+          "occlusion"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "a mile off",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "Informal: very easily, as if from far away.",
+        "line": "Children can spot a fake smile |, and they are too polite to mention it, until they aren't.",
+        "hint": "It is very easy to see.",
+        "example": "You could see the ending coming a mile off.",
+        "choices": [
+          "more of a",
+          "for the first time",
+          "in the end",
+          "as if"
+        ],
+        "form": "a mile off"
+      }
+    ]
+  },
+  {
+    "term": "for the first time",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Never having happened before.",
+        "line": "One day you will do something you love for the last time and not know it, so do it now and then as if |.",
+        "hint": "It has never happened before.",
+        "example": "I saw the sea for the first time at twenty.",
+        "choices": [
+          "at the end",
+          "a mile off",
+          "out of the blue",
+          "so as to"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "acquaintance",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person you know, but not very well.",
+        "line": "New jobs come more often through an | than through a close friend, because your friends know the same people as you.",
+        "hint": "It is someone between a stranger and a friend.",
+        "example": "He is an old acquaintance from college.",
+        "choices": [
+          "attic",
+          "merchant",
+          "lifeline",
+          "martyr"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "rehearsal",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A practice of a play, concert or speech before the real one.",
+        "line": "Stop treating this year as a |; the audience is already in the room.",
+        "hint": "Actors have it before the first night.",
+        "example": "We have a rehearsal on Friday.",
+        "choices": [
+          "superstition",
+          "misdeed",
+          "plea",
+          "shack"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "take control",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "To begin to have power over something. “Let it take control” means to stop fighting it.",
+        "line": "Fear may sit in the car with you, but don't let it |.",
+        "hint": "It must not hold the steering wheel.",
+        "example": "She took control of the company in May.",
+        "choices": [
+          "come and go",
+          "make a dent in",
+          "leave off",
+          "be into"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "make a dent in",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "To reduce something a little, or to have some effect on it.",
+        "line": "One evening won't finish the pile of work, but it will | it, and that is enough to sleep well.",
+        "hint": "It makes the pile a little smaller.",
+        "example": "The trip made a dent in our savings.",
+        "choices": [
+          "be into",
+          "skimp on",
+          "make it to",
+          "stew over"
+        ]
+      }
+    ],
+    "compare": [
+      "dent"
+    ]
+  },
+  {
+    "term": "remembrance",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The act of remembering, especially of people who have died.",
+        "line": "They planted a cherry tree in | of her, and every April the whole street says her name.",
+        "hint": "They want to remember her.",
+        "example": "A minute of silence was held in remembrance of the victims.",
+        "choices": [
+          "retaliation",
+          "disdain",
+          "compilation",
+          "ambiguity"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "dull",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not interesting or exciting; also, not bright or sharp.",
+        "line": "There are no | subjects, only tired teachers and hungry students.",
+        "hint": "It is the opposite of “interesting”.",
+        "example": "It was a dull film.",
+        "choices": [
+          "wholehearted",
+          "exultant",
+          "porous",
+          "vivid"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "reciprocate",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To do or feel the same thing for someone as they do for you.",
+        "line": "Smile at ten strangers; most will |, and the others may have needed it more.",
+        "hint": "They do the same in return.",
+        "example": "I helped him, and he reciprocated.",
+        "choices": [
+          "flinch",
+          "tailgate",
+          "stow",
+          "hoist"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "make yourself heard",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "To speak loudly or strongly enough for people to listen.",
+        "line": "You don't have to shout to |; in a loud room, people lean toward the one who speaks quietly.",
+        "hint": "People listen to you.",
+        "example": "I had to shout to make myself heard.",
+        "choices": [
+          "go through the roof",
+          "take control",
+          "come and go",
+          "make a dent in"
+        ],
+        "form": "make yourself heard"
+      }
+    ]
+  },
+  {
+    "term": "go through the roof",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "idiom",
+        "meaning": "To rise to a very high level, or to become very angry.",
+        "line": "The price of umbrellas will always | on a rainy day, so buy yours in the sun.",
+        "hint": "It becomes very high.",
+        "example": "Sales went through the roof.",
+        "choices": [
+          "make yourself heard",
+          "come and go",
+          "be into",
+          "help out"
+        ],
+        "form": "go through the roof"
+      }
+    ]
+  },
+  {
+    "term": "wander",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To walk around without a clear direction or purpose. Don't confuse it with “wonder”.",
+        "line": "Let your feet | in a new city; the best café is never on the map.",
+        "hint": "You walk without a plan.",
+        "example": "We wandered through the old streets.",
+        "choices": [
+          "wonder",
+          "flinch",
+          "despise",
+          "procure"
+        ]
+      }
+    ],
+    "compare": [
+      "wonder"
+    ]
+  },
+  {
+    "term": "wonder",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To think about something because you want to know it. Don't confuse it with “wander”.",
+        "line": "You | what they think of you, and they lie awake with the same question about you.",
+        "hint": "You ask yourself a question.",
+        "example": "I wonder where she is now.",
+        "choices": [
+          "wander",
+          "hoist",
+          "defer",
+          "snatch"
+        ]
+      }
+    ],
+    "compare": [
+      "wander"
+    ]
+  },
+  {
+    "term": "use up",
+    "ipa": "ˌjuːz ˈʌp",
+    "level": "B1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To use all of something, so that nothing is left.",
+        "line": "A pencil that you | has done more than ten that stayed sharp in the drawer.",
+        "hint": "Nothing is left.",
+        "example": "We have used up all the milk.",
+        "choices": [
+          "stew over",
+          "mete out",
+          "shore up",
+          "be into"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "revolting",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Extremely unpleasant, so that you feel sick.",
+        "line": "The medicine tasted |, as advice often does when it is right.",
+        "hint": "It was disgusting.",
+        "example": "What a revolting smell!",
+        "choices": [
+          "exultant",
+          "competent",
+          "wholehearted",
+          "unrequited"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "breeze",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A light, pleasant wind.",
+        "line": "A | that you hardly notice on foot can carry a sailboat across a bay; learn to use the small winds.",
+        "hint": "It is a gentle wind.",
+        "example": "A cool breeze came in from the sea.",
+        "choices": [
+          "railing",
+          "hillock",
+          "plea",
+          "qualm"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "shellfire",
+    "ipa": "ˈʃelˌfaɪɚ",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The firing of large guns, or the explosions they cause.",
+        "line": "During the | the baker went on baking, because, he said, people would be hungry afterwards too.",
+        "hint": "It is dangerous and very loud, and it happens in a war.",
+        "example": "The village was destroyed by shellfire.",
+        "choices": [
+          "remembrance",
+          "commencement",
+          "compilation",
+          "shabbiness"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "shack",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small, simple building made of wood or metal.",
+        "line": "They were poor and happy in a | by the river, though he admits that the happiness was easier to remember than the roof.",
+        "hint": "It is a very simple little house.",
+        "example": "He lives in a shack on the beach.",
+        "choices": [
+          "merchant",
+          "quirk",
+          "stride",
+          "breeze"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "grim-faced",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Looking very serious or worried.",
+        "line": "The | surgeon came out, sat down beside them, and only then smiled: he'd simply been awake for thirty hours.",
+        "hint": "The person's face was very serious.",
+        "example": "Grim-faced officials left the meeting.",
+        "choices": [
+          "unrequited",
+          "porous",
+          "lavish",
+          "outlandish"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "stride",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A long step when you walk or run.",
+        "line": "The marathon is run one | at a time, even by the people who win it.",
+        "hint": "It is a long step.",
+        "example": "She crossed the room in three strides.",
+        "choices": [
+          "plea",
+          "quirk",
+          "drill",
+          "garret"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "disdain",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The feeling that someone or something is not good enough for you.",
+        "line": "He spoke of money with the | of a man who had never been without it.",
+        "hint": "He thought it was beneath him.",
+        "example": "She looked at the cheap wine with disdain.",
+        "choices": [
+          "fidelity",
+          "remembrance",
+          "commencement",
+          "feasibility"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "taunt",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To say cruel things to someone in order to make them angry or upset.",
+        "line": "Those who | the slow runner are usually sitting down.",
+        "hint": "They laugh at the runner in a cruel way.",
+        "example": "The other boys taunted him about his accent.",
+        "choices": [
+          "console",
+          "procure",
+          "defer",
+          "wander"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "vivid",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very clear, bright or detailed.",
+        "line": "His memory of the insult was still | after thirty years, and of the apology he had only a pale outline.",
+        "hint": "It is very clear and strong.",
+        "example": "I had a vivid dream last night.",
+        "choices": [
+          "porous",
+          "abstemious",
+          "competent",
+          "sterile"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "commencement",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Formal: the beginning of something; in American English, also a graduation ceremony.",
+        "line": "It is no accident that the day you finish college is called |: it is the start.",
+        "hint": "It means “beginning”.",
+        "example": "The commencement of the work was delayed.",
+        "choices": [
+          "remembrance",
+          "occlusion",
+          "retaliation",
+          "mistreatment"
+        ]
+      }
+    ],
+    "compare": [
+      "commence"
+    ]
+  },
+  {
+    "term": "drill",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Training by doing something again and again, as soldiers do; also, a tool for making holes.",
+        "line": "The | looks pointless on a quiet morning, and nobody asks why on the night of the storm.",
+        "hint": "Soldiers repeat it many times.",
+        "example": "The soldiers were at drill by six.",
+        "choices": [
+          "candy",
+          "plea",
+          "breeze",
+          "acquaintance"
+        ]
+      }
+    ],
+    "compare": [
+      "fire drill"
+    ]
+  },
+  {
+    "term": "linguistic relativity",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The idea that the language you speak affects the way you think.",
+        "line": "According to |, a new language gives you not only new words but slightly new eyes.",
+        "hint": "It connects language and thought.",
+        "example": "She wrote her essay on linguistic relativity.",
+        "choices": [
+          "zero tolerance",
+          "prosocial behavior",
+          "selective perception",
+          "situational awareness"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "assume",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To believe that something is true without proof; also, to take on a role, or to put on a look or expression.",
+        "line": "We | that a silent person agrees, or is angry, or is bored; often they are only tired.",
+        "hint": "We believe it without checking.",
+        "example": "He assumed a serious face.",
+        "choices": [
+          "defer",
+          "procure",
+          "console",
+          "plead"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "shortcoming",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A fault or weakness.",
+        "line": "Admit one | in a job interview honestly, and they will believe the rest of what you say.",
+        "hint": "It is a weak point.",
+        "example": "The plan has one serious shortcoming.",
+        "choices": [
+          "breeze",
+          "merchant",
+          "remembrance",
+          "stride"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "garret",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small, often poor room at the top of a house.",
+        "line": "Many a famous book was begun in a cold | by somebody who couldn't pay the rent.",
+        "hint": "Poor artists live there in old stories.",
+        "example": "The painter lived in a garret in Paris.",
+        "choices": [
+          "railing",
+          "merchant",
+          "pastry",
+          "lifeline"
+        ]
+      }
+    ],
+    "compare": [
+      "attic"
+    ]
+  },
+  {
+    "term": "shabbiness",
+    "ipa": "ˈʃæbinəs",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The state of being old, worn and in bad condition.",
+        "line": "She loved the | of the old sofa, because every worn place had been made by somebody she knew.",
+        "hint": "It was old and worn.",
+        "example": "The shabbiness of the hotel surprised us.",
+        "choices": [
+          "feasibility",
+          "retaliation",
+          "callousness",
+          "fidelity"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "verge on",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To be very close to a particular state or quality.",
+        "line": "Confidence can | arrogance; the difference is whether you still ask questions.",
+        "hint": "It is almost the same as the other thing.",
+        "example": "His behavior verges on madness.",
+        "choices": [
+          "use up",
+          "prop up",
+          "mete out",
+          "leave off"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hag",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "An insulting word for an ugly old woman, or a witch in old stories.",
+        "line": "In the fairy tale it is the | in the woods, not the handsome prince, who tells the truth.",
+        "hint": "She is old and ugly, and may be a witch.",
+        "example": "The hag offered her a red apple.",
+        "choices": [
+          "garret",
+          "railing",
+          "pastry",
+          "smattering"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "sternly",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a serious and strict way.",
+        "line": "“No more stories,” said grandfather |, and opened the book again.",
+        "hint": "He tried to sound strict.",
+        "example": "She looked at him sternly.",
+        "choices": [
+          "reportedly",
+          "precariously",
+          "hitherto",
+          "seemingly"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "take someone for",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To believe wrongly that a person is someone else, or another kind of person. The object goes in the middle.",
+        "line": "They | the gardener and told him everything about the owner; he was the owner.",
+        "hint": "They thought he was someone else.",
+        "example": "I took him for his brother.",
+        "choices": [
+          "use up",
+          "mete out",
+          "prop up",
+          "verge on"
+        ],
+        "form": "took him for"
+      }
+    ]
+  },
+  {
+    "term": "shore up",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To support something that is weak or may fall.",
+        "line": "You can | an old wall for years, but at some point you must ask what is wrong with the ground.",
+        "hint": "You support it so that it doesn't fall.",
+        "example": "The bank tried to shore up the currency.",
+        "choices": [
+          "use up",
+          "mete out",
+          "stew over",
+          "verge on"
+        ]
+      }
+    ],
+    "compare": [
+      "prop up"
+    ]
+  },
+  {
+    "term": "competent",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Good enough at doing something.",
+        "line": "Given a choice between a charming pilot and a | one, nobody chooses charm.",
+        "hint": "The person can do the job well.",
+        "example": "She is a competent driver.",
+        "choices": [
+          "mediocre",
+          "mortified",
+          "exultant",
+          "nonplussed"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "scaffolding",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A frame of poles and boards around a building for workers to stand on.",
+        "line": "A good teacher is like |: needed while the wall is going up, and proud to be taken away.",
+        "hint": "Builders stand on it.",
+        "example": "There is scaffolding around the church.",
+        "choices": [
+          "superstition",
+          "commencement",
+          "retaliation",
+          "candy"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "lifeline",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Something that a person depends on for help or survival.",
+        "line": "For the old man on the third floor, the daily chat with the postman was a |.",
+        "hint": "He depended on it.",
+        "example": "The radio was their only lifeline.",
+        "choices": [
+          "misdeed",
+          "garret",
+          "stipulation",
+          "quirk"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "proactive",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Acting before a problem appears, instead of waiting for it.",
+        "line": "Being | looks lazy from the outside: nothing goes wrong, and nobody sees why.",
+        "hint": "You act early. It is the opposite of “reactive”.",
+        "example": "We need a more proactive approach.",
+        "choices": [
+          "mortified",
+          "revolting",
+          "porous",
+          "unrequited"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "tailgate",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To drive too close behind another car.",
+        "line": "When you | the car in front, you arrive four seconds sooner, or not at all.",
+        "hint": "You drive too close behind.",
+        "example": "A truck was tailgating me on the highway.",
+        "choices": [
+          "console",
+          "procure",
+          "despise",
+          "assume"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "hoist",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To lift something heavy, often with ropes or a machine.",
+        "line": "It took six neighbors to | the piano through the window, and all six were invited to the first concert.",
+        "hint": "They lifted it up.",
+        "example": "They hoisted the flag.",
+        "choices": [
+          "plead",
+          "assume",
+          "flinch",
+          "wander"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "subsidiary",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A company that is owned by a larger company.",
+        "line": "The small brand you love may be a | of the big one you refuse to buy; follow the money before you feel noble.",
+        "hint": "A larger company owns it.",
+        "example": "The bank has a subsidiary in Spain.",
+        "choices": [
+          "bystander",
+          "superstition",
+          "plea",
+          "garret"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "leave off",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To stop at a particular point, or not to include something.",
+        "line": "Old friends can meet after ten years and begin again exactly where they |.",
+        "hint": "They stopped there the last time.",
+        "example": "Where did we leave off yesterday?",
+        "choices": [
+          "use up",
+          "shore up",
+          "mete out",
+          "verge on"
+        ],
+        "form": "left off"
+      }
+    ],
+    "compare": [
+      "leave out"
+    ]
+  },
+  {
+    "term": "come and go",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "To arrive and leave again; not to stay for long.",
+        "line": "Feelings | like weather; you don't have to move house every time it rains.",
+        "hint": "They don't stay.",
+        "example": "People come and go here all day.",
+        "choices": [
+          "take control",
+          "help out",
+          "make a dent in",
+          "be into"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "stow",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To put something away carefully until you need it.",
+        "line": "| your anger the way sailors put away their ropes: neatly, so that nobody trips over it in a storm.",
+        "hint": "Put it away carefully.",
+        "example": "Please stow your bag under the seat.",
+        "choices": [
+          "taunt",
+          "plead",
+          "despise",
+          "flinch"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "snatch",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To take something quickly and often rudely.",
+        "line": "| an hour for yourself before the day begins, because nobody is going to hand you one.",
+        "hint": "You take it quickly.",
+        "example": "The thief snatched her bag.",
+        "choices": [
+          "despise",
+          "assume",
+          "console",
+          "plead"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "excessive",
+    "level": "B2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "More than is necessary or reasonable.",
+        "line": "| praise makes a clever child afraid of difficult things.",
+        "hint": "It is too much.",
+        "example": "The price seems excessive.",
+        "choices": [
+          "unrequited",
+          "porous",
+          "mortified",
+          "competent"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "defer",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "To delay something until later. “Defer to” means to accept someone's opinion out of respect.",
+        "line": "You can | a hard talk again and again, but it charges interest.",
+        "hint": "You put it off until later.",
+        "example": "They deferred the decision until May.",
+        "choices": [
+          "taunt",
+          "console",
+          "wander",
+          "flinch"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "porous",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Having many small holes that let water or air through.",
+        "line": "Be like | stone: let some of the world soak in, and don't crack in the first frost.",
+        "hint": "Water can go through it.",
+        "example": "Sand is a porous material.",
+        "choices": [
+          "vivid",
+          "mortified",
+          "wholehearted",
+          "exultant"
+        ]
+      }
+    ],
+    "compare": [
+      "permeable"
+    ]
+  },
+  {
+    "term": "compilation",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A collection of things, such as songs or writings, put together from different places.",
+        "line": "He gave her a | of the voicemails she had thought were lost, all of them from her father.",
+        "hint": "It is a collection.",
+        "example": "The album is a compilation of old hits.",
+        "choices": [
+          "retaliation",
+          "shortcoming",
+          "superstition",
+          "concession"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "as if",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "conjunction",
+        "meaning": "In a way that makes something seem true.",
+        "line": "Talk to a beginner | you remember being one.",
+        "hint": "It means “in the same way as when”.",
+        "example": "He looks as if he hasn't slept.",
+        "choices": [
+          "so as to",
+          "in the end",
+          "more of a",
+          "at the end"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "outlandish",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very strange and unusual.",
+        "line": "An idea that sounds | at breakfast can be ordinary by the time your grandchildren are born.",
+        "hint": "It is very strange.",
+        "example": "She wore an outlandish hat.",
+        "choices": [
+          "porous",
+          "competent",
+          "delicate",
+          "abstemious"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "nonplussed",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "So surprised and confused that you don't know what to do.",
+        "line": "The angry customer was completely | when the clerk said, “You're right, and I'm sorry.”",
+        "hint": "The customer didn't know what to say.",
+        "example": "I was nonplussed by her question.",
+        "choices": [
+          "abstemious",
+          "delicate",
+          "competent",
+          "porous"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "decaf",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Coffee without the substance that keeps you awake.",
+        "line": "He drank three cups a night for years and slept badly, until his wife told him it had been | all along.",
+        "hint": "It is coffee, but it won't keep you awake.",
+        "example": "I'll have a decaf, please.",
+        "choices": [
+          "pastry",
+          "candy",
+          "straw",
+          "shellfire"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "merchant",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who buys and sells goods, especially in large amounts.",
+        "line": "The old | gave every customer a little extra and called it the cheapest advertising in the world.",
+        "hint": "The person sells goods.",
+        "example": "His father was a wine merchant.",
+        "choices": [
+          "garret",
+          "bystander",
+          "railing",
+          "martyr"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "reportedly",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "According to what people say, though it may not be certain.",
+        "line": "The painter | destroyed fifty pictures before he showed anyone the first; whether or not it's true, artists like to repeat it.",
+        "hint": "People say so, but we can't be sure.",
+        "example": "He is reportedly worth ten million dollars.",
+        "choices": [
+          "sternly",
+          "resolutely",
+          "nonetheless",
+          "precariously"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "make it to",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "To succeed in reaching a place or taking part in an event.",
+        "line": "Not everyone you invite will | your party, but remember the ones who came by three buses.",
+        "hint": "They manage to come.",
+        "example": "We made it to the station in time.",
+        "choices": [
+          "make a dent in",
+          "be into",
+          "use up",
+          "verge on"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "railing",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A fence made of bars, for example along stairs or a balcony.",
+        "line": "You rarely touch the | on a balcony, but take it away and nobody would stand near the edge: that is what safety does.",
+        "hint": "It stops people from falling.",
+        "example": "Hold on to the railing.",
+        "choices": [
+          "pastry",
+          "plea",
+          "breeze",
+          "quirk"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "occlusion",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "In medicine and science: the blocking of something, such as a blood vessel, or the hiding of one object by another.",
+        "line": "A total | of the artery had to be opened within the hour, which is why the ambulance driver never stops for coffee.",
+        "hint": "Something was blocked.",
+        "example": "The scan showed an occlusion in the vessel.",
+        "choices": [
+          "commencement",
+          "remembrance",
+          "rehearsal",
+          "compilation"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "mediocre",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not very good; only average.",
+        "line": "A | plan that you begin today beats a brilliant one that stays in the drawer.",
+        "hint": "It is just average.",
+        "example": "The food was mediocre.",
+        "choices": [
+          "unrequited",
+          "exultant",
+          "mortified",
+          "murderous"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "be meant to",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "To be intended or supposed to do something.",
+        "line": "Rules | serve people, and when it becomes the other way round, someone should say so.",
+        "hint": "It means “are supposed to”.",
+        "example": "You are meant to take your shoes off.",
+        "choices": [
+          "be into",
+          "make it to",
+          "make a dent in",
+          "verge on"
+        ],
+        "form": "are meant to"
+      }
+    ]
+  },
+  {
+    "term": "hillock",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small hill.",
+        "line": "To an ant, a | is a mountain, so don't laugh at the size of somebody else's problem.",
+        "hint": "It is a little hill.",
+        "example": "The house stands on a hillock.",
+        "choices": [
+          "breeze",
+          "plea",
+          "garret",
+          "merchant"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "skimp on",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To spend less time, money or material on something than you should.",
+        "line": "You can save on curtains and carpets, but don't | your mattress or your shoes: you are always in one or the other.",
+        "hint": "You spend too little on it.",
+        "example": "They skimped on safety.",
+        "choices": [
+          "verge on",
+          "stew over",
+          "mete out",
+          "allude to"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "due for",
+    "level": "B2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Expecting something soon because it is the right time for it.",
+        "line": "If you can't remember your last real holiday, you are | one.",
+        "hint": "It is time for it.",
+        "example": "My car is due for a service.",
+        "choices": [
+          "fond of",
+          "reminiscent of",
+          "concerned with",
+          "confined to"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "accord",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "verb",
+        "meaning": "Formal: to give someone something, such as respect or a special position; also, to agree with something.",
+        "line": "| the cleaner the same respect as the director, and you will learn who really runs the building.",
+        "hint": "It is a formal word for “give”.",
+        "example": "He was accorded a warm welcome.",
+        "choices": [
+          "despise",
+          "procure",
+          "snatch",
+          "taunt"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "fastidious",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Caring very much about small details and about being clean and correct.",
+        "line": "He was so | about his white shirts that he never once picked up a muddy, laughing child.",
+        "hint": "He wanted everything to be perfectly clean.",
+        "example": "She is fastidious about her work.",
+        "choices": [
+          "nonplussed",
+          "mediocre",
+          "porous",
+          "sterile"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "quirk",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A strange habit or feature that someone or something has.",
+        "line": "The | that annoys you in someone you love is often the first thing you miss.",
+        "hint": "It is an odd little habit.",
+        "example": "Everyone has their quirks.",
+        "choices": [
+          "plea",
+          "warehouse",
+          "stipulation",
+          "merchant"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "martyr",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A person who suffers or dies for their beliefs; also, someone who makes a show of suffering.",
+        "line": "Don't play the | over the washing-up; ask for help, and you may even get it.",
+        "hint": "Someone who suffers and wants everybody to see it.",
+        "example": "She became a martyr for the cause.",
+        "choices": [
+          "bystander",
+          "merchant",
+          "acquaintance",
+          "hag"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "flipper",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The flat arm of a seal, turtle or penguin, used for swimming; also, a rubber shoe for swimming. A fish has “fins”.",
+        "line": "On land the | of a seal looks like a mistake; in the water it is a masterpiece: find your water.",
+        "hint": "It helps the animal swim.",
+        "example": "The turtle moved its flippers slowly.",
+        "choices": [
+          "garret",
+          "railing",
+          "stride",
+          "attic"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "prop up",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To stop something from falling by putting something under it or against it.",
+        "line": "He used his unread books to | a broken table, and one day, waiting for tea, he pulled one out.",
+        "hint": "They kept it from falling.",
+        "example": "She propped up her bike against the wall.",
+        "choices": [
+          "use up",
+          "mete out",
+          "stew over",
+          "verge on"
+        ]
+      }
+    ],
+    "compare": [
+      "shore up"
+    ]
+  },
+  {
+    "term": "precariously",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adverb",
+        "meaning": "In a way that is not safe or steady and may lead to a fall.",
+        "line": "The plates were stacked | in the sink, a tower built by three people who each hoped the next would wash.",
+        "hint": "They might fall at any moment.",
+        "example": "The cup stood precariously on the edge.",
+        "choices": [
+          "reportedly",
+          "sternly",
+          "resolutely",
+          "nonetheless"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "feasibility",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The chance that something can really be done.",
+        "line": "Dream first and study the | second; in the other order, no dream survives.",
+        "hint": "You ask, “Can it be done?”",
+        "example": "They are studying the feasibility of a new bridge.",
+        "choices": [
+          "callousness",
+          "fidelity",
+          "shabbiness",
+          "remembrance"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "pastry",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "A small sweet cake made of dough and baked, or the dough itself. “Candy” is made mostly of sugar.",
+        "line": "The | smelled so good that three people who weren't speaking to each other ended up in the same bakery line.",
+        "hint": "It is baked, often with butter.",
+        "example": "I had coffee and a pastry.",
+        "choices": [
+          "railing",
+          "scaffolding",
+          "warehouse",
+          "shellfire"
+        ]
+      }
+    ],
+    "compare": [
+      "candy"
+    ]
+  },
+  {
+    "term": "candy",
+    "level": "A2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "American English: sweet food made mostly of sugar. “Pastry” is baked from dough.",
+        "line": "Offer a child one | now or two in ten minutes, and you will see a very old battle on a very small face.",
+        "hint": "It is small and full of sugar.",
+        "example": "She bought a bag of candy.",
+        "choices": [
+          "railing",
+          "attic",
+          "plea",
+          "breeze"
+        ]
+      }
+    ],
+    "compare": [
+      "pastry"
+    ]
+  },
+  {
+    "term": "retaliation",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The act of doing something bad to someone because they did something bad to you.",
+        "line": "| feels like the end of the story, but the other side always thinks it is the beginning.",
+        "hint": "You hurt them because they hurt you.",
+        "example": "The attack was in retaliation for the bombing.",
+        "choices": [
+          "feasibility",
+          "fidelity",
+          "rehearsal",
+          "remembrance"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "ambiguity",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "The state of having more than one possible meaning.",
+        "line": "“I'll never forget your cooking” is a sentence with a useful |.",
+        "hint": "It can be understood in two ways.",
+        "example": "There is some ambiguity in the contract.",
+        "choices": [
+          "retaliation",
+          "mistreatment",
+          "commencement",
+          "shabbiness"
+        ]
+      }
+    ],
+    "compare": [
+      "ambiguous"
+    ]
+  },
+  {
+    "term": "flawless",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Perfect, with no mistakes. “Perfect” and “faultless” are close synonyms.",
+        "line": "The machine's playing was |, and the audience went home early to hear someone make a mistake with feeling.",
+        "hint": "It had no mistakes.",
+        "example": "Her English is flawless.",
+        "choices": [
+          "mediocre",
+          "revolting",
+          "stifling",
+          "delicate"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "help out",
+    "level": "B1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To help someone, especially by doing some work for them.",
+        "line": "Offer to | with something particular, like the dishes; “let me know if you need anything” only gives a tired person one more task.",
+        "hint": "You do some of the work.",
+        "example": "She helps out in the shop on Saturdays.",
+        "choices": [
+          "stew over",
+          "leave off",
+          "come and go",
+          "verge on"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "be into",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Informal: to like and be very interested in something.",
+        "line": "You don't have to | chess to enjoy listening to somebody who loves it.",
+        "hint": "It means “be interested in”.",
+        "example": "I'm into old films.",
+        "choices": [
+          "verge on",
+          "make it to",
+          "mete out",
+          "use up"
+        ],
+        "form": "be into"
+      }
+    ]
+  },
+  {
+    "term": "concession",
+    "level": "C1",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Something you agree to in order to end an argument.",
+        "line": "In a long marriage every | is forgotten, except the ones you mention.",
+        "hint": "You give the other side something it wants.",
+        "example": "Both sides made concessions.",
+        "choices": [
+          "superstition",
+          "warehouse",
+          "bystander",
+          "compilation"
+        ]
+      }
+    ],
+    "compare": [
+      "concede"
+    ]
+  },
+  {
+    "term": "locution",
+    "ipa": "loʊˈkjuːʃən",
+    "level": "C2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Formal: a particular word or phrase, or a style of speaking.",
+        "line": "“With all due respect” is a curious |: it always arrives just before the respect leaves.",
+        "hint": "It is a phrase.",
+        "example": "He used an old-fashioned locution.",
+        "choices": [
+          "warehouse",
+          "remembrance",
+          "shack",
+          "retaliation"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "intractable",
+    "level": "C2",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Very difficult to solve or control.",
+        "line": "An | problem sometimes becomes easy the moment you stop needing to be the one who solves it.",
+        "hint": "It is very hard to solve.",
+        "example": "They faced an intractable conflict.",
+        "choices": [
+          "unmarred",
+          "exultant",
+          "abstemious",
+          "outspoken"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "unrequited",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not returned: used about love that the other person does not feel.",
+        "line": "| love has written more songs than the happy kind, which was too busy to look for a pen.",
+        "hint": "The other person does not love you back.",
+        "example": "He suffered from unrequited love.",
+        "choices": [
+          "proactive",
+          "competent",
+          "sterile",
+          "mediocre"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "allude to",
+    "level": "C1",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrasal verb",
+        "meaning": "To mention something in an indirect way.",
+        "line": "If you only | a problem, don't be surprised when nobody solves it; say its name.",
+        "hint": "You mention it without saying it directly.",
+        "example": "She alluded to her divorce only once.",
+        "choices": [
+          "skimp on",
+          "verge on",
+          "mete out",
+          "use up"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "mourning",
+    "level": "C1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "noun",
+        "meaning": "Deep sadness because someone has died, or the period of it.",
+        "line": "There is no timetable for |; some people cry at the funeral and some two years later, over a jar of jam.",
+        "hint": "It follows a death.",
+        "example": "The whole town was in mourning.",
+        "choices": [
+          "commencement",
+          "rehearsal",
+          "feasibility",
+          "retaliation"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "abstemious",
+    "ipa": "əbˈstiːmiəs",
+    "level": "C2",
+    "art": "observatory",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "adjective",
+        "meaning": "Not eating or drinking too much.",
+        "line": "My | uncle had one small glass at every wedding, and he was the only one who could tell us afterwards what had happened.",
+        "hint": "He never drank much.",
+        "example": "She leads an abstemious life.",
+        "choices": [
+          "murderous",
+          "revolting",
+          "nonplussed",
+          "porous"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "more of a",
+    "ipa": "ˈmɔːr əv ə",
+    "level": "B2",
+    "art": "petersburg",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Used to say that one description fits better than another.",
+        "line": "“You're late” is | statement than a question, yet it always waits for an answer.",
+        "hint": "It fits the first word better than the second.",
+        "example": "He is more of a friend than a boss.",
+        "choices": [
+          "as if",
+          "so as to",
+          "due for",
+          "fond of"
+        ]
+      }
+    ]
+  },
+  {
+    "term": "that's about it",
+    "ipa": "ˌðæts əˈbaʊt ɪt",
+    "level": "B1",
+    "art": "meadow",
+    "batch": 8,
+    "senses": [
+      {
+        "pos": "phrase",
+        "meaning": "Informal: used to say that there is nothing important to add.",
+        "line": "“We talked, we laughed, we burned the rice, and |,” she wrote, describing the happiest evening of her year.",
+        "hint": "There is nothing more to say.",
+        "example": "I fed the cat, and that's about it.",
+        "choices": [
+          "come and go",
+          "out of the blue",
+          "for the first time",
+          "go through the roof"
+        ],
+        "form": "that's about it"
+      }
+    ]
   }
 ]
