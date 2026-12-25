@@ -326,30 +326,33 @@ function toggleMeaning(b){
   box.scrollIntoView({block:'nearest'});
 }
 // Right-click, or the menu key on a selected answer. Phones and tablets use press and hold.
+// In Letter hunt, the same gestures dim a letter on the keyboard.
+const holdable='.option[data-define],.huntKey:not(.wide)';
+const holdAction=b=>b.dataset.key?flagLetter(b):toggleMeaning(b);
 let hold=null,held=false;
 document.addEventListener('contextmenu',e=>{
-  const b=e.target.closest('.option[data-define]');
+  const b=e.target.closest(holdable);
   if(!b)return;
   e.preventDefault();
   if(held)return;
   if(hold){clearTimeout(hold.timer);hold=null;held=true}
-  toggleMeaning(b);
+  holdAction(b);
 });
 document.addEventListener('pointerdown',e=>{
   held=false;
   if(hold)clearTimeout(hold.timer);
   hold=null;
-  const b=e.target.closest('.option[data-define]');
+  const b=e.target.closest(holdable);
   if(!b||e.pointerType==='mouse'||!e.isPrimary)return;
-  hold={x:e.clientX,y:e.clientY,timer:setTimeout(()=>{hold=null;held=true;toggleMeaning(b)},480)};
+  hold={x:e.clientX,y:e.clientY,timer:setTimeout(()=>{hold=null;held=true;holdAction(b)},480)};
 });
 document.addEventListener('pointermove',e=>{
   if(hold&&Math.hypot(e.clientX-hold.x,e.clientY-hold.y)>10){clearTimeout(hold.timer);hold=null}
 });
 for(const end of ['pointerup','pointercancel'])document.addEventListener(end,()=>{if(hold)clearTimeout(hold.timer);hold=null});
-// Lifting the finger after a hold must not choose the answer.
+// Lifting the finger after a hold must not choose the answer or type the letter.
 document.addEventListener('click',e=>{
-  if(held&&e.target.closest('.option')){e.preventDefault();e.stopImmediatePropagation()}
+  if(held&&e.target.closest('.option,.huntKey')){e.preventDefault();e.stopImmediatePropagation()}
   held=false;
 },true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.open)closeMeaning()});
