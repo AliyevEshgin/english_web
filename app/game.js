@@ -4,7 +4,8 @@
 const gameLives=3,gameLimit=100,bestShown=10,streakStep=10,streakMost=50;
 // What a word is worth in each category, before hints and wrong guesses.
 const gameWorth={easy:100,medium:150,hard:200};
-const gameCost={boxes:.2,letter:.1,wrong:.1};
+// The letter hints of a word share what is left after the boxes.
+const gameCost={boxes:.2,letters:.8,wrong:.1};
 const gameKeys=[...Object.keys(bands),'all'];
 let game=null;
 
@@ -64,16 +65,20 @@ function nextWord(){
   const band=Object.keys(bands).find(k=>bands[k].levels.includes(word.level))||'easy';
   game.q={word,si,clue,worth:gameWorth[band],points:gameWorth[band],boxes:false,shown:[],tried:[],draft:'',note:'',bad:false,result:null};
 }
-const priceOf=kind=>game.q.worth*gameCost[kind];
 const letterSpots=term=>[...term].flatMap((c,i)=>isLetter(c)?[i]:[]);
-// At least half of the letters always stay hidden.
-const lettersLeft=q=>Math.floor(letterSpots(q.word.term).length/2)-q.shown.length;
-const canAfford=kind=>game.q.points>priceOf(kind);
+const lettersLeft=q=>letterSpots(q.word.term).length-q.shown.length;
+const wrongPrice=q=>q.worth*gameCost.wrong;
+// A hint never costs more than the points left, so every letter can be opened.
+// The last letter takes all of them: a fully opened word is worth nothing.
+function hintPrice(q){
+  if(!q.boxes)return Math.min(q.points,q.worth*gameCost.boxes);
+  return lettersLeft(q)===1?q.points:Math.min(q.points,Math.floor(q.worth*gameCost.letters/letterSpots(q.word.term).length));
+}
 
 function buyHint(){
-  const q=game.q,kind=q.boxes?'letter':'boxes';
-  if(q.result||!canAfford(kind)||(q.boxes&&!lettersLeft(q)))return;
-  q.points-=priceOf(kind);q.note='';
+  const q=game.q;
+  if(q.result||!lettersLeft(q))return;
+  q.points-=hintPrice(q);q.note='';
   if(q.boxes)q.shown.push(shuffle(letterSpots(q.word.term).filter(i=>!q.shown.includes(i)))[0]);
   else q.boxes=true;
 }
@@ -88,6 +93,8 @@ function makeGuess(text){
   const q=game.q,guess=plain(text),answer=plain(q.word.term);
   if(!guess||q.result)return;
   if(guess===answer){
+    // A word with no points left costs no life, but it ends the run of words.
+    if(!q.points){game.streak=0;q.result={won:true,earned:0,bonus:0};return}
     const bonus=Math.min(streakMost,game.streak*streakStep);
     game.words++;game.streak++;game.longest=Math.max(game.longest,game.streak);
     game.score+=q.points+bonus;q.result={won:true,earned:q.points,bonus};
@@ -97,8 +104,8 @@ function makeGuess(text){
   q.bad=true;q.draft=text;
   if(q.tried.includes(guess)){q.note=`You already tried “${text}”.`;return}
   if(nearly(guess,answer)){q.note='Very close. Check the spelling. This try is free.';return}
-  q.tried.push(guess);q.points-=priceOf('wrong');q.draft='';
-  q.note=`“${text}” is not the word. −${priceOf('wrong')} points.`;
+  q.tried.push(guess);q.points-=wrongPrice(q);q.draft='';
+  q.note=`“${text}” is not the word. −${wrongPrice(q)} points.`;
   if(q.points<=0)loseWord(false);
 }
 function loseWord(gaveUp){
@@ -143,10 +150,10 @@ function gameHome(){
     <h2>How to play</h2><ul class="rules">
       <li>Read the definition and type the word. There is no clock, and the fewer hints you use, the more it is worth.</li>
       <li>The first hint shows one box for each letter. Select the button or tap Shift. It costs 20% of the word’s points.</li>
-      <li>Each hint after that fills in one random letter and costs 10%, up to half of the letters.</li>
+      <li>Each hint after that fills in one random letter, until the whole word is open. The letters share the other 80%, so a fully opened word is worth nothing but costs no life.</li>
       <li>A wrong guess costs 10%. A small spelling slip is free.</li>
       <li>Words in a row earn a bonus, up to ${streakMost} points each.</li>
-      <li>You lose a life when you give up or a word runs out of points. The game ends after ${gameLives} lost lives.</li></ul></section>
+      <li>You lose a life when you give up or a wrong guess takes a word’s last points. The game ends after ${gameLives} lost lives.</li></ul></section>
   ${bestChart()}</div>`;
 }
 const livesView=()=>`<span class="lives" role="img" aria-label="${game.lives} of ${gameLives} lives left">${Array.from({length:gameLives},(_,i)=>`<span class="${i<game.lives?'on':''}">${icon('heart',20)}</span>`).join('')}</span>`;
@@ -167,21 +174,21 @@ function boxesView(q){
   return `<div class="gameBoxes" id="gameBoxes" role="img" aria-label="${esc(label)}">${groups}</div>`;
 }
 function gameQuestion(q){
-  const left=lettersLeft(q),kind=q.boxes?'letter':'boxes',able=canAfford(kind)&&(!q.boxes||left>0);
-  const label=!q.boxes?'Show the number of letters':left>0?'Show a random letter':'No more letters';
+  const able=lettersLeft(q)>0,price=hintPrice(q);
+  const label=!q.boxes?'Show the number of letters':able?'Show a random letter':'All letters are open';
   return `<section class="question" aria-labelledby="guessLabel"><h2 id="guessLabel">Which word is it?</h2>
     ${q.boxes?boxesView(q):''}
     <form id="guessForm"><div class="guessRow"><input id="guess" type="text" maxlength="60" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-labelledby="guessLabel" aria-describedby="guessNote" placeholder="Type your guess" value="${esc(q.draft)}">
       <button class="primary" type="submit">Guess</button></div>
       <p class="small ${q.bad?'bad':'muted'}" id="guessNote" role="status">${esc(q.note)}</p></form>
-    <button class="outline hintBuy" data-do="game-hint" aria-keyshortcuts="Shift" ${able?'':'disabled'}>${icon('light',19)}<span>${label}</span>${able?'<kbd aria-hidden="true">Shift</kbd>':''}${able?`<small>−${priceOf(kind)} points</small>`:''}</button>
+    <button class="outline hintBuy" data-do="game-hint" aria-keyshortcuts="Shift" ${able?'':'disabled'}>${icon('light',19)}<span>${label}</span>${able?'<kbd aria-hidden="true">Shift</kbd>':''}${able?`<small>${price?`−${price} points`:'Free'}</small>`:''}</button>
     <div class="row choiceActions"><span class="small muted">Worth <strong>${q.points}</strong> points now</span>
       <button class="textBtn" data-do="game-skip">Give up · lose a life</button></div></section>`;
 }
 function gameResult(q){
   const s=q.word.senses[q.si],r=q.result,last=!game.lives;
   return `<section class="report" tabindex="-1" aria-label="Answer">
-    <div class="flag ${r.won?'':'bad'}">${icon(r.won?'correct':'cross',21)}${r.won?`Correct! +${r.earned+r.bonus} points`:r.gaveUp?'You gave up · One life lost':'Out of points · One life lost'}</div>
+    <div class="flag ${r.won?'':'bad'}">${icon(r.won?'correct':'cross',21)}${r.won?r.earned?`Correct! +${r.earned+r.bonus} points`:'Correct, but no points left':r.gaveUp?'You gave up · One life lost':'Out of points · One life lost'}</div>
     <h2>${esc(q.word.term)}</h2>${pronunciation(q.word)}
     <div class="pos">${esc(s.pos)}${levelTag(q.word)}</div>
     ${r.bonus?`<p class="small muted">${r.earned} for the word and ${r.bonus} for ${game.streak} in a row</p>`:''}
