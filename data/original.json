@@ -821,6 +821,2476 @@
           "why": "A synthesis combines several ideas or findings into a coherent account."
         }
       ]
+    },
+    {
+      "id": "f07",
+      "title": "TOEFL 1 · What happened when",
+      "topic": "Verb tenses",
+      "questions": [
+        {
+          "n": 1,
+          "text": "Marie Curie ___ her second Nobel Prize in 1911, eight years after her first.",
+          "choices": [
+            "had won",
+            "has won",
+            "won",
+            "was winning"
+          ],
+          "answer": 2,
+          "why": "A finished event with a past date takes the simple past."
+        },
+        {
+          "n": 2,
+          "text": "Since the library opened in 1998, the town ___ almost twice as large.",
+          "choices": [
+            "has become",
+            "becomes",
+            "is becoming",
+            "became"
+          ],
+          "answer": 0,
+          "why": "“Since” plus a starting point connects the past to now, so use the present perfect."
+        },
+        {
+          "n": 3,
+          "text": "By the time the guests arrive tonight, we ___ dinner.",
+          "choices": [
+            "had finished cooking",
+            "will have finished cooking",
+            "finished cooking",
+            "have finished cooking"
+          ],
+          "answer": 1,
+          "why": "The cooking will be complete before a future moment. That is the future perfect."
+        },
+        {
+          "n": 4,
+          "text": "Ana ___ the violin for two hours when her neighbor finally knocked on the wall.",
+          "choices": [
+            "is playing",
+            "has been playing",
+            "plays",
+            "had been playing"
+          ],
+          "answer": 3,
+          "why": "An activity that continued up to a past moment takes the past perfect progressive."
+        },
+        {
+          "n": 5,
+          "text": "Look at those clouds. It ___ any minute now.",
+          "choices": [
+            "is going to rain",
+            "rained",
+            "rains",
+            "has rained"
+          ],
+          "answer": 0,
+          "why": "Use “be going to” for a prediction based on something you can see now."
+        },
+        {
+          "n": 6,
+          "text": "The teacher explained that water ___ at a lower temperature in the mountains.",
+          "choices": [
+            "has boiled",
+            "will have boiled",
+            "is boiling",
+            "boils"
+          ],
+          "answer": 3,
+          "why": "A general truth can stay in the simple present, even after a past verb such as “explained.”"
+        },
+        {
+          "n": 7,
+          "text": "I ___ the answer now, so you don’t need to explain it again.",
+          "choices": [
+            "am knowing",
+            "know",
+            "have been knowing",
+            "was knowing"
+          ],
+          "answer": 1,
+          "why": "“Know” describes a state, not an action, so it is not used in progressive forms."
+        },
+        {
+          "n": 8,
+          "text": "Before the printing press spread through Europe, scribes ___ books by hand.",
+          "choices": [
+            "have copied",
+            "will copy",
+            "copied",
+            "copy"
+          ],
+          "answer": 2,
+          "why": "This was a regular activity in a finished period, so use the simple past."
+        },
+        {
+          "n": 9,
+          "text": "He told us he ___ the report the day before.",
+          "choices": [
+            "has finished",
+            "had finished",
+            "finishes",
+            "will finish"
+          ],
+          "answer": 1,
+          "why": "The report was finished before he told us. Use the past perfect for the earlier of two past events."
+        },
+        {
+          "n": 10,
+          "text": "She promised that she ___ us as soon as her plane landed.",
+          "choices": [
+            "calls",
+            "has called",
+            "would call",
+            "will call"
+          ],
+          "answer": 2,
+          "why": "After a past verb such as “promised,” “will” changes to “would.”"
+        },
+        {
+          "n": 11,
+          "text": "We ___ dinner when the lights went out, so we finished it by candlelight.",
+          "choices": [
+            "were eating",
+            "eat",
+            "are eating",
+            "have eaten"
+          ],
+          "answer": 0,
+          "why": "The past progressive shows an action in progress when another event interrupted it."
+        },
+        {
+          "n": 12,
+          "text": "This is the first time I ___ a speech without notes.",
+          "choices": [
+            "give",
+            "had given",
+            "was giving",
+            "have given"
+          ],
+          "answer": 3,
+          "why": "After “This is the first time,” use the present perfect. “Had given” would need “That was the first time.”"
+        },
+        {
+          "n": 13,
+          "text": "Don’t call at nine tomorrow morning. I ___ an exam then.",
+          "choices": [
+            "will have taken",
+            "will be taking",
+            "have taken",
+            "took"
+          ],
+          "answer": 1,
+          "why": "The exam will be in progress at that future moment, so use the future progressive."
+        },
+        {
+          "n": 14,
+          "text": "The plant died because nobody ___ it for a month.",
+          "choices": [
+            "waters",
+            "has watered",
+            "had watered",
+            "will water"
+          ],
+          "answer": 2,
+          "why": "The lack of water came before the plant died, so use the past perfect."
+        },
+        {
+          "n": 15,
+          "text": "If you study a little every day, you ___ surprised by how much you remember in June.",
+          "choices": [
+            "will be",
+            "would have been",
+            "have been",
+            "were"
+          ],
+          "answer": 0,
+          "why": "A real future result takes “will” in the main clause and the simple present after “if.”"
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: My grandfather has moved to this city in 1965 and has lived here ever since.",
+          "choices": [
+            "has moved",
+            "in 1965",
+            "has lived",
+            "ever since"
+          ],
+          "answer": 0,
+          "why": "“In 1965” is a finished time, so it should be “moved.” “Has lived” is right because he still lives here."
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: When the bell rang, the students closed their books and run outside.",
+          "choices": [
+            "When",
+            "rang",
+            "closed",
+            "run"
+          ],
+          "answer": 3,
+          "why": "All the actions are in the past, so it should be “ran.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: I will text you as soon as the doctor will call me with the results.",
+          "choices": [
+            "will text",
+            "as soon as",
+            "will call",
+            "with the results"
+          ],
+          "answer": 2,
+          "why": "After time words such as “as soon as,” use the simple present for the future: “as soon as the doctor calls me.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: The museum is closed for repairs since March, but it will reopen next week.",
+          "choices": [
+            "is closed",
+            "for repairs",
+            "will reopen",
+            "next week"
+          ],
+          "answer": 0,
+          "why": "“Since March” needs the present perfect: “has been closed.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: Scientists used to believe that the continents has never moved.",
+          "choices": [
+            "used to believe",
+            "that",
+            "the continents",
+            "has never moved"
+          ],
+          "answer": 3,
+          "why": "“Continents” is plural and the belief is in the past, so it should be “had never moved.”"
+        }
+      ]
+    },
+    {
+      "id": "f08",
+      "title": "TOEFL 2 · One or many?",
+      "topic": "Subject–verb agreement",
+      "questions": [
+        {
+          "n": 1,
+          "text": "The quality of your questions ___ more than the number of them.",
+          "choices": [
+            "are mattering",
+            "matter",
+            "matters",
+            "have mattered"
+          ],
+          "answer": 2,
+          "why": "The subject is “quality,” which is singular. “Of your questions” does not change it."
+        },
+        {
+          "n": 2,
+          "text": "Each of the small habits ___ a little to the person you become.",
+          "choices": [
+            "adds",
+            "are adding",
+            "add",
+            "have added"
+          ],
+          "answer": 0,
+          "why": "“Each” is singular, even when a plural noun follows it."
+        },
+        {
+          "n": 3,
+          "text": "Neither the coach nor the players ___ ready to give up.",
+          "choices": [
+            "was",
+            "has been",
+            "is",
+            "were"
+          ],
+          "answer": 3,
+          "why": "With “neither … nor,” the verb agrees with the nearer subject. Here that is “players.”"
+        },
+        {
+          "n": 4,
+          "text": "The number of electric cars on our roads ___ every year.",
+          "choices": [
+            "are rising",
+            "is rising",
+            "have risen",
+            "rise"
+          ],
+          "answer": 1,
+          "why": "“The number of” is singular. Compare “a number of,” which is plural."
+        },
+        {
+          "n": 5,
+          "text": "A number of visitors ___ for the early tour.",
+          "choices": [
+            "is signing up",
+            "signs up",
+            "has signed up",
+            "have signed up"
+          ],
+          "answer": 3,
+          "why": "“A number of” means “several,” so the verb is plural."
+        },
+        {
+          "n": 6,
+          "text": "Physics ___ the only subject that kept me awake at night with questions.",
+          "choices": [
+            "are",
+            "was",
+            "were",
+            "have been"
+          ],
+          "answer": 1,
+          "why": "Names of school subjects such as “physics” end in “s” but are singular."
+        },
+        {
+          "n": 7,
+          "text": "Fifty dollars ___ too much to pay for a used umbrella.",
+          "choices": [
+            "have been",
+            "were",
+            "is",
+            "are"
+          ],
+          "answer": 2,
+          "why": "An amount of money seen as one sum takes a singular verb."
+        },
+        {
+          "n": 8,
+          "text": "The manager, along with her two assistants, ___ every complaint personally.",
+          "choices": [
+            "answers",
+            "answer",
+            "are answering",
+            "have answered"
+          ],
+          "answer": 0,
+          "why": "“Along with” does not add to the subject. The subject is still “the manager.”"
+        },
+        {
+          "n": 9,
+          "text": "Everybody who ___ early gets a seat by the window.",
+          "choices": [
+            "have come",
+            "come",
+            "comes",
+            "are coming"
+          ],
+          "answer": 2,
+          "why": "“Everybody” is singular, so “who” also takes a singular verb here."
+        },
+        {
+          "n": 10,
+          "text": "The news from the two villages ___ better than we had feared.",
+          "choices": [
+            "have been",
+            "are",
+            "were",
+            "was"
+          ],
+          "answer": 3,
+          "why": "“News” looks plural but always takes a singular verb."
+        },
+        {
+          "n": 11,
+          "text": "There ___ several good reasons to wait until spring.",
+          "choices": [
+            "has been",
+            "are",
+            "was",
+            "is"
+          ],
+          "answer": 1,
+          "why": "After “there,” the verb agrees with the noun that follows. “Reasons” is plural."
+        },
+        {
+          "n": 12,
+          "text": "Either the twins or their mother ___ the key.",
+          "choices": [
+            "has",
+            "were having",
+            "are having",
+            "have"
+          ],
+          "answer": 0,
+          "why": "With “either … or,” the verb agrees with the nearer subject. Here that is “their mother.”"
+        },
+        {
+          "n": 13,
+          "text": "My scissors ___ on the top shelf, behind the tape.",
+          "choices": [
+            "is",
+            "was",
+            "has been",
+            "are"
+          ],
+          "answer": 3,
+          "why": "Things with two joined parts, such as scissors and pants, take a plural verb."
+        },
+        {
+          "n": 14,
+          "text": "Reading old letters ___ her feel closer to her grandmother.",
+          "choices": [
+            "makes",
+            "make",
+            "have made",
+            "are making"
+          ],
+          "answer": 0,
+          "why": "The subject is the activity “reading,” not “letters.” An -ing subject is singular."
+        },
+        {
+          "n": 15,
+          "text": "Two thirds of the water in the tank ___ already evaporated.",
+          "choices": [
+            "have",
+            "are",
+            "has",
+            "were"
+          ],
+          "answer": 2,
+          "why": "With fractions, look at the noun after “of.” “Water” cannot be counted, so the verb is singular."
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: The box of old photographs were found behind the wardrobe last summer.",
+          "choices": [
+            "old photographs",
+            "were found",
+            "behind",
+            "last summer"
+          ],
+          "answer": 1,
+          "why": "The subject is “box,” so it should be “was found.”"
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: Not only the actors but also the director were nervous on opening night.",
+          "choices": [
+            "Not only",
+            "but also",
+            "were",
+            "on opening night"
+          ],
+          "answer": 2,
+          "why": "With “not only … but also,” the verb agrees with the nearer subject: “the director was.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: One of my friends speak four languages and teaches two of them.",
+          "choices": [
+            "One of",
+            "speak",
+            "teaches",
+            "two of them"
+          ],
+          "answer": 1,
+          "why": "The subject is “one,” so it should be “speaks.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: The jury has reached its decision, and the results is on the front page.",
+          "choices": [
+            "has reached",
+            "its decision",
+            "is",
+            "on the front page"
+          ],
+          "answer": 2,
+          "why": "“Results” is plural, so it should be “are.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: Everyone in both classes have read the story, but few students understood its ending.",
+          "choices": [
+            "have read",
+            "few students",
+            "understood",
+            "its ending"
+          ],
+          "answer": 0,
+          "why": "“Everyone” is singular, so it should be “has read.”"
+        }
+      ]
+    },
+    {
+      "id": "f09",
+      "title": "TOEFL 3 · Counting things",
+      "topic": "Nouns, articles and quantity",
+      "questions": [
+        {
+          "n": 1,
+          "text": "The professor gave us ___ useful advice before the exam.",
+          "choices": [
+            "an",
+            "several",
+            "many",
+            "some"
+          ],
+          "answer": 3,
+          "why": "“Advice” cannot be counted, so it does not follow “an,” “many” or “several.”"
+        },
+        {
+          "n": 2,
+          "text": "How ___ information do we really need to make a good choice?",
+          "choices": [
+            "much",
+            "few",
+            "many",
+            "several"
+          ],
+          "answer": 0,
+          "why": "“Information” cannot be counted. Use “how much” with it."
+        },
+        {
+          "n": 3,
+          "text": "He is ___ honest man, so his silence surprised us.",
+          "choices": [
+            "much",
+            "these",
+            "an",
+            "a"
+          ],
+          "answer": 2,
+          "why": "The “h” in “honest” is silent, so the word begins with a vowel sound and takes “an.”"
+        },
+        {
+          "n": 4,
+          "text": "___ Nile flows north through Egypt to the Mediterranean Sea.",
+          "choices": [
+            "A",
+            "The",
+            "An",
+            "Some"
+          ],
+          "answer": 1,
+          "why": "Names of rivers take “the.”"
+        },
+        {
+          "n": 5,
+          "text": "She plays ___ chess almost every evening with her father.",
+          "choices": [
+            "the",
+            "a",
+            "(no article)",
+            "an"
+          ],
+          "answer": 2,
+          "why": "Names of games and sports take no article."
+        },
+        {
+          "n": 6,
+          "text": "I finished this notebook. Could you lend me ___ one?",
+          "choices": [
+            "the others",
+            "others",
+            "other",
+            "another"
+          ],
+          "answer": 3,
+          "why": "“Another” means one more, and it goes with a singular noun or “one.”"
+        },
+        {
+          "n": 7,
+          "text": "I have two brothers. One is a nurse, and ___ is a pilot.",
+          "choices": [
+            "others",
+            "the other",
+            "another",
+            "other"
+          ],
+          "answer": 1,
+          "why": "When only two exist, “the other” names the one that remains."
+        },
+        {
+          "n": 8,
+          "text": "Some people learn by listening, and ___ learn by writing things down.",
+          "choices": [
+            "others",
+            "the other",
+            "another",
+            "other"
+          ],
+          "answer": 0,
+          "why": "“Others” stands alone and means “other people.” “Other” would need a noun after it."
+        },
+        {
+          "n": 9,
+          "text": "There are ___ mistakes in this version than in the last one, so you are improving.",
+          "choices": [
+            "much",
+            "less",
+            "little",
+            "fewer"
+          ],
+          "answer": 3,
+          "why": "Mistakes can be counted, so use “fewer.” “Less” goes with things you cannot count."
+        },
+        {
+          "n": 10,
+          "text": "We have only ___ milk left, so buy some on the way home.",
+          "choices": [
+            "a little",
+            "few",
+            "a few",
+            "many"
+          ],
+          "answer": 0,
+          "why": "Milk cannot be counted, so use “a little.”"
+        },
+        {
+          "n": 11,
+          "text": "The dentist told him that two of his ___ needed repair.",
+          "choices": [
+            "tooth",
+            "teeths",
+            "teeth",
+            "tooths"
+          ],
+          "answer": 2,
+          "why": "“Tooth” has an irregular plural, “teeth.”"
+        },
+        {
+          "n": 12,
+          "text": "The scientists observed several strange ___ in the night sky.",
+          "choices": [
+            "a phenomenon",
+            "phenomena",
+            "phenomenon",
+            "phenomenas"
+          ],
+          "answer": 1,
+          "why": "“Phenomena” is the plural of “phenomenon.” “Several” needs a plural noun."
+        },
+        {
+          "n": 13,
+          "text": "The injured climber was taken to the nearest hospital by ___.",
+          "choices": [
+            "a helicopter",
+            "helicopter",
+            "the helicopter",
+            "helicopters"
+          ],
+          "answer": 1,
+          "why": "After “by,” a means of transport takes no article and stays singular."
+        },
+        {
+          "n": 14,
+          "text": "We need two more ___ for the new office.",
+          "choices": [
+            "pieces of furnitures",
+            "furnitures",
+            "furniture",
+            "pieces of furniture"
+          ],
+          "answer": 3,
+          "why": "“Furniture” cannot be counted and has no plural. Count it with “pieces of.”"
+        },
+        {
+          "n": 15,
+          "text": "He bought a ___ of bread and a jar of honey.",
+          "choices": [
+            "sheet",
+            "bar",
+            "loaf",
+            "bunch"
+          ],
+          "answer": 2,
+          "why": "We count bread in loaves or slices. “Sheet” goes with paper, “bar” with soap and “bunch” with flowers."
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: She gave me an useful map and a list of the best cafes.",
+          "choices": [
+            "gave me",
+            "an useful",
+            "a list",
+            "the best"
+          ],
+          "answer": 1,
+          "why": "“Useful” begins with a “y” sound, so it should be “a useful map.”"
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: Too much tourists visit the old town in August, and the streets become crowded.",
+          "choices": [
+            "Too much",
+            "visit",
+            "in August",
+            "become crowded"
+          ],
+          "answer": 0,
+          "why": "Tourists can be counted, so it should be “too many.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: The two childrens wanted the same toy, but only one of them asked for it.",
+          "choices": [
+            "childrens",
+            "the same",
+            "one of them",
+            "asked for"
+          ],
+          "answer": 0,
+          "why": "“Children” is already plural and takes no “s.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: The moon has no air, so a person there would hear no sounds, not even a echo.",
+          "choices": [
+            "no air",
+            "a person",
+            "no sounds",
+            "a echo"
+          ],
+          "answer": 3,
+          "why": "“Echo” begins with a vowel sound, so it should be “an echo.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: Most of the homeworks was easy, but the last exercise took me an hour.",
+          "choices": [
+            "Most of",
+            "homeworks",
+            "the last",
+            "an hour"
+          ],
+          "answer": 1,
+          "why": "“Homework” cannot be counted and has no plural."
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "title": "TOEFL 4 · Who, whose and whom",
+      "topic": "Pronouns and relative clauses",
+      "questions": [
+        {
+          "n": 1,
+          "text": "Between you and ___, I think the first plan was better.",
+          "choices": [
+            "mine",
+            "my",
+            "I",
+            "me"
+          ],
+          "answer": 3,
+          "why": "“Between” is a preposition, so it needs an object pronoun."
+        },
+        {
+          "n": 2,
+          "text": "The director invited Leyla and ___ to the rehearsal.",
+          "choices": [
+            "his",
+            "him",
+            "they",
+            "he"
+          ],
+          "answer": 1,
+          "why": "The pronoun is the object of “invited.” Try it without “Leyla and”: “invited him.”"
+        },
+        {
+          "n": 3,
+          "text": "Your handwriting is neat, but ___ is almost impossible to read.",
+          "choices": [
+            "me",
+            "myself",
+            "mine",
+            "my"
+          ],
+          "answer": 2,
+          "why": "“Mine” replaces “my handwriting.” “My” would need a noun after it."
+        },
+        {
+          "n": 4,
+          "text": "The cat cleaned ___ carefully after its meal.",
+          "choices": [
+            "itself",
+            "its",
+            "it",
+            "it’s"
+          ],
+          "answer": 0,
+          "why": "The cat does the action to itself, so use a reflexive pronoun."
+        },
+        {
+          "n": 5,
+          "text": "They built the whole house by ___.",
+          "choices": [
+            "themselves",
+            "theirselves",
+            "them",
+            "themself"
+          ],
+          "answer": 0,
+          "why": "“By themselves” means without help. “Theirselves” is not standard English."
+        },
+        {
+          "n": 6,
+          "text": "The man ___ found my wallet refused to take a reward.",
+          "choices": [
+            "whose",
+            "who",
+            "which",
+            "whom"
+          ],
+          "answer": 1,
+          "why": "The pronoun is the subject of “found” and refers to a person, so use “who.”"
+        },
+        {
+          "n": 7,
+          "text": "The woman ___ we met on the train turned out to be a judge.",
+          "choices": [
+            "whose",
+            "what",
+            "which",
+            "whom"
+          ],
+          "answer": 3,
+          "why": "The pronoun is the object of “met”: we met her. Formal English uses “whom.”"
+        },
+        {
+          "n": 8,
+          "text": "A good friend is someone ___ advice you can hear without feeling small.",
+          "choices": [
+            "who",
+            "whom",
+            "whose",
+            "that"
+          ],
+          "answer": 2,
+          "why": "“Whose” shows possession before a noun: the friend’s advice."
+        },
+        {
+          "n": 9,
+          "text": "___ arrives first should turn on the heating.",
+          "choices": [
+            "Whomever",
+            "Whoever",
+            "Whose",
+            "Whom"
+          ],
+          "answer": 1,
+          "why": "“Whoever” is the subject of “arrives.” It means “the person who.”"
+        },
+        {
+          "n": 10,
+          "text": "The company changed ___ name twice in ten years.",
+          "choices": [
+            "it’s",
+            "itself",
+            "its",
+            "it"
+          ],
+          "answer": 2,
+          "why": "“Its” shows possession. “It’s” means “it is” or “it has.”"
+        },
+        {
+          "n": 11,
+          "text": "I appreciated ___ helping me with the translation.",
+          "choices": [
+            "your",
+            "you’re",
+            "yours",
+            "yourself"
+          ],
+          "answer": 0,
+          "why": "In formal English, a possessive comes before an -ing form used as a noun."
+        },
+        {
+          "n": 12,
+          "text": "We visited the house ___ Mozart was born.",
+          "choices": [
+            "which",
+            "whose",
+            "that",
+            "where"
+          ],
+          "answer": 3,
+          "why": "“Where” means “in which.” He was born in the house."
+        },
+        {
+          "n": 13,
+          "text": "This is the best advice ___ I have ever received.",
+          "choices": [
+            "that",
+            "whose",
+            "what",
+            "who"
+          ],
+          "answer": 0,
+          "why": "After a superlative such as “the best,” use “that” or no pronoun at all. “What” cannot follow a noun this way."
+        },
+        {
+          "n": 14,
+          "text": "He passed every exam, ___ surprised even his parents.",
+          "choices": [
+            "what",
+            "it",
+            "that",
+            "which"
+          ],
+          "answer": 3,
+          "why": "“Which” after a comma can refer to the whole idea before it. “That” cannot follow the comma here."
+        },
+        {
+          "n": 15,
+          "text": "If anyone calls, ask ___ to leave a message.",
+          "choices": [
+            "theirs",
+            "they",
+            "them",
+            "their"
+          ],
+          "answer": 2,
+          "why": "The pronoun is the object of “ask.” “Them” can refer to one person when we don’t know who it is."
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: After the war, him and his brother opened a small bakery near the station.",
+          "choices": [
+            "After the war",
+            "him",
+            "opened",
+            "near"
+          ],
+          "answer": 1,
+          "why": "The pronoun is part of the subject, so it should be “he and his brother.”"
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: I finally returned the book what you lent me last winter.",
+          "choices": [
+            "finally",
+            "returned",
+            "what",
+            "lent me"
+          ],
+          "answer": 2,
+          "why": "“What” cannot follow the noun it describes. Say “the book that you lent me.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: The woman next door, which speaks five languages, learned them all after turning forty.",
+          "choices": [
+            "next door",
+            "which",
+            "them all",
+            "after turning"
+          ],
+          "answer": 1,
+          "why": "“Which” is for things. For a person, use “who.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: When it heard our voices at the door, the dog wagged it’s tail.",
+          "choices": [
+            "heard",
+            "our voices",
+            "wagged",
+            "it’s"
+          ],
+          "answer": 3,
+          "why": "“It’s” means “it is.” The possessive is “its.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: The speaker that we heard her last night has written three books.",
+          "choices": [
+            "The speaker",
+            "heard her",
+            "last night",
+            "has written"
+          ],
+          "answer": 1,
+          "why": "“That” is already the object of “heard,” so “her” repeats it. Say “that we heard.”"
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "title": "TOEFL 5 · To do or doing?",
+      "topic": "Infinitives and -ing forms",
+      "questions": [
+        {
+          "n": 1,
+          "text": "She has decided ___ the job in Oslo.",
+          "choices": [
+            "to accept",
+            "accept",
+            "accepting",
+            "accepted"
+          ],
+          "answer": 0,
+          "why": "“Decide” is followed by “to” plus the base verb."
+        },
+        {
+          "n": 2,
+          "text": "Do you mind ___ the window? It’s cold in here.",
+          "choices": [
+            "closed",
+            "to close",
+            "close",
+            "closing"
+          ],
+          "answer": 3,
+          "why": "“Mind” is followed by an -ing form."
+        },
+        {
+          "n": 3,
+          "text": "The teacher made us ___ the paragraph again.",
+          "choices": [
+            "rewriting",
+            "rewrote",
+            "rewrite",
+            "to rewrite"
+          ],
+          "answer": 2,
+          "why": "After “make” plus a person, use the base verb without “to.”"
+        },
+        {
+          "n": 4,
+          "text": "We got a mechanic ___ the brakes before the trip.",
+          "choices": [
+            "check",
+            "to check",
+            "checked",
+            "checks"
+          ],
+          "answer": 1,
+          "why": "“Get” plus a person takes “to”: get someone to do something."
+        },
+        {
+          "n": 5,
+          "text": "I need to have my passport ___ before June.",
+          "choices": [
+            "renew",
+            "renewed",
+            "renewing",
+            "to renew"
+          ],
+          "answer": 1,
+          "why": "“Have something done” means that somebody else does it for you. Use the past participle."
+        },
+        {
+          "n": 6,
+          "text": "This shirt needs ___ before the interview.",
+          "choices": [
+            "to ironing",
+            "iron",
+            "ironing",
+            "to iron"
+          ],
+          "answer": 2,
+          "why": "When a thing needs something done to it, use “needs” plus -ing or “needs to be ironed.”"
+        },
+        {
+          "n": 7,
+          "text": "He is used to ___ up before sunrise.",
+          "choices": [
+            "have got",
+            "got",
+            "get",
+            "getting"
+          ],
+          "answer": 3,
+          "why": "“Be used to” means “be accustomed to,” and an -ing form follows it."
+        },
+        {
+          "n": 8,
+          "text": "As a child, she used to ___ stones from every beach she visited.",
+          "choices": [
+            "collect",
+            "collecting",
+            "be collected",
+            "collected"
+          ],
+          "answer": 0,
+          "why": "“Used to” plus the base verb describes a past habit. Compare “be used to doing.”"
+        },
+        {
+          "n": 9,
+          "text": "They are looking forward to ___ you in person.",
+          "choices": [
+            "met",
+            "have met",
+            "meet",
+            "meeting"
+          ],
+          "answer": 3,
+          "why": "In “look forward to,” “to” is a preposition, so an -ing form follows it."
+        },
+        {
+          "n": 10,
+          "text": "Thank you for ___ my letter so quickly.",
+          "choices": [
+            "to answer",
+            "answering",
+            "answer",
+            "answered"
+          ],
+          "answer": 1,
+          "why": "After a preposition such as “for,” use an -ing form."
+        },
+        {
+          "n": 11,
+          "text": "The manager let me ___ early on Friday.",
+          "choices": [
+            "leave",
+            "to leave",
+            "leaving",
+            "left"
+          ],
+          "answer": 0,
+          "why": "After “let” plus a person, use the base verb without “to.”"
+        },
+        {
+          "n": 12,
+          "text": "I’ll never forget ___ the ocean for the first time when I was nine.",
+          "choices": [
+            "saw",
+            "to see",
+            "seeing",
+            "see"
+          ],
+          "answer": 2,
+          "why": "“Forget doing” is about a memory. “Forget to do” means failing to do something."
+        },
+        {
+          "n": 13,
+          "text": "Please remember ___ the door when you go out tonight.",
+          "choices": [
+            "to lock",
+            "lock",
+            "locked",
+            "locking"
+          ],
+          "answer": 0,
+          "why": "“Remember to do” means not forgetting a task. “Remember doing” is about a memory."
+        },
+        {
+          "n": 14,
+          "text": "___ a language well takes patience, not talent alone.",
+          "choices": [
+            "Learn",
+            "Learned",
+            "To learning",
+            "Learning"
+          ],
+          "answer": 3,
+          "why": "An -ing form can be the subject of a sentence."
+        },
+        {
+          "n": 15,
+          "text": "The joke was so silly that I couldn’t help ___.",
+          "choices": [
+            "laughed",
+            "laughing",
+            "to laugh",
+            "to laughing"
+          ],
+          "answer": 1,
+          "why": "“Can’t help” is followed by an -ing form. It means you cannot stop yourself."
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: He suggested to take the earlier train because the last one is often late.",
+          "choices": [
+            "suggested",
+            "to take",
+            "because",
+            "is often"
+          ],
+          "answer": 1,
+          "why": "“Suggest” is followed by an -ing form: “suggested taking.”"
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: I never regretted listening to my teacher, who encouraged me study abroad.",
+          "choices": [
+            "regretted",
+            "listening",
+            "who",
+            "study"
+          ],
+          "answer": 3,
+          "why": "“Encourage” plus a person takes “to”: “encouraged me to study.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: The bridge was build in 1890 and has been repaired three times since then.",
+          "choices": [
+            "was build",
+            "in 1890",
+            "has been repaired",
+            "since then"
+          ],
+          "answer": 0,
+          "why": "The past participle of “build” is “built.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: By avoiding to speak in class, he missed the chance to improve.",
+          "choices": [
+            "By",
+            "to speak",
+            "missed",
+            "to improve"
+          ],
+          "answer": 1,
+          "why": "“Avoid” is followed by an -ing form: “avoiding speaking.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: She stopped at the market for buying some fruit before going home.",
+          "choices": [
+            "stopped",
+            "at the market",
+            "for buying",
+            "before going"
+          ],
+          "answer": 2,
+          "why": "To give the purpose of an action, use an infinitive: “to buy some fruit.”"
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "title": "TOEFL 6 · Questions and word order",
+      "topic": "Questions, negatives and inversion",
+      "questions": [
+        {
+          "n": 1,
+          "text": "Excuse me, do you know where ___?",
+          "choices": [
+            "does the station be",
+            "the station be",
+            "the station is",
+            "is the station"
+          ],
+          "answer": 2,
+          "why": "A question inside another question uses normal word order: subject, then verb."
+        },
+        {
+          "n": 2,
+          "text": "You haven’t met my cousin, ___?",
+          "choices": [
+            "do you",
+            "did you",
+            "haven’t you",
+            "have you"
+          ],
+          "answer": 3,
+          "why": "A negative statement takes a positive tag with the same helping verb."
+        },
+        {
+          "n": 3,
+          "text": "Let’s take a short break, ___?",
+          "choices": [
+            "do we",
+            "shall we",
+            "will we",
+            "don’t we"
+          ],
+          "answer": 1,
+          "why": "The usual tag after “let’s” is “shall we.”"
+        },
+        {
+          "n": 4,
+          "text": "I don’t like crowded beaches, and ___ does my husband.",
+          "choices": [
+            "neither",
+            "either",
+            "so",
+            "too"
+          ],
+          "answer": 0,
+          "why": "To agree with a negative statement, use “neither” before the helping verb."
+        },
+        {
+          "n": 5,
+          "text": "Omar can speak Arabic, and ___.",
+          "choices": [
+            "so does his wife",
+            "so can his wife",
+            "neither can his wife",
+            "so his wife can"
+          ],
+          "answer": 1,
+          "why": "After “so,” the helping verb comes before the subject, and it repeats “can.”"
+        },
+        {
+          "n": 6,
+          "text": "She didn’t enjoy the film, and I didn’t ___.",
+          "choices": [
+            "so",
+            "neither",
+            "too",
+            "either"
+          ],
+          "answer": 3,
+          "why": "After a negative verb, use “either.” “Neither” would make a double negative."
+        },
+        {
+          "n": 7,
+          "text": "Never before ___ such a quiet audience.",
+          "choices": [
+            "had he seen",
+            "he has seen",
+            "he saw",
+            "he had seen"
+          ],
+          "answer": 0,
+          "why": "When “never” opens the sentence, the helping verb comes before the subject."
+        },
+        {
+          "n": 8,
+          "text": "Not until she left home ___ how much her mother had done.",
+          "choices": [
+            "she realized",
+            "realized she",
+            "did she realize",
+            "she did realize"
+          ],
+          "answer": 2,
+          "why": "After an opening with “not until,” the main clause uses question word order."
+        },
+        {
+          "n": 9,
+          "text": "Hardly ___ asleep when the alarm rang.",
+          "choices": [
+            "I had fallen",
+            "had I fallen",
+            "have I fallen",
+            "I fell"
+          ],
+          "answer": 1,
+          "why": "After “hardly” at the start, the helping verb comes first. The past perfect marks the earlier event."
+        },
+        {
+          "n": 10,
+          "text": "Only after the test ___ that the second page was missing.",
+          "choices": [
+            "noticed we",
+            "we noticed",
+            "did we notice",
+            "we did notice"
+          ],
+          "answer": 2,
+          "why": "When “only after” opens the sentence, the main clause uses question word order."
+        },
+        {
+          "n": 11,
+          "text": "___ did it take you to finish the puzzle?",
+          "choices": [
+            "How old",
+            "How often",
+            "How far",
+            "How long"
+          ],
+          "answer": 3,
+          "why": "“How long” asks about an amount of time."
+        },
+        {
+          "n": 12,
+          "text": "I have ___ enough time to eat, let alone cook.",
+          "choices": [
+            "hardly",
+            "hardly no",
+            "not hardly",
+            "hardly not"
+          ],
+          "answer": 0,
+          "why": "“Hardly” is already negative in meaning, so do not add another negative word."
+        },
+        {
+          "n": 13,
+          "text": "He said ___ about the accident, so we are still guessing.",
+          "choices": [
+            "none",
+            "nothing",
+            "anything",
+            "not anything"
+          ],
+          "answer": 1,
+          "why": "“Nothing” makes the sentence negative by itself. “Anything” would need “didn’t say.”"
+        },
+        {
+          "n": 14,
+          "text": "At the top of the hill ___ an old stone tower.",
+          "choices": [
+            "stand",
+            "it stands",
+            "standing",
+            "stands"
+          ],
+          "answer": 3,
+          "why": "When a place comes first, the verb can come before the subject. The subject, “tower,” is singular."
+        },
+        {
+          "n": 15,
+          "text": "Nobody told the new students about the trip, ___?",
+          "choices": [
+            "did they",
+            "have they",
+            "didn’t they",
+            "hasn’t he"
+          ],
+          "answer": 0,
+          "why": "“Nobody” is negative, so the tag is positive. Use “they” to refer to “nobody.”"
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: Can you tell me what time does the last bus leave?",
+          "choices": [
+            "Can you",
+            "tell me",
+            "what time",
+            "does the last bus leave"
+          ],
+          "answer": 3,
+          "why": "Inside another question, use normal word order: “what time the last bus leaves.”"
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: Rarely we see stars so clearly in the middle of a large city.",
+          "choices": [
+            "Rarely",
+            "we see",
+            "so clearly",
+            "a large city"
+          ],
+          "answer": 1,
+          "why": "When “rarely” opens the sentence, the helping verb comes before the subject: “do we see.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: I couldn’t find no clean cups, so I washed two of them.",
+          "choices": [
+            "couldn’t find",
+            "no",
+            "so",
+            "two of them"
+          ],
+          "answer": 1,
+          "why": "“Couldn’t” and “no” make a double negative. Say “couldn’t find any clean cups.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: Why you didn’t tell us that the meeting had been moved to Monday?",
+          "choices": [
+            "Why",
+            "you didn’t tell",
+            "had been moved",
+            "to Monday"
+          ],
+          "answer": 1,
+          "why": "In a direct question, the helping verb comes before the subject: “Why didn’t you tell us?”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: Nor the rain nor the cold could stop the runners from finishing the race.",
+          "choices": [
+            "Nor the rain",
+            "nor the cold",
+            "could stop",
+            "from finishing"
+          ],
+          "answer": 0,
+          "why": "The pair is “neither … nor,” so it should be “Neither the rain nor the cold.”"
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "title": "TOEFL 7 · If, wish and should",
+      "topic": "Conditionals, modals and the subjunctive",
+      "questions": [
+        {
+          "n": 1,
+          "text": "If pure water ___ below zero degrees Celsius, it usually freezes.",
+          "choices": [
+            "cools",
+            "would cool",
+            "cooled",
+            "will cool"
+          ],
+          "answer": 0,
+          "why": "For general truths, use the simple present in both parts."
+        },
+        {
+          "n": 2,
+          "text": "If I were you, I ___ him the truth tonight.",
+          "choices": [
+            "will tell",
+            "would tell",
+            "would have told",
+            "told"
+          ],
+          "answer": 1,
+          "why": "“If I were you” is unreal and about now or the future. The main clause takes “would” plus the base verb."
+        },
+        {
+          "n": 3,
+          "text": "If they had left ten minutes earlier, they ___ the train.",
+          "choices": [
+            "had caught",
+            "will catch",
+            "would catch",
+            "would have caught"
+          ],
+          "answer": 3,
+          "why": "An unreal past condition takes “had” plus participle, then “would have” plus participle."
+        },
+        {
+          "n": 4,
+          "text": "I wish I ___ more time to read these days.",
+          "choices": [
+            "have",
+            "have had",
+            "had",
+            "will have"
+          ],
+          "answer": 2,
+          "why": "After “wish,” use a past form for something that is not true now."
+        },
+        {
+          "n": 5,
+          "text": "The doctor recommended that he ___ more sleep.",
+          "choices": [
+            "get",
+            "getting",
+            "to get",
+            "gets"
+          ],
+          "answer": 0,
+          "why": "After “recommend that,” formal American English uses the base verb for every subject."
+        },
+        {
+          "n": 6,
+          "text": "It is essential that every passenger ___ a seat belt.",
+          "choices": [
+            "wearing",
+            "to wear",
+            "wear",
+            "wears"
+          ],
+          "answer": 2,
+          "why": "After “it is essential that,” formal American English uses the base verb."
+        },
+        {
+          "n": 7,
+          "text": "I would rather you ___ smoke in the car.",
+          "choices": [
+            "won’t",
+            "not to",
+            "aren’t",
+            "didn’t"
+          ],
+          "answer": 3,
+          "why": "When “would rather” is followed by another person, use a past form for the present or future."
+        },
+        {
+          "n": 8,
+          "text": "She would rather ___ at home than go to a noisy party.",
+          "choices": [
+            "staying",
+            "stay",
+            "to stay",
+            "stayed"
+          ],
+          "answer": 1,
+          "why": "“Would rather” is followed by the base verb when the subject stays the same."
+        },
+        {
+          "n": 9,
+          "text": "The ground is wet everywhere. It ___ last night.",
+          "choices": [
+            "should rain",
+            "can’t have rained",
+            "must rain",
+            "must have rained"
+          ],
+          "answer": 3,
+          "why": "“Must have” plus participle is a logical conclusion about the past."
+        },
+        {
+          "n": 10,
+          "text": "You ___ have told me earlier. Now it is too late to help.",
+          "choices": [
+            "ought",
+            "had",
+            "should",
+            "shall"
+          ],
+          "answer": 2,
+          "why": "“Should have” plus participle criticizes something that was not done. “Ought” would need “to.”"
+        },
+        {
+          "n": 11,
+          "text": "___ you need any help, call this number.",
+          "choices": [
+            "Had",
+            "Should",
+            "Would",
+            "Did"
+          ],
+          "answer": 1,
+          "why": "“Should you need” is a formal way to say “if you need.”"
+        },
+        {
+          "n": 12,
+          "text": "He talks as if he ___ the owner, but he started work here last week.",
+          "choices": [
+            "were",
+            "has been",
+            "be",
+            "will be"
+          ],
+          "answer": 0,
+          "why": "After “as if,” “were” shows that the idea is not true."
+        },
+        {
+          "n": 13,
+          "text": "You had better ___ an umbrella. The sky is turning black.",
+          "choices": [
+            "took",
+            "taking",
+            "to take",
+            "take"
+          ],
+          "answer": 3,
+          "why": "“Had better” is followed by the base verb without “to.”"
+        },
+        {
+          "n": 14,
+          "text": "We can’t enter the lab ___ we wear safety glasses.",
+          "choices": [
+            "unless",
+            "so that",
+            "because",
+            "if"
+          ],
+          "answer": 0,
+          "why": "“Unless” means “if not.” Without the glasses, we can’t enter."
+        },
+        {
+          "n": 15,
+          "text": "If she had saved a little every month, she ___ worried about money now.",
+          "choices": [
+            "will not be",
+            "would not have been",
+            "would not be",
+            "is not"
+          ],
+          "answer": 2,
+          "why": "The condition is in the past, but “now” puts the result in the present. Use “would” plus the base verb."
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: I would sing on that stage tonight if I would have more courage.",
+          "choices": [
+            "would sing",
+            "on that stage",
+            "tonight",
+            "would have"
+          ],
+          "answer": 3,
+          "why": "“Would” does not belong in this “if” clause. Say “if I had more courage.”"
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: The committee insisted that the report is rewritten before the vote.",
+          "choices": [
+            "insisted",
+            "that",
+            "is rewritten",
+            "before the vote"
+          ],
+          "answer": 2,
+          "why": "“Insist that” is a demand here, so use the base form: “be rewritten.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: You must to finish the form before you can borrow any books.",
+          "choices": [
+            "must to finish",
+            "before",
+            "can borrow",
+            "any books"
+          ],
+          "answer": 0,
+          "why": "“Must” is followed by the base verb without “to”: “must finish.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: If he had asked me yesterday, I would helped him with the boxes.",
+          "choices": [
+            "had asked",
+            "yesterday",
+            "would helped",
+            "with the boxes"
+          ],
+          "answer": 2,
+          "why": "An unreal past result needs “would have” plus participle: “would have helped.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: We agreed to meet at noon, but she might has forgotten.",
+          "choices": [
+            "agreed",
+            "to meet",
+            "at noon",
+            "might has forgotten"
+          ],
+          "answer": 3,
+          "why": "After “might,” always use “have,” never “has”: “might have forgotten.”"
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "title": "TOEFL 8 · More, most and enough",
+      "topic": "Comparisons, adjectives and adverbs",
+      "questions": [
+        {
+          "n": 1,
+          "text": "The sooner you begin, ___ you will finish.",
+          "choices": [
+            "the soonest",
+            "soon",
+            "the sooner",
+            "sooner"
+          ],
+          "answer": 2,
+          "why": "Two changes that go together use “the” plus a comparative in both parts."
+        },
+        {
+          "n": 2,
+          "text": "Today’s lecture was ___ than yesterday’s.",
+          "choices": [
+            "most interesting",
+            "more interesting",
+            "more interested",
+            "the most interesting"
+          ],
+          "answer": 1,
+          "why": "“Than” needs a comparative. The lecture causes interest, so it is “interesting.”"
+        },
+        {
+          "n": 3,
+          "text": "Of the three routes, this one is ___.",
+          "choices": [
+            "shorter",
+            "more short",
+            "the shorter",
+            "the shortest"
+          ],
+          "answer": 3,
+          "why": "To compare three or more things, use the superlative."
+        },
+        {
+          "n": 4,
+          "text": "Of the two sisters, Nina is ___.",
+          "choices": [
+            "the taller",
+            "tallest",
+            "the tallest",
+            "more tall"
+          ],
+          "answer": 0,
+          "why": "To pick one of only two, formal English uses “the” plus a comparative."
+        },
+        {
+          "n": 5,
+          "text": "This coat costs twice ___ that one.",
+          "choices": [
+            "much as",
+            "as much as",
+            "more than",
+            "as many as"
+          ],
+          "answer": 1,
+          "why": "After “twice” or “three times,” use “as much as” or “as many as.” Cost is not counted, so use “much.”"
+        },
+        {
+          "n": 6,
+          "text": "The soup smells ___.",
+          "choices": [
+            "wonder",
+            "wonderfully",
+            "wonderful",
+            "wonders"
+          ],
+          "answer": 2,
+          "why": "“Smell” links the soup to a quality here, so an adjective follows it."
+        },
+        {
+          "n": 7,
+          "text": "He speaks so ___ that everyone leans in to hear him.",
+          "choices": [
+            "softly",
+            "softness",
+            "softer",
+            "soft"
+          ],
+          "answer": 0,
+          "why": "An adverb describes how someone speaks."
+        },
+        {
+          "n": 8,
+          "text": "The box was ___ heavy that two people could not lift it.",
+          "choices": [
+            "very",
+            "too",
+            "such",
+            "so"
+          ],
+          "answer": 3,
+          "why": "Use “so” before an adjective and “that” before the result."
+        },
+        {
+          "n": 9,
+          "text": "It was ___ a clear night that we could see the Milky Way.",
+          "choices": [
+            "such",
+            "so",
+            "very",
+            "too"
+          ],
+          "answer": 0,
+          "why": "Use “such a” before an adjective plus a noun. With “so,” the order is “so clear a night.”"
+        },
+        {
+          "n": 10,
+          "text": "The water isn’t ___ to swim in.",
+          "choices": [
+            "warmly enough",
+            "so warm",
+            "warm enough",
+            "enough warm"
+          ],
+          "answer": 2,
+          "why": "“Enough” comes after an adjective but before a noun."
+        },
+        {
+          "n": 11,
+          "text": "The movie was so ___ that I fell asleep.",
+          "choices": [
+            "bore",
+            "boredom",
+            "bored",
+            "boring"
+          ],
+          "answer": 3,
+          "why": "The -ing adjective describes the cause of the feeling. The viewer is “bored.”"
+        },
+        {
+          "n": 12,
+          "text": "The ___ letter had been lying under the rug for years.",
+          "choices": [
+            "forget",
+            "forgotten",
+            "forgetting",
+            "forgot"
+          ],
+          "answer": 1,
+          "why": "Somebody forgot the letter, so use the past participle as an adjective."
+        },
+        {
+          "n": 13,
+          "text": "She moved into a ___ apartment near the park.",
+          "choices": [
+            "two-bedroom",
+            "second-bedroom",
+            "two-bedrooms",
+            "two-bedroom’s"
+          ],
+          "answer": 0,
+          "why": "In a hyphenated adjective before a noun, the counted noun stays singular."
+        },
+        {
+          "n": 14,
+          "text": "The population of Canada is smaller than ___ of Japan.",
+          "choices": [
+            "one",
+            "it",
+            "that",
+            "those"
+          ],
+          "answer": 2,
+          "why": "“That” replaces “the population,” so population is compared with population."
+        },
+        {
+          "n": 15,
+          "text": "Our new neighbor is as ___ as he is generous.",
+          "choices": [
+            "more funny",
+            "funny",
+            "funnier",
+            "funniest"
+          ],
+          "answer": 1,
+          "why": "Between “as” and “as,” use the plain form of the adjective."
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: This is the most easiest recipe in the book, and it tastes delicious.",
+          "choices": [
+            "most easiest",
+            "in the book",
+            "it tastes",
+            "delicious"
+          ],
+          "answer": 0,
+          "why": "“Easiest” is already a superlative, so “most” is not needed."
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: Because she had slept well the night before, she did good on the exam.",
+          "choices": [
+            "had slept",
+            "well",
+            "the night before",
+            "did good"
+          ],
+          "answer": 3,
+          "why": "“Good” is an adjective. The adverb is “well”: “she did well.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: My brother drives more careful than I do, especially at night.",
+          "choices": [
+            "drives",
+            "more careful",
+            "than I do",
+            "especially"
+          ],
+          "answer": 1,
+          "why": "The word describes how he drives, so it should be the adverb: “more carefully.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: The mountains here are higher than the other region we visited.",
+          "choices": [
+            "The mountains",
+            "are higher",
+            "than the other region",
+            "visited"
+          ],
+          "answer": 2,
+          "why": "Mountains are compared with a region. Say “than those in the other region.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: Although the flight was long and tiring, he was exciting about the trip.",
+          "choices": [
+            "Although",
+            "long",
+            "tiring",
+            "exciting"
+          ],
+          "answer": 3,
+          "why": "He felt the excitement, so it should be “excited.”"
+        }
+      ]
+    },
+    {
+      "id": "f15",
+      "title": "TOEFL 9 · Clear and balanced sentences",
+      "topic": "Connectors and style",
+      "questions": [
+        {
+          "n": 1,
+          "text": "The match was canceled ___ the heavy snow.",
+          "choices": [
+            "although",
+            "because",
+            "because of",
+            "so that"
+          ],
+          "answer": 2,
+          "why": "“Because of” comes before a noun. “Because” needs a subject and a verb."
+        },
+        {
+          "n": 2,
+          "text": "___ the road was icy, nobody was hurt.",
+          "choices": [
+            "Despite",
+            "Although",
+            "Because of",
+            "In spite of"
+          ],
+          "answer": 1,
+          "why": "“Although” introduces a clause with a subject and a verb. The other three need a noun."
+        },
+        {
+          "n": 3,
+          "text": "___ his fear of heights, he climbed to the top of the tower.",
+          "choices": [
+            "Even though",
+            "Although",
+            "Because",
+            "Despite"
+          ],
+          "answer": 3,
+          "why": "“Despite” comes before a noun. The other three need a subject and a verb."
+        },
+        {
+          "n": 4,
+          "text": "The course is ___ difficult ___ rewarding.",
+          "choices": [
+            "both / and",
+            "neither / or",
+            "both / or",
+            "either / and"
+          ],
+          "answer": 0,
+          "why": "The correct pair is “both … and.” The others mix two pairs."
+        },
+        {
+          "n": 5,
+          "text": "The play was not only well written ___ beautifully acted.",
+          "choices": [
+            "and also",
+            "or also",
+            "as well",
+            "but also"
+          ],
+          "answer": 3,
+          "why": "“Not only” is completed by “but also.”"
+        },
+        {
+          "n": 6,
+          "text": "She enjoys hiking, painting, and ___.",
+          "choices": [
+            "reading",
+            "read",
+            "reads",
+            "to read"
+          ],
+          "answer": 0,
+          "why": "Items in a list should have the same form. The first two end in -ing."
+        },
+        {
+          "n": 7,
+          "text": "The new law protects rivers, forests, and ___.",
+          "choices": [
+            "it protects wildlife",
+            "wildlife",
+            "protecting wildlife",
+            "to protect wildlife"
+          ],
+          "answer": 1,
+          "why": "The list has nouns, so the last item should be a noun too."
+        },
+        {
+          "n": 8,
+          "text": "___ the letter twice, Karim understood its real meaning.",
+          "choices": [
+            "To have read",
+            "Read",
+            "Having read",
+            "Having been read"
+          ],
+          "answer": 2,
+          "why": "“Having” plus participle shows that he read it first and then understood it."
+        },
+        {
+          "n": 9,
+          "text": "Walking through the old town, ___.",
+          "choices": [
+            "we heard church bells",
+            "there were church bells",
+            "the bells rang loudly",
+            "church bells were heard"
+          ],
+          "answer": 0,
+          "why": "The opening phrase describes the subject of the main clause. People walk, but bells do not."
+        },
+        {
+          "n": 10,
+          "text": "The Rosetta Stone ___ in 1799.",
+          "choices": [
+            "was discovering",
+            "has discovered",
+            "discovered",
+            "was discovered"
+          ],
+          "answer": 3,
+          "why": "The stone did not do the discovering, so use the passive: “was” plus participle."
+        },
+        {
+          "n": 11,
+          "text": "More than a thousand trees ___ in the park since January.",
+          "choices": [
+            "are planted",
+            "have been planted",
+            "were planting",
+            "have planted"
+          ],
+          "answer": 1,
+          "why": "“Since January” needs the present perfect, and trees receive the action, so it is passive."
+        },
+        {
+          "n": 12,
+          "text": "Save your work often ___ you don’t lose it.",
+          "choices": [
+            "because of",
+            "whereas",
+            "so that",
+            "despite"
+          ],
+          "answer": 2,
+          "why": "“So that” introduces a purpose."
+        },
+        {
+          "n": 13,
+          "text": "Which sentence has no unnecessary words?",
+          "choices": [
+            "Please say again and repeat the question.",
+            "Please repeat the question.",
+            "Please repeat back the question again.",
+            "Please repeat the question again."
+          ],
+          "answer": 1,
+          "why": "“Repeat” already means “say again,” so adding “again” or “back” says the same thing twice."
+        },
+        {
+          "n": 14,
+          "text": "Which sentence makes it clear who was cooking?",
+          "choices": [
+            "While cooking, the phone rang.",
+            "Cooking dinner, the phone rang.",
+            "While I was cooking, the phone rang.",
+            "The phone rang while cooking."
+          ],
+          "answer": 2,
+          "why": "The other three sound as if the phone was cooking. Name the person who does the action."
+        },
+        {
+          "n": 15,
+          "text": "He is neither a liar ___ a fool.",
+          "choices": [
+            "nor",
+            "or",
+            "but",
+            "and"
+          ],
+          "answer": 0,
+          "why": "“Neither” is completed by “nor.”"
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: The guide taught us to read maps, finding water, and to build a fire.",
+          "choices": [
+            "taught us",
+            "to read maps",
+            "finding water",
+            "to build a fire"
+          ],
+          "answer": 2,
+          "why": "The items in the list should match: “to read,” “to find” and “to build.”"
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: The children played outside until dinner, despite it was raining.",
+          "choices": [
+            "played",
+            "outside",
+            "until dinner",
+            "despite"
+          ],
+          "answer": 3,
+          "why": "A clause follows, so it should be “although it was raining.”"
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: My uncle he repairs old clocks and sells them at the market.",
+          "choices": [
+            "My uncle he",
+            "repairs",
+            "sells them",
+            "at the market"
+          ],
+          "answer": 0,
+          "why": "“My uncle” is already the subject, so “he” repeats it."
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: The thief was saw by two neighbors, who called the police at once.",
+          "choices": [
+            "The thief",
+            "was saw",
+            "who called",
+            "at once"
+          ],
+          "answer": 1,
+          "why": "The passive needs a past participle: “was seen.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: She returned back to the village because she missed the quiet mornings.",
+          "choices": [
+            "returned back",
+            "because",
+            "missed",
+            "quiet mornings"
+          ],
+          "answer": 0,
+          "why": "“Return” already means “go back,” so “back” is not needed."
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "title": "TOEFL 10 · The right word",
+      "topic": "Prepositions, word choice and idioms",
+      "questions": [
+        {
+          "n": 1,
+          "text": "Good bread consists ___ little more than flour, water, salt, and time.",
+          "choices": [
+            "with",
+            "of",
+            "from",
+            "in"
+          ],
+          "answer": 1,
+          "why": "“Consist of” introduces the parts that make up something."
+        },
+        {
+          "n": 2,
+          "text": "He was accused ___ copying another student’s essay.",
+          "choices": [
+            "on",
+            "with",
+            "for",
+            "of"
+          ],
+          "answer": 3,
+          "why": "“Accuse” takes “of.” Compare “blame someone for” and “charge someone with.”"
+        },
+        {
+          "n": 3,
+          "text": "She insisted ___ paying for our lunch.",
+          "choices": [
+            "in",
+            "for",
+            "on",
+            "at"
+          ],
+          "answer": 2,
+          "why": "“Insist” takes “on.”"
+        },
+        {
+          "n": 4,
+          "text": "The four partners divided the profit ___ themselves.",
+          "choices": [
+            "among",
+            "toward",
+            "along",
+            "beside"
+          ],
+          "answer": 0,
+          "why": "“Among” is the usual choice for a group of three or more."
+        },
+        {
+          "n": 5,
+          "text": "The noise had no ___ on the baby, who slept through it all.",
+          "choices": [
+            "affection",
+            "affect",
+            "effort",
+            "effect"
+          ],
+          "answer": 3,
+          "why": "“Effect” is the noun for a result. “Affect” is usually a verb."
+        },
+        {
+          "n": 6,
+          "text": "Please ___ the vase on the table, carefully.",
+          "choices": [
+            "sat",
+            "set",
+            "lie",
+            "sit"
+          ],
+          "answer": 1,
+          "why": "“Set” means “put” and takes an object. “Sit” and “lie” do not work this way."
+        },
+        {
+          "n": 7,
+          "text": "The price of coffee has ___ again this month.",
+          "choices": [
+            "rose",
+            "raise",
+            "risen",
+            "raised"
+          ],
+          "answer": 2,
+          "why": "“Rise, rose, risen” takes no object. “Raise” needs one: “They raised the price.”"
+        },
+        {
+          "n": 8,
+          "text": "The cat has ___ in the sun all afternoon.",
+          "choices": [
+            "lain",
+            "laid",
+            "lied",
+            "lay"
+          ],
+          "answer": 0,
+          "why": "“Lie, lay, lain” means to rest. “Lay, laid, laid” means to put something down."
+        },
+        {
+          "n": 9,
+          "text": "The smell of rain ___ me of a place I knew as a child.",
+          "choices": [
+            "reminds",
+            "memorizes",
+            "recalls",
+            "remembers"
+          ],
+          "answer": 0,
+          "why": "“Remind someone of” means to make a person remember. A person remembers, and a thing reminds."
+        },
+        {
+          "n": 10,
+          "text": "___ never too late to start again.",
+          "choices": [
+            "Its",
+            "Its’",
+            "It",
+            "It’s"
+          ],
+          "answer": 3,
+          "why": "“It’s” is short for “it is.” “Its” shows possession."
+        },
+        {
+          "n": 11,
+          "text": "Money is tight, so buying a car is out of the ___ this year.",
+          "choices": [
+            "matter",
+            "question",
+            "answer",
+            "problem"
+          ],
+          "answer": 1,
+          "why": "“Out of the question” means impossible or not worth considering."
+        },
+        {
+          "n": 12,
+          "text": "I can’t ___ up with this noise any longer.",
+          "choices": [
+            "get",
+            "take",
+            "put",
+            "hold"
+          ],
+          "answer": 2,
+          "why": "“Put up with” means to tolerate something unpleasant."
+        },
+        {
+          "n": 13,
+          "text": "We ran into an old friend at the airport. What does “ran into” mean here?",
+          "choices": [
+            "waited for",
+            "said goodbye to",
+            "met by chance",
+            "hurt by accident"
+          ],
+          "answer": 2,
+          "why": "To “run into” a person is to meet them without planning to."
+        },
+        {
+          "n": 14,
+          "text": "He almost spilled the beans about the surprise party. What does “spill the beans” mean?",
+          "choices": [
+            "reveal a secret",
+            "cancel a plan",
+            "ruin a meal",
+            "arrive too early"
+          ],
+          "answer": 0,
+          "why": "To “spill the beans” is to tell people something that should stay secret."
+        },
+        {
+          "n": 15,
+          "text": "Renting is fine for the time being, but we hope to buy a house. What does “for the time being” mean?",
+          "choices": [
+            "once in a while",
+            "for now",
+            "forever",
+            "at the right time"
+          ],
+          "answer": 1,
+          "why": "“For the time being” describes a situation that is temporary."
+        },
+        {
+          "n": 16,
+          "text": "Find the mistake: Every morning, the principle of our school greets each student by name.",
+          "choices": [
+            "Every morning",
+            "principle",
+            "each student",
+            "by name"
+          ],
+          "answer": 1,
+          "why": "The head of a school is the “principal.” A “principle” is a rule or belief."
+        },
+        {
+          "n": 17,
+          "text": "Find the mistake: Please bring a sweater, because the evenings are colder then you expect.",
+          "choices": [
+            "bring",
+            "because",
+            "colder",
+            "then"
+          ],
+          "answer": 3,
+          "why": "Comparisons use “than.” “Then” is about time."
+        },
+        {
+          "n": 18,
+          "text": "Find the mistake: My grandmother learned me how to bake bread when I was six.",
+          "choices": [
+            "learned",
+            "how to bake",
+            "when",
+            "was six"
+          ],
+          "answer": 0,
+          "why": "A student learns and a teacher teaches, so it should be “taught me.”"
+        },
+        {
+          "n": 19,
+          "text": "Find the mistake: On Friday, the owner said me that the shop would close early.",
+          "choices": [
+            "On Friday",
+            "said me",
+            "that",
+            "would close"
+          ],
+          "answer": 1,
+          "why": "“Tell” takes a person directly: “told me.” With “say,” use “said to me.”"
+        },
+        {
+          "n": 20,
+          "text": "Find the mistake: We arrived to the airport two hours before our flight was due to leave.",
+          "choices": [
+            "arrived to",
+            "two hours",
+            "before",
+            "was due"
+          ],
+          "answer": 0,
+          "why": "Use “arrive at” for a place such as an airport and “arrive in” for a city or country."
+        }
+      ]
     }
   ],
   "files": []

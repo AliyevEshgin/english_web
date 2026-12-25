@@ -2,7 +2,7 @@
 
 ## Start here
 
-Open [Folio.html](../Folio.html) with Chrome or Edge. Choose **Tests → My PDFs** for your private collection or **Tests → Folio tests** for six original quizzes. **Practice** offers vocabulary by difficulty and phrasal verbs by main verb. Choose Easy, Medium, Hard, a verb such as get or take, or one of your lists, and random questions continue until you stop. **Word bank** lets you browse meanings and read the sources.
+Open [Folio.html](../Folio.html) with Chrome or Edge. Choose **Tests → My PDFs** for your private collection or **Tests → Folio tests** for 16 original quizzes, including ten TOEFL grammar sets of 20 questions. **Practice** offers vocabulary by difficulty and phrasal verbs by main verb. Choose Easy, Medium, Hard, a verb such as get or take, or one of your lists, and random questions continue until you stop. **Word bank** lets you browse meanings and read the sources.
 
 You can close a test and return from **Tests → In progress**. After a test, use **Review missed** to try only the questions you missed. Review updates your latest score. Retaking a full test replaces its previous score.
 
@@ -110,7 +110,7 @@ Open this folder in VS Code. The readable data and code in this folder are the s
 
 ## Public edition
 
-[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 1,727 entries, 292 of them in the phrasal verb list, 60 original quiz questions with explanations and 167 external links under **Tests → More practice**, which your own tests replace when you log in. Six example sentences replace selected source passages in this edition.
+[Open the hosted edition](https://folio-english-practice.thankfulseed512.chatgpt.site). It includes 1,727 entries, 292 of them in the phrasal verb list, 260 original quiz questions with explanations and 167 external links under **Tests → More practice**, which your own tests replace when you log in. Six example sentences replace selected source passages in this edition.
 
 Keep **Folio.html**, **Folio Project** and exported backups private. [English Tests Online’s terms](https://englishtestsonline.com/terms-of-use/) allow links to the publisher and restrict republication of the test content. Obtain permission before offering the imported material publicly. Build future paid content from original lessons or material licensed for your intended use. The current version has no ads or payment system.
 
