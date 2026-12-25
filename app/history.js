@@ -5,7 +5,7 @@
 // 1 MB account record. `before` counts answers from before times were saved.
 const slotMinutes=20,minuteMs=60000;
 // Accuracy at any moment covers this many of the latest answers.
-const accuracyWindow=20;
+const accuracyWindow=10;
 const newHistory=s=>({start:Date.now(),before:sum(Object.values(s.stats),'seen')+Object.values(s.tests||{}).reduce((n,r)=>n+doneCount(r),0),answers:{}});
 function recordAnswer(right){
   const minute=Math.floor(Date.now()/minuteMs),slot=Math.floor(minute/slotMinutes).toString(36);
