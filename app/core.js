@@ -15,6 +15,7 @@ const paths={
   close:'m6 6 12 12m0-12L6 18',
   context:'M3.1 5.5h7v6.2c0 3.9-2.3 6.4-6 7.2v-3.2c2.2-.7 2.6-2.1 2.6-3.4H3.1zM14 5.5h7v6.2c0 3.9-2.3 6.4-6 7.2v-3.2c2.2-.7 2.6-2.1 2.6-3.4H14z',
   pin:'M5 20.9V4.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16.4l-7-4.5z',
+  heart:'M12 20.3C5.500 15.800 2.800 12.300 2.800 8.700A4.800 4.800 0 0 1 12 6.900a4.800 4.800 0 0 1 9.200 1.800c0 3.600-2.700 7.100-9.200 11.600z',
   light:'M9 18h6m-5 3h4M9 15c0-2.6-3.4-3.4-3.4-7A6.4 6.4 0 0 1 18.4 8c0 3.6-3.4 4.4-3.4 7Z',
   arrow:'M4 12h16m-6-6 6 6-6 6',
   skip:'m5 5 10 7-10 7zM19 5v14',
@@ -30,7 +31,7 @@ const paths={
 };
 const icon=(name,size=19)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${name==='progress'?2.6:1.8}" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`;
 const quotation='<svg class="quote" aria-hidden="true" viewBox="0 0 54 42" fill="currentColor"><path d="M22 1Q5 7 3 21C.8 36 9 41 15 40a10 10 0 1 0-3.6-19.7Q12 11 23.8 5ZM49 1Q32 7 30 21c-2.2 15 6 20 12 19a10 10 0 1 0-3.6-19.7Q39 11 50.8 5Z"/></svg>';
-const emptyState=()=>({v:1,mode:'context',stats:{},custom:[],pins:[],round:null,parked:null,rounds:0,tests:{},replies:{}});
+const emptyState=()=>({v:1,mode:'context',stats:{},custom:[],pins:[],round:null,parked:null,rounds:0,tests:{},replies:{},games:{}});
 let state=emptyState(),tab='practice',picking=false,filter='all',query='',toastTimer;
 const fresh=()=>({seen:0,correct:0,si:0,success:false,order:0});
 const latestBatch=Math.max(...base.map(w=>w.batch||1));
@@ -142,7 +143,7 @@ function start(category,terms){
     state.round={kind:'normal',category,questions:[],i:0,done:0,right:0,...(terms&&{terms})};
     picking=false;nextQuestion();
   }else picking=false;
-  talk=null;
+  talk=null;closeGame();
   save();
 }
 function answer(n){

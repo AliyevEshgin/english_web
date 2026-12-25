@@ -1,0 +1,56 @@
+
+/* Guess the word */
+.gameCard{width:100%;flex-direction:row;align-items:center;padding-left:24px}
+.gameBoxes{display:flex;flex-wrap:wrap;gap:8px 20px}
+.gameBoxes>span{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
+.gameBoxes i,.gameBoxes b{display:grid;place-content:center;height:44px;font:600 23px/1 var(--serif)}
+.gameBoxes i{width:36px;border:1.5px solid #a9b8ae;border-radius:8px;background:var(--white);color:var(--muted)}
+.gameBoxes i.known{background:var(--pale);border-color:var(--green);color:var(--green)}
+.gameCard .gameBoxes{flex:none;flex-wrap:nowrap;gap:5px}
+.gameCard .gameBoxes i{width:30px;height:37px;font-size:20px}
+#gameBoxes{margin:0 0 18px}
+.guessRow{display:flex;gap:10px}
+.guessRow input{flex:1;font-size:19px;min-height:52px}
+.guessRow button{flex:none}
+#guessNote{min-height:21px;margin:8px 0 12px}
+.hintBuy{width:100%;text-align:left;justify-content:flex-start}
+.hintBuy svg{color:#b06a2a}
+.hintBuy small{white-space:nowrap;margin-left:auto;font-size:14px;font-weight:500;color:var(--muted)}
+.hintBuy:disabled{background:#f2f3ec;border-color:var(--line);color:var(--muted)}
+.lives{display:flex;gap:5px;color:#a9b8ae;padding-top:7px}
+.lives .on{color:var(--rust)}
+.lives .on path{fill:currentColor}
+.gameHome{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,52px);align-items:start}
+.gameHome h2{font-size:26px}
+.gameHome section>h2:not(:first-child){margin-top:30px}
+.categories.gameLevels{grid-template-columns:1fr 1fr;margin-top:15px}
+.rules{padding-left:19px;margin-top:12px;display:grid;gap:8px;font-size:15px;color:#43564d}
+.gameFinal:focus{outline:none}
+.finalScore{display:block;margin:12px 0 4px;font:550 84px/1 var(--serif);letter-spacing:-.03em;color:var(--green)}
+.gameFinal p+p{margin-top:12px}
+.bestChart{padding:24px 26px 20px}
+.bestChart ol{list-style:none;padding:0;margin-top:18px;display:grid;gap:14px}
+.bestChart li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;column-gap:12px;align-items:center;font-variant-numeric:tabular-nums}
+.rank{font-size:14px;color:var(--muted);text-align:right}
+.barArea{height:14px}
+.barArea .scoreBar{display:block;height:14px;min-width:4px;border-radius:0 4px 4px 0;background:#8dbba6}
+.now .barArea .scoreBar{background:var(--green)}
+.bestChart strong{font:600 20px/1.2 var(--serif);min-width:52px;text-align:right}
+.bestChart .about{grid-column:2/4;font-size:13px;color:var(--muted)}
+.bestChart .about b{color:var(--dark)}
+@media(max-width:800px){
+  .gameHome{grid-template-columns:minmax(0,1fr)}
+  /* Keep the definition and the answer field together above the keyboard. */
+  .gamePlay .art{display:none}
+  .gamePlay .pageText{padding-bottom:20px}
+}
+@media(max-width:645px){
+  .gameCard{padding-left:14px}
+  .gameCard .gameBoxes i{width:19px;height:26px;font-size:15px;border-radius:5px}
+  .gameCard .gameBoxes{gap:3px}
+  .gameBoxes i,.gameBoxes b{height:38px;font-size:20px}
+  .gameBoxes i{width:30px}
+  .gameBoxes>span{gap:5px}
+  .bestChart{padding:20px 16px}
+  .finalScore{font-size:68px}
+}

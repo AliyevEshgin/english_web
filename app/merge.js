@@ -34,6 +34,7 @@ function mergeStudy(base,local,cloud){
     tests:mergeKeys(base.tests,local.tests,cloud.tests,(a,b)=>!answers(a)!==!answers(b)?(answers(a)?a:b):b.updated>a.updated?b:a),
     history:mergeHistory(base.history,local.history,cloud.history),
     replies:mergeReplies(base.replies,local.replies,cloud.replies),
+    games:mergeGames(base.games,local.games,cloud.games),
     ...session
   };
 }

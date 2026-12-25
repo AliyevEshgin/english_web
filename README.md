@@ -45,9 +45,15 @@ The local file and the website have separate storage. Each visitor starts with t
 
 Questions are in `data/replies.json`. Add new ones at the end with the next `id`, and keep existing ids, because saved replies refer to them.
 
+## Guess the word
+
+**Practice → Guess the word** shows a definition, and you type the word. The first hint shows one box for each letter, and each hint after that fills in one random letter, up to half of them. Words are worth 100 points in Easy, 150 in Medium and 200 in Hard. Letter boxes cost 20% of that, and each letter or wrong guess costs 10%. A one-letter spelling slip is free, and words in a row earn a bonus of up to 50 points. Giving up, or running out of points on a word, costs one of three lives.
+
+The ten best results appear on a chart, and scores sync with your account. A game in progress ends if you close or reload the page, but its score is already saved. The game does not change your review list or accuracy. It leaves out definitions that contain the answer, and answers longer than three words or 14 letters. The rules are at the top of `app/game.js`.
+
 ## Login and saved progress
 
-Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers, replies and scores. It holds the imported questions only if you copy them there yourself, as described below.
+Select **Log in to save progress** at the bottom of any page. Folio adds the progress already in that browser to your account, then saves each change to both. You stay logged in, and answers given offline sync when you reconnect. The account stores words, bookmarks, answers, replies, game results and scores. It holds the imported questions only if you copy them there yourself, as described below.
 
 The login uses a free Firebase project. To set it up:
 

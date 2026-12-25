@@ -101,6 +101,7 @@ function about(){
     <p>Phrasal verbs are grouped by their main verb, such as get, take and look. The answer choices show the basic form, so “take over” can appear as “took over” in the sentence.</p>
     <p>New and missed words come up more often. After a correct answer, words with more than one meaning rotate to the next one. Many words also have several sentences, and practice moves to another one each time. Missed and skipped meanings stay in review.</p>
     <h3>Quick replies</h3><p>Someone asks an everyday question and you answer in one natural sentence. Folio checks the length and a few common slips, then shows two other replies. It cannot judge meaning, so it gives no mark.</p>
+    <h3>Guess the word</h3><p>Read a definition and type the word. Hints and wrong guesses lower what the word is worth, and the game ends after three lost lives. Your ten best results are on a chart. The game does not change your review list or accuracy.</p>
     <h3>Meanings of the answers</h3><p>Right-click an answer to see its meaning under it, or press and hold it on a phone. Do the same again to close it. Looking up a meaning does not choose the answer or change your score, but it can give the answer away. Meanings come from Folio’s word lists and, for other words, from the WordNet dictionary, which may show a different sense from the one in the question. For verb forms, you see the tense and the main verb.</p>
     <h3>Pronunciation</h3><p>Select the speaker beside a word to hear it. The voice comes from your browser or device. The spelling between slashes is the American pronunciation in the phonetic alphabet, and ˈ comes before the stressed syllable. When two are shown, both are in use or the word changes with its meaning. Rare words may have sound only.</p>
     <h3>Reading the passages</h3>
@@ -167,7 +168,7 @@ function validated(d){
     return {kind:'normal',category:known?wanted:'all',i:kept.length-1,questions:kept,
       done:counted?r.done:asked.length,right:counted?r.right:asked.filter(isRight).length,...(known&&terms.length&&{terms})};
   }
-  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests),history:cleanHistory(d.history),replies:cleanReplies(d.replies)};
+  return {v:1,mode:d.mode,custom,pins:[...new Set(d.pins)],stats:cleanStats,rounds:d.rounds,round:cleanRound(d.round)||cleanRound(d.parked),parked:null,tests:cleanTestProgress(d.tests),history:cleanHistory(d.history),replies:cleanReplies(d.replies),games:cleanGames(d.games)};
 }
 let pending=null;
 modal.addEventListener('close',()=>{
@@ -192,7 +193,7 @@ document.addEventListener('click',e=>{
   const btn=e.target.closest('button');
   if(!btn||btn.disabled)return;
   const a=btn.dataset;
-  if(a.go){tab=a.go;picking=tab==='practice';talk=null;if(tab==='tests')testView.id=null;render();return}
+  if(a.go){tab=a.go;picking=tab==='practice';talk=null;closeGame();if(tab==='tests')testView.id=null;render();return}
   if(a.mode){state.mode=a.mode;save();render(false);$('button[data-mode="'+a.mode+'"]').focus({preventScroll:true});return}
   if(a.choice!==undefined){answer(Number(a.choice));return}
   if(a.category){start(a.category);render();return}
@@ -217,8 +218,8 @@ document.addEventListener('click',e=>{
     case 'next':advance();return;
     case 'hint':active().hint=!active().hint;save();render(false);$('.hintBtn').focus({preventScroll:true});
       if($('.hintBox'))$('.hintBox').scrollIntoView({block:'nearest'});return;
-    case 'categories':picking=true;talk=null;break;
-    case 'continue':picking=false;talk=null;break;
+    case 'categories':picking=true;talk=null;closeGame();break;
+    case 'continue':picking=false;talk=null;closeGame();break;
     case 'review':start('review');break;
     case 'subset':
       // A search narrows the category to the words it found.
@@ -234,9 +235,10 @@ document.addEventListener('click',e=>{
     case 'restore':if(!pending)return;
       // Keep recorded answer times, which older backups do not have.
       pending.history=mergeHistory(undefined,state.history,pending.history);
-      // Backups from before quick replies have none, so keep the current ones.
+      // Older backups have no quick replies or game results, so keep the current ones.
       if(!Object.keys(pending.replies).length)pending.replies=state.replies;
-      state=pending;pending=null;modal.close();picking=false;talk=null;save();query='';filter='all';message('Backup restored');break;
+      if(!Object.keys(pending.games).length)pending.games=state.games;
+      state=pending;pending=null;modal.close();picking=false;talk=null;game=null;save();query='';filter='all';message('Backup restored');break;
     default:return;
   }
   tab='practice';render();
