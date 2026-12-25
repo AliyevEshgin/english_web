@@ -35,7 +35,7 @@ function drawHunt(size){
 function startHunt(size){
   const found=drawHunt(size);
   if(!found)return message('No words of this length yet');
-  hunt={open:true,size,...found,guesses:[],draft:'',note:'',bad:false,hint:false,result:null,leaving:[]};
+  hunt={open:true,size,...found,guesses:[],draft:'',note:'',bad:false,hint:false,result:null,leaving:[],flags:[]};
 }
 // A repeated letter is marked only as often as the answer contains it.
 function markGuess(guess,answer){
@@ -71,6 +71,13 @@ function eraseLetter(){
   hunt.draft=hunt.draft.slice(0,-1);hunt.note='';hunt.bad=false;
   updateDraft();
 }
+// A dimmed letter is the player's own note. It can still be typed.
+const keyLabel=(c,m)=>c.toUpperCase()+(m?', '+markNames[m]:'')+(hunt.flags.includes(c)?', dimmed by you':'');
+function flagLetter(b){
+  const c=b.dataset.key,on=!hunt.flags.includes(c);
+  hunt.flags=on?[...hunt.flags,c]:hunt.flags.filter(x=>x!==c);
+  b.classList.toggle('flagged',on);b.setAttribute('aria-label',keyLabel(c,letterMarks()[c]));
+}
 function submitHunt(){
   const guess=hunt.draft,answer=hunt.word.term;
   if(hunt.result)return;
@@ -82,6 +89,8 @@ function submitHunt(){
   hunt.guesses.push({word:guess,marks});hunt.draft='';hunt.bad=false;
   const after=letterMarks();
   hunt.leaving=[...new Set(guess)].filter(c=>!before[c]&&after[c]==='none');
+  // A letter just found in the word loses its flag.
+  hunt.flags=hunt.flags.filter(c=>before[c]||!after[c]);
   const count=m=>marks.filter(x=>x===m).length;
   hunt.note=`${count('right')} in the right place, ${count('near')} in another place.`;
   if(guess===answer)endHunt(true);
@@ -126,6 +135,7 @@ function huntHome(){
       <li class="legend">${huntTiles(tile('a','right'))}<span>The letter is in the right place.</span></li>
       <li class="legend">${huntTiles(tile('b','near'))}<span>The letter is in the word, but in another place.</span></li>
       <li class="legend">${huntTiles(tile('c','none'))}<span>The letter is not in the word. It disappears from the keyboard.</span></li>
+      <li>To dim a letter you do not want to use, right-click it, or press and hold it on a phone. Do the same again to bring it back.</li>
       <li>If you are stuck, the hint shows the meaning of the word.</li>
       <li>The hidden words come from your word bank.</li></ul></section>
   ${huntChart()}</div>`;
@@ -143,7 +153,7 @@ function huntKeyboard(){
   const marks=letterMarks();
   const key=c=>{
     const m=marks[c],gone=m==='none';
-    return `<button class="huntKey ${gone?'gone':m||''} ${hunt.leaving.includes(c)?'leaving':''}" data-key="${c}" ${gone?'disabled aria-hidden="true"':`aria-label="${c.toUpperCase()}${m?', '+markNames[m]:''}"`}>${c}</button>`;
+    return `<button class="huntKey ${gone?'gone':m||''} ${hunt.leaving.includes(c)?'leaving':''} ${hunt.flags.includes(c)?'flagged':''}" data-key="${c}" ${gone?'disabled aria-hidden="true"':`aria-label="${keyLabel(c,m)}"`}>${c}</button>`;
   };
   return `<div class="huntKeys" role="group" aria-label="Keyboard">${huntRows.map((row,i)=>`<div>${i===2?'<button class="huntKey wide" data-key="enter">Enter</button>':''}${[...row].map(key).join('')}${i===2?`<button class="huntKey wide" data-key="back" aria-label="Delete the last letter">${icon('erase',21)}</button>`:''}</div>`).join('')}</div>`;
 }

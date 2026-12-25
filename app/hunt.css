@@ -7,9 +7,8 @@
 .huntBoard i,.huntSample i{display:grid;place-content:center;flex:none;width:var(--tile);height:var(--tile);border:1.5px solid #c9cfc1;border-radius:10px;background:var(--white);font:600 calc(var(--tile)*.5)/1 var(--serif);text-transform:uppercase}
 .huntBoard .later i{background:none;border-color:#dfdccb}
 .huntBoard i.typed{border-color:var(--green)}
-/* Shape and color both tell the marks apart. */
 .huntBoard .right,.huntSample .right{background:var(--green);border-color:var(--green);color:#fff}
-.huntBoard .near,.huntSample .near{background:#f3c37f;border-color:#b9762b;color:#4b2c08;border-radius:50%}
+.huntBoard .near,.huntSample .near{background:#f3c37f;border-color:#b9762b;color:#4b2c08}
 .huntBoard .none,.huntSample .none{background:#e9eae2;border-color:#e9eae2;color:#69736c}
 .huntSample{--tile:34px;display:flex;flex:none;gap:5px}
 .rules .legend{display:flex;align-items:center;gap:12px;margin-left:-19px}
@@ -21,6 +20,8 @@
 .huntKey.wide{flex:1.6 1 0;max-width:68px;font-size:13px;text-transform:none}
 .huntKey.right{background:var(--green);border-color:var(--green);color:#fff}
 .huntKey.near{background:#f3c37f;border-color:#b9762b;color:#4b2c08}
+.huntKey{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.huntKey.flagged{opacity:.32}
 .huntKey.gone{visibility:hidden}
 .huntKey.leaving{animation:letterGone .7s ease-in}
 @keyframes letterGone{from{visibility:visible;opacity:1}40%{opacity:1;background:#e9eae2}to{visibility:visible;opacity:0;transform:scale(.4)}}
