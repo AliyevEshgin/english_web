@@ -1,5 +1,5 @@
 // Letter hunt: find a hidden word in six tries. Every guess shows which letters
-// fit, and letters that are not in the word disappear from the keyboard.
+// fit, and letters that are not in the word turn gray on the keyboard.
 // It has its own record and never changes the review list or the accuracy graph.
 const huntTries=6,huntSizes=[4,5,6,7],huntLimit=500;
 const huntRows=['qwertyuiop','asdfghjkl','zxcvbnm'];
@@ -35,7 +35,7 @@ function drawHunt(size){
 function startHunt(size){
   const found=drawHunt(size);
   if(!found)return message('No words of this length yet');
-  hunt={open:true,size,...found,guesses:[],draft:'',note:'',bad:false,hint:false,result:null,leaving:[],flags:[]};
+  hunt={open:true,size,...found,guesses:[],draft:'',note:'',bad:false,hint:false,result:null,flags:[]};
 }
 // A repeated letter is marked only as often as the answer contains it.
 function markGuess(guess,answer){
@@ -62,8 +62,7 @@ const markNames={right:'in the right place',near:'in another place',none:'not in
 function typeLetter(c){
   if(hunt.result)return;
   hunt.note='';hunt.bad=false;
-  if(letterMarks()[c]==='none'){hunt.note=`“${c.toUpperCase()}” is not in this word.`;hunt.bad=true}
-  else if(hunt.draft.length<hunt.size)hunt.draft+=c;
+  if(hunt.draft.length<hunt.size)hunt.draft+=c;
   updateDraft();
 }
 function eraseLetter(){
@@ -88,8 +87,7 @@ function submitHunt(){
   const before=letterMarks(),marks=markGuess(guess,answer);
   hunt.guesses.push({word:guess,marks});hunt.draft='';hunt.bad=false;
   const after=letterMarks();
-  hunt.leaving=[...new Set(guess)].filter(c=>!before[c]&&after[c]==='none');
-  // A letter just found in the word loses its flag.
+  // A letter marked for the first time loses its flag.
   hunt.flags=hunt.flags.filter(c=>before[c]||!after[c]);
   const count=m=>marks.filter(x=>x===m).length;
   hunt.note=`${count('right')} in the right place, ${count('near')} in another place.`;
@@ -112,7 +110,7 @@ function huntCard(){
   return `<button class="panel category gameCard" data-do="hunt">
     ${huntTiles(tile('h','right')+tile('u','none')+tile('n','near')+tile('t','right'))}
     <span class="categoryText"><span class="categoryName">Letter hunt</span>
-    <span class="muted small">Find the hidden word in six tries. Wrong letters disappear from the keyboard.${won?` You have found ${fmt(won)}.`:''}</span>
+    <span class="muted small">Find the hidden word in six tries. Wrong letters turn gray on the keyboard.${won?` You have found ${fmt(won)}.`:''}</span>
     <span class="actionText">${going?`Continue · Try ${hunt.guesses.length+1} of ${huntTries}`:'Play'} ${icon('arrow',17)}</span></span></button>`;
 }
 function huntChart(){
@@ -134,7 +132,7 @@ function huntHome(){
       <li>Type any word of the right length and press Enter. You have ${huntTries} tries.</li>
       <li class="legend">${huntTiles(tile('a','right'))}<span>The letter is in the right place.</span></li>
       <li class="legend">${huntTiles(tile('b','near'))}<span>The letter is in the word, but in another place.</span></li>
-      <li class="legend">${huntTiles(tile('c','none'))}<span>The letter is not in the word. It disappears from the keyboard.</span></li>
+      <li class="legend">${huntTiles(tile('c','none'))}<span>The letter is not in the word. It turns gray on the keyboard, but you can still use it in a guess.</span></li>
       <li>To dim a letter you do not want to use, right-click it, or press and hold it on a phone. Do the same again to bring it back.</li>
       <li>If you are stuck, the hint shows the meaning of the word.</li>
       <li>The hidden words come from your word bank.</li></ul></section>
@@ -152,8 +150,8 @@ function huntBoard(){
 function huntKeyboard(){
   const marks=letterMarks();
   const key=c=>{
-    const m=marks[c],gone=m==='none';
-    return `<button class="huntKey ${gone?'gone':m||''} ${hunt.leaving.includes(c)?'leaving':''} ${hunt.flags.includes(c)?'flagged':''}" data-key="${c}" ${gone?'disabled aria-hidden="true"':`aria-label="${keyLabel(c,m)}"`}>${c}</button>`;
+    const m=marks[c];
+    return `<button class="huntKey ${m||''} ${hunt.flags.includes(c)?'flagged':''}" data-key="${c}" aria-label="${keyLabel(c,m)}">${c}</button>`;
   };
   return `<div class="huntKeys" role="group" aria-label="Keyboard">${huntRows.map((row,i)=>`<div>${i===2?'<button class="huntKey wide" data-key="enter">Enter</button>':''}${[...row].map(key).join('')}${i===2?`<button class="huntKey wide" data-key="back" aria-label="Delete the last letter">${icon('erase',21)}</button>`:''}</div>`).join('')}</div>`;
 }
@@ -192,7 +190,7 @@ function updateDraft(){
   note.textContent=hunt.note;note.className='small '+(hunt.bad?'bad':'muted');
 }
 function showHunt(top=false){
-  render(top);hunt.leaving=[];
+  render(top);
   if(!hunt.word)return;
   if(hunt.result){
     $('.report').focus({preventScroll:true});

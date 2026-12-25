@@ -21,10 +21,9 @@
 .huntKey.right{background:var(--green);border-color:var(--green);color:#fff}
 .huntKey.near{background:#f3c37f;border-color:#b9762b;color:#4b2c08}
 .huntKey{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
-.huntKey.flagged{opacity:.32}
-.huntKey.gone{visibility:hidden}
-.huntKey.leaving{animation:letterGone .7s ease-in}
-@keyframes letterGone{from{visibility:visible;opacity:1}40%{opacity:1;background:#e9eae2}to{visibility:visible;opacity:0;transform:scale(.4)}}
+/* Gray means a guess ruled the letter out. Faded and dashed is the player's own note. */
+.huntKey.none{background:#d9dcd2;border-color:#d9dcd2;color:#5d675f}
+.huntKey.flagged{opacity:.4;border-style:dashed;border-color:#5d675f}
 .huntChart>p{margin-top:8px}
 .huntChart li{grid-template-columns:70px minmax(0,1fr) auto}
 .tryName{font-size:14px;color:var(--muted)}
@@ -41,4 +40,3 @@
   .huntKey{height:46px}
 }
 @media(max-width:360px){.huntBoard.size7{--tile:35px}}
-@media(prefers-reduced-motion:reduce){.huntKey.leaving{animation:none}}
