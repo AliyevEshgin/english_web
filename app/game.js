@@ -142,7 +142,7 @@ function gameHome(){
       <span class="muted small">${key==='all'?'100 to 200':gameWorth[key]} points a word</span><span class="muted small">${fmt(count(key))} words</span></button>`).join('')}</div>
     <h2>How to play</h2><ul class="rules">
       <li>Read the definition and type the word. There is no clock, and the fewer hints you use, the more it is worth.</li>
-      <li>The first hint shows one box for each letter and costs 20% of the word’s points.</li>
+      <li>The first hint shows one box for each letter. Select the button or tap Shift. It costs 20% of the word’s points.</li>
       <li>Each hint after that fills in one random letter and costs 10%, up to half of the letters.</li>
       <li>A wrong guess costs 10%. A small spelling slip is free.</li>
       <li>Words in a row earn a bonus, up to ${streakMost} points each.</li>
@@ -174,7 +174,7 @@ function gameQuestion(q){
     <form id="guessForm"><div class="guessRow"><input id="guess" type="text" maxlength="60" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-labelledby="guessLabel" aria-describedby="guessNote" placeholder="Type your guess" value="${esc(q.draft)}">
       <button class="primary" type="submit">Guess</button></div>
       <p class="small ${q.bad?'bad':'muted'}" id="guessNote" role="status">${esc(q.note)}</p></form>
-    <button class="outline hintBuy" data-do="game-hint" ${able?'':'disabled'}>${icon('light',19)}<span>${label}</span>${able?`<small>−${priceOf(kind)} points</small>`:''}</button>
+    <button class="outline hintBuy" data-do="game-hint" aria-keyshortcuts="Shift" ${able?'':'disabled'}>${icon('light',19)}<span>${label}</span>${able?'<kbd aria-hidden="true">Shift</kbd>':''}${able?`<small>−${priceOf(kind)} points</small>`:''}</button>
     <div class="row choiceActions"><span class="small muted">Worth <strong>${q.points}</strong> points now</span>
       <button class="textBtn" data-do="game-skip">Give up · lose a life</button></div></section>`;
 }
@@ -243,6 +243,20 @@ document.addEventListener('submit',e=>{
   render(false);focusGame();
   if(game.q.draft)$('#guess')?.select();
 });
+// Shift buys a hint only when it is tapped on its own. Capital letters, shortcuts
+// such as Alt+Shift, a click or a long press with Shift down do not count.
+let shiftAt=0;
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Shift'||e.ctrlKey||e.altKey||e.metaKey)shiftAt=0;
+  else if(!e.repeat)shiftAt=e.timeStamp;
+});
+document.addEventListener('keyup',e=>{
+  if(e.key!=='Shift')return;
+  const tapped=shiftAt&&e.timeStamp-shiftAt<500;shiftAt=0;
+  if(tapped&&!modal.open&&tab==='practice'&&game?.open)$('.hintBuy[data-do="game-hint"]')?.click();
+});
+document.addEventListener('pointerdown',()=>{shiftAt=0});
+window.addEventListener('blur',()=>{shiftAt=0});
 document.addEventListener('keydown',e=>{
   if(e.key!=='Enter'||e.repeat||e.ctrlKey||e.altKey||e.metaKey||modal.open||tab!=='practice'||!game?.open||game.over||!game.q?.result||e.target.closest('a,button'))return;
   e.preventDefault();continueGame();
@@ -256,7 +270,11 @@ document.addEventListener('click',e=>{
       if(!game||game.over)game={open:true,over:true};
       game.open=true;render();focusGame();return;
     case 'game-home':game={open:true,over:true};render();return;
-    case 'game-hint':buyHint();render(false);focusGame();return;
+    case 'game-hint':{
+      buyHint();render(false);focusGame();
+      // Keep typing where the guess ended.
+      const field=$('#guess'),end=field.value.length;field.setSelectionRange(end,end);return;
+    }
     case 'game-skip':loseWord(true);render(false);focusGame();return;
     case 'game-next':continueGame();return;
   }

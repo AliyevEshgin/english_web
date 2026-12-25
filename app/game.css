@@ -16,6 +16,8 @@
 .hintBuy{width:100%;text-align:left;justify-content:flex-start}
 .hintBuy svg{color:#b06a2a}
 .hintBuy small{white-space:nowrap;margin-left:auto;font-size:14px;font-weight:500;color:var(--muted)}
+.hintBuy kbd{padding:2px 7px;border:1px solid #cdd6cf;border-radius:6px;background:#f2f3ed;color:#52655c;font:600 12px/1.4 var(--sans)}
+@media(hover:none){.hintBuy kbd{display:none}}
 .hintBuy:disabled{background:#f2f3ec;border-color:var(--line);color:var(--muted)}
 .lives{display:flex;gap:5px;color:#a9b8ae;padding-top:7px}
 .lives .on{color:var(--rust)}
