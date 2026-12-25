@@ -79,12 +79,14 @@ function picker(){
   return `<div class="row top"><h1>Practice</h1>${other?`<button class="primary" data-do="continue">Continue ${esc(categoryName(r.category))} ${icon('arrow',17)}</button>`:''}</div>
     <p class="muted pickerNote">Choose a category. Random questions keep coming until you stop.</p>
     <h2 class="sectionTitle">Difficulty</h2><div class="categories bands">${cards(Object.keys(bands))}</div>
+    ${gameCard()}
     ${talkPicker()}
     <h2 class="sectionTitle">Your lists</h2><div class="categories">${cards(['all','review','saved','personal'])}</div>
     <h2 class="sectionTitle">Phrasal verbs</h2><div class="categories verbs">${Object.keys(verbGroups).map(verbCard).join('')}</div>`;
 }
 function practice(){
   if(talk)return talkView();
+  if(game?.open)return gameView();
   const r=state.round,q=active();
   if(picking||!q)return picker();
   const done=q.pick!==null,name=esc(categoryName(r.category));
