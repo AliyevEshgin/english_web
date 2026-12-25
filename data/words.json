@@ -2650,6 +2650,16 @@
         "reading": "The Borg say this to everyone they are about to conquer.",
         "extra": [
           {
+            "line": "What you do not react to cannot drag you down in a | engagement.",
+            "hint": "It has no point and no chance of success.",
+            "ref": {
+              "author": "Robert Greene",
+              "title": "The 48 Laws of Power",
+              "place": "Law 36",
+              "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+            }
+          },
+          {
             "line": "It is | to argue as to which single leaf, which design of branch, or which attractive flower you like …",
             "hint": "There is no point in arguing about it.",
             "ref": {
@@ -3963,8 +3973,6 @@
       {
         "pos": "adjective",
         "meaning": "Having too much to deal with, or feeling an emotion too strongly.",
-        "line": "When you feel |, don't look at the whole staircase; clean one cup, answer one letter.",
-        "hint": "Everything is too much for you.",
         "example": "With three deadlines on the same day, I felt completely overwhelmed.",
         "choices": [
           "nonchalant",
@@ -3973,6 +3981,11 @@
           "auspicious"
         ],
         "extra": [
+          {
+            "line": "When you feel |, don't look at the whole staircase; clean one cup, answer one letter.",
+            "hint": "Everything is too much for you.",
+            "ref": null
+          },
           {
             "line": "… an athlete in the greatest of all contests—the struggle not to be | by anything that happens.",
             "hint": "Don't let events become too much for you.",
@@ -3983,7 +3996,15 @@
               "url": "https://en.wikiquote.org/wiki/Marcus_Aurelius#:~:text=an%20athlete%20in%20the%20greatest%20of%20all"
             }
           }
-        ]
+        ],
+        "line": "By planning to the end you will not be | by circumstances and you will know when to stop.",
+        "hint": "You will not have more than you can deal with.",
+        "ref": {
+          "author": "Robert Greene",
+          "title": "The 48 Laws of Power",
+          "place": "Law 29",
+          "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+        }
       }
     ]
   },
@@ -5819,7 +5840,19 @@
           "title": "Essays",
           "place": "Essay: Manners",
           "url": "https://www.gutenberg.org/cache/epub/16643/pg16643-images.html#:~:text=Manners%20aim%20to%20facilitate%20life%2C%20to%20get%20rid"
-        }
+        },
+        "extra": [
+          {
+            "line": "About the only thing that constant human contact cannot | is thought.",
+            "hint": "It means “make easier”.",
+            "ref": {
+              "author": "Robert Greene",
+              "title": "The 48 Laws of Power",
+              "place": "Law 18",
+              "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+            }
+          }
+        ]
       }
     ]
   },
@@ -7465,7 +7498,19 @@
           "place": "2014",
           "url": "https://en.wikiquote.org/wiki/Maya_Angelou#:~:text=Develop%20enough%20courage%20so%20that%20you%20can"
         },
-        "form": "Develop"
+        "form": "Develop",
+        "extra": [
+          {
+            "line": "You must practice and | your boldness.",
+            "hint": "Make it grow.",
+            "ref": {
+              "author": "Robert Greene",
+              "title": "The 48 Laws of Power",
+              "place": "Law 28",
+              "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+            }
+          }
+        ]
       }
     ]
   },
@@ -7730,6 +7775,16 @@
           "url": "https://en.wikiquote.org/wiki/Albert_Einstein#:~:text=I%20never%20think%20of%20the%20future.%20It"
         },
         "extra": [
+          {
+            "line": "How you carry yourself reflects what you | yourself.",
+            "hint": "It is your opinion about yourself.",
+            "ref": {
+              "author": "Robert Greene",
+              "title": "The 48 Laws of Power",
+              "place": "Law 34",
+              "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+            }
+          },
           {
             "line": "Risk is what's left over when you think you've | everything.",
             "hint": "You believe that you have forgotten nothing.",
@@ -8360,7 +8415,19 @@
           "title": "Beyers Naudé memorial lecture",
           "place": "15 August 2003",
           "url": "https://en.wikiquote.org/wiki/Desmond_Tutu#:~:text=God%20has%20such%20a%20deep%20reverence%20for"
-        }
+        },
+        "extra": [
+          {
+            "line": "People rarely act unless | to.",
+            "hint": "They must feel that they have no choice.",
+            "ref": {
+              "author": "Robert Greene",
+              "title": "The 48 Laws of Power",
+              "place": "Law 11",
+              "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+            }
+          }
+        ]
       }
     ]
   },
@@ -12993,15 +13060,28 @@
       {
         "pos": "adjective",
         "meaning": "Not important.",
-        "line": "Most of what kept you awake last year looks | now, so perhaps this year's list is no different.",
-        "hint": "It has little importance.",
         "example": "Don't waste time on trivial details.",
         "choices": [
           "cumbersome",
           "opaque",
           "proficient",
           "hoarse"
-        ]
+        ],
+        "extra": [
+          {
+            "line": "Most of what kept you awake last year looks | now, so perhaps this year's list is no different.",
+            "hint": "It has little importance.",
+            "ref": null
+          }
+        ],
+        "line": "You can just as easily choose not to notice the irritating offender, to consider the matter | and unworthy of your interest.",
+        "hint": "You decide that it is not important.",
+        "ref": {
+          "author": "Robert Greene",
+          "title": "The 48 Laws of Power",
+          "place": "Law 36",
+          "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+        }
       }
     ]
   },
@@ -17064,15 +17144,29 @@
       {
         "pos": "verb",
         "meaning": "To collect and keep large amounts of something, often in secret.",
-        "line": "We | nice plates for a special day, and the special days go by on the ordinary ones.",
-        "hint": "We keep them and don't use them.",
         "example": "People began to hoard food.",
         "choices": [
           "smother",
           "startle",
           "recite",
           "slam"
-        ]
+        ],
+        "extra": [
+          {
+            "line": "We | nice plates for a special day, and the special days go by on the ordinary ones.",
+            "hint": "We keep them and don't use them.",
+            "ref": null
+          }
+        ],
+        "line": "Reputation is a treasure to be carefully collected and |.",
+        "hint": "You collect it and keep it safe.",
+        "form": "hoarded",
+        "ref": {
+          "author": "Robert Greene",
+          "title": "The 48 Laws of Power",
+          "place": "Law 5",
+          "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+        }
       }
     ]
   },
@@ -19069,15 +19163,28 @@
       {
         "pos": "adjective",
         "meaning": "Large, generous and usually expensive.",
-        "line": "The guests forgot the | dinner within a month, and still talk about the power cut and the songs by candlelight.",
-        "hint": "It was rich and expensive.",
         "example": "They gave a lavish party.",
         "choices": [
           "unmarred",
           "abstemious",
           "porous",
           "sterile"
-        ]
+        ],
+        "extra": [
+          {
+            "line": "The guests forgot the | dinner within a month, and still talk about the power cut and the songs by candlelight.",
+            "hint": "It was rich and expensive.",
+            "ref": null
+          }
+        ],
+        "line": "Be | with your money and keep it circulating, for generosity is a sign and a magnet for power.",
+        "hint": "Give a lot, and gladly.",
+        "ref": {
+          "author": "Robert Greene",
+          "title": "The 48 Laws of Power",
+          "place": "Law 40",
+          "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+        }
       }
     ]
   },
@@ -21575,15 +21682,28 @@
       {
         "pos": "adjective",
         "meaning": "Very difficult to solve or control.",
-        "line": "An | problem sometimes becomes easy the moment you stop needing to be the one who solves it.",
-        "hint": "It is very hard to solve.",
         "example": "They faced an intractable conflict.",
         "choices": [
           "unmarred",
           "exultant",
           "abstemious",
           "outspoken"
-        ]
+        ],
+        "extra": [
+          {
+            "line": "An | problem sometimes becomes easy the moment you stop needing to be the one who solves it.",
+            "hint": "It is very hard to solve.",
+            "ref": null
+          }
+        ],
+        "line": "Develop the skill of sensing problems when they are still small and taking care of them before they become |.",
+        "hint": "They become too hard to solve.",
+        "ref": {
+          "author": "Robert Greene",
+          "title": "The 48 Laws of Power",
+          "place": "Law 36",
+          "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+        }
       }
     ]
   },

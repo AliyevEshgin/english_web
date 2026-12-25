@@ -6910,8 +6910,6 @@
    {
     "pos": "phrasal verb",
     "meaning": "To start a business or an organization, or to prepare something for use.",
-    "line": "With two friends and one old computer, she | her own company.",
-    "hint": "The company was new.",
     "example": "Can you help me set up the tent?",
     "choices": [
      "set in",
@@ -6920,6 +6918,11 @@
      "set out"
     ],
     "extra": [
+     {
+      "line": "With two friends and one old computer, she | her own company.",
+      "hint": "The company was new.",
+      "ref": null
+     },
      {
       "line": "It has always been the task of formal education to | behavior which would prove useful or enjoyable later in a student's life.",
       "hint": "It means preparing something for later.",
@@ -6930,7 +6933,15 @@
        "url": "https://en.wikiquote.org/wiki/B._F._Skinner#:~:text=It%20has%20always%20been%20the%20task%20of"
       }
      }
-    ]
+    ],
+    "line": "If you enter an action with less than total confidence, you | obstacles in your own path.",
+    "hint": "You put them there yourself.",
+    "ref": {
+     "author": "Robert Greene",
+     "title": "The 48 Laws of Power",
+     "place": "Law 28",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+    }
    }
   ]
  },
@@ -7388,6 +7399,17 @@
     },
     "extra": [
      {
+      "line": "| yourself like clay should be one of your greatest and most pleasurable life tasks.",
+      "hint": "You spend time making yourself better.",
+      "form": "Working on",
+      "ref": {
+       "author": "Robert Greene",
+       "title": "The 48 Laws of Power",
+       "place": "Law 25",
+       "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+      }
+     },
+     {
       "line": "A superior who | his own development sets an almost irresistible example.",
       "hint": "This boss spends time improving himself.",
       "ref": {
@@ -7726,6 +7748,16 @@
     },
     "extra": [
      {
+      "line": "Angry people usually | looking ridiculous, for their response seems out of proportion to what occasioned it.",
+      "hint": "It is what finally happens to them.",
+      "ref": {
+       "author": "Robert Greene",
+       "title": "The 48 Laws of Power",
+       "place": "Law 39",
+       "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+      }
+     },
+     {
       "line": "The worst side effect of wealth is the social associations it forces on its victims, as people with big houses | socializing with other people with big houses.",
       "hint": "They did not plan it, but it happens.",
       "ref": {
@@ -7953,8 +7985,6 @@
    {
     "pos": "phrasal verb",
     "meaning": "To increase or become stronger little by little.",
-    "line": "An hour a day is enough: | your strength slowly, and don’t stop.",
-    "hint": "It is a slow increase.",
     "example": "Dust had built up on the shelves.",
     "choices": [
      "tear down",
@@ -7963,6 +7993,11 @@
      "wake up"
     ],
     "extra": [
+     {
+      "line": "An hour a day is enough: | your strength slowly, and don’t stop.",
+      "hint": "It is a slow increase.",
+      "ref": null
+     },
      {
       "line": "Strong, pure, and happy thoughts | the body in vigour and grace.",
       "hint": "These thoughts make the body stronger.",
@@ -7973,7 +8008,16 @@
        "url": "https://www.gutenberg.org/ebooks/4507"
       }
      }
-    ]
+    ],
+    "line": "Do not be a flash in the pan—success that is | slowly and surely is the only kind that lasts.",
+    "hint": "It grows little by little.",
+    "form": "built up",
+    "ref": {
+     "author": "Robert Greene",
+     "title": "The 48 Laws of Power",
+     "place": "Law 35",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+    }
    }
   ]
  },
@@ -8447,7 +8491,19 @@
      "title": "The 48 Laws of Power",
      "place": "Law 41",
      "url": "https://www.shortform.com/blog/what-are-the-48-laws-of-power/"
-    }
+    },
+    "extra": [
+     {
+      "line": "Once you | a fight that is not of your own choosing, you lose all initiative.",
+      "hint": "You take part in it.",
+      "ref": {
+       "author": "Robert Greene",
+       "title": "The 48 Laws of Power",
+       "place": "Law 20",
+       "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+      }
+     }
+    ]
    }
   ]
  },
@@ -8916,8 +8972,6 @@
    {
     "pos": "phrasal verb",
     "meaning": "To trust or need someone or something.",
-    "line": "Motivation is a guest that comes and goes; | habits, because they live in the house.",
-    "hint": "You trust them.",
     "example": "The island relies on tourism.",
     "choices": [
      "throw away",
@@ -8926,6 +8980,11 @@
      "dwell on"
     ],
     "extra": [
+     {
+      "line": "Motivation is a guest that comes and goes; | habits, because they live in the house.",
+      "hint": "You trust them.",
+      "ref": null
+     },
      {
       "line": "Luck | chance; labor, on character.",
       "hint": "Luck needs chance. Work needs character.",
@@ -8948,7 +9007,16 @@
       },
       "form": "relying on"
      }
-    ]
+    ],
+    "line": "The more you are |, the more freedom you have.",
+    "hint": "Other people need you.",
+    "form": "relied on",
+    "ref": {
+     "author": "Robert Greene",
+     "title": "The 48 Laws of Power",
+     "place": "Law 11",
+     "url": "https://www.penguinrandomhouse.com/books/330912/the-48-laws-of-power-by-robert-greene/"
+    }
    }
   ]
  }

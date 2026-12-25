@@ -40,6 +40,17 @@ def title(s):
     s=re.sub(r' MCQs? Test With Answers| With Answers','',s,flags=re.I)
     return re.sub(r'\s+',' ',s).strip()
 
+def add_quote(word,quote):
+    # A quotation becomes the first sentence, unless the meaning already opens with one.
+    sense=word['senses'][quote['sense']]
+    new={k:quote[k] for k in ('line','hint','form','ref') if k in quote}
+    if sense.get('ref'):
+        sense['extra']=[new]+sense.get('extra',[])
+        return
+    old={k:sense.pop(k) for k in ('line','hint','form','reading') if k in sense}
+    sense['extra']=[{**old,'ref':None}]+sense.get('extra',[])
+    sense.update(new)
+
 def make(public):
     bank=load('data/words.json')+load('data/phrasal-verbs.json')
     terms=[w['term'].lower() for w in bank]
@@ -70,6 +81,11 @@ def make(public):
         # Questions from the owner's notes. Optional, private, and never in the public build.
         if (root/'private/notes.json').exists():
             tests+=[{**t,'mine':True} for t in load('private/notes.json')['tests']]
+        # Quotations from the owner's books. Optional, private, and never in the public build.
+        if (root/'private/quotes.json').exists():
+            byterm={w['term']:w for w in bank}
+            for q in load('private/quotes.json'):
+                add_quote(byterm[q['term']],q)
     assert len(tests)==len({t['id'] for t in tests})
     for t in tests:
         assert isinstance(t['id'],str) and t['questions']
